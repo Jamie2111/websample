@@ -24,7 +24,7 @@ export const SITE = {
     instagram: "https://instagram.com/halvorsentax.sample",
   },
   ogImage:
-    "https://images.unsplash.com/photo-1673817949631-7bea734cfd91?w=1200&h=630&q=80&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1770058428154-9eee8a6a1fbb?w=1200&h=630&q=80&auto=format&fit=crop&crop=faces,top",
 };
 
 export const SERVICES = [
