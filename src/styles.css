@@ -666,21 +666,6 @@ address { font-style: normal; }
 /* Hero fills the first screen exactly; --hero-top is measured by site.js. */
 .hero { min-height: max(34rem, calc(100vh - var(--hero-top, 10.5rem))); min-height: max(34rem, calc(100svh - var(--hero-top, 10.5rem))); }
 
-/* ---------- Two light textures (after The Financial Strategists) ---------- */
-/* 1. A faint grid on tinted and green sections. */
-.tint, .tint-sand { background-image: linear-gradient(rgb(31 77 58 / 0.05) 1px, transparent 1px), linear-gradient(90deg, rgb(31 77 58 / 0.05) 1px, transparent 1px); background-size: 76px 76px; background-position: center top; }
-.why-green { background-image: linear-gradient(rgb(233 223 201 / 0.06) 1px, transparent 1px), linear-gradient(90deg, rgb(233 223 201 / 0.06) 1px, transparent 1px); background-size: 76px 76px; background-position: center top; }
-
-/* 2. "Why choose us": numbered boxes inside gold corner brackets. */
-.why-list { counter-reset: why; position: relative; }
-.why-list li { counter-increment: why; }
-.why-list li::before { content: "0" counter(why); display: grid; place-items: center; width: 2.6rem; height: 2.6rem; margin-bottom: 0.9rem; border: 1px solid #c9a36b; color: #c9a36b; font: 400 1rem/1 var(--display); }
-@media (min-width: 601px) {
-  .why-green .why-list::before, .why-green .why-list::after { content: ""; position: absolute; width: 1.6rem; height: 1.6rem; border: 2px solid #c9a36b; pointer-events: none; }
-  .why-green .why-list::before { top: -0.6rem; left: -0.6rem; border-right: 0; border-bottom: 0; }
-  .why-green .why-list::after { bottom: -0.6rem; right: -0.6rem; border-left: 0; border-top: 0; }
-}
-
 /* Team strip: small round headshots with name beside them. */
 .team-mini { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem 2rem; max-width: none; padding-top: 1.75rem; border-top: 1px solid var(--line); }
 .team-mini li { display: grid; grid-template-columns: 4.5rem 1fr; gap: 1rem; align-items: center; }
@@ -688,3 +673,21 @@ address { font-style: normal; }
 .team-mini p { margin: 0; }
 @media (max-width: 900px) { .team-mini { grid-template-columns: 1fr; gap: 0.9rem; } }
 @media (min-width: 901px) { .split-portrait img { max-height: 28rem; } }
+
+/* No rule before eyebrow labels. */
+.eyebrow::before { content: none; }
+
+/* Grid texture: only on the closing green band, which has no ruled lines inside. */
+.cta-band { background-image: linear-gradient(rgb(233 223 201 / 0.06) 1px, transparent 1px), linear-gradient(90deg, rgb(233 223 201 / 0.06) 1px, transparent 1px); background-size: 76px 76px; background-position: center top; }
+
+/* How it works: on scroll, each step's circle pops in and its dashed line draws to the next. */
+@media (prefers-reduced-motion: no-preference) {
+  .js .trail > li.rv { transition-delay: calc(var(--i, 0) * 280ms); }
+  .js .trail > li.rv::before { transform: scale(0.4); opacity: 0; transition: none; }
+  .js .trail > li.rv.in::before { transform: none; opacity: 1; transition: transform 0.55s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.4s ease; transition-delay: calc(var(--i, 0) * 280ms + 0.1s); }
+  .js .trail > li.rv:not(.in)::after { transition: none; }
+  .js .trail > li.rv.in::after { transition: transform 0.7s var(--ease) calc(var(--i, 0) * 280ms + 0.4s); }
+}
+
+/* Service Areas: map sits beside its intro instead of filling the page. */
+.split > .area-map { max-width: 34rem; width: 100%; justify-self: end; }

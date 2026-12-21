@@ -55,7 +55,7 @@ export const PHOTOS = {
     credit: "Diego Suarez, https://unsplash.com/photos/smiling-man-in-white-shirt-with-arms-crossed-VkdH0Eemwqs",
   },
   priya: {
-    url: U + "photo-1768221677463-191fc4e15690", ...PORTRAIT, crop: "crop=faces,top",
+    url: U + "photo-1768221677463-191fc4e15690", ...PORTRAIT, crop: "crop=faces,top", pos: "50% 0%",
     alt: "Priya Raman, Payroll and Client Services Manager",
     credit: "IMANA, https://unsplash.com/photos/a-young-woman-with-dark-wavy-hair-smiles-brightly-smiling-HVbaH3p9B8k",
   },

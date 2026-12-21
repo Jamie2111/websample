@@ -319,9 +319,9 @@ const ctaButtons = (secondary = "call") => `<div class="actions">
 ${secondary === "call" ? `<a class="btn btn-ghost btn-lg" href="tel:${SITE.phoneE164}">${icon("phone")} Call ${SITE.phone}</a>` : secondary}
 </div>`;
 
-function faqBlock(faq, id = "faq") {
+function faqBlock(faq, id = "faq", cls = "") {
   if (!faq || !faq.items?.length) return "";
-  return `<section class="section faq" id="${id}" aria-labelledby="${id}-h"><div class="wrap narrow">
+  return `<section class="section faq${cls ? " " + cls : ""}" id="${id}" aria-labelledby="${id}-h"><div class="wrap narrow">
 <p class="eyebrow">Common questions</p><h2 id="${id}-h">${esc(faq.h2)}</h2>
 <div class="faq-list">${faq.items.map((f) => `<details><summary><span>${esc(f.q)}</span>${icon("chevron", "icon faq-chev")}</summary><div class="faq-a">${paras([f.a])}</div></details>`).join("")}</div>
 </div></section>`;
@@ -587,11 +587,10 @@ function renderHub() {
 <div class="hero-copy"><h1>${esc(d.h1)}</h1><p class="lead">${inline(d.heroLead)}</p>${ctaButtons()}</div>
 <figure class="hero-portrait">${photo("ingrid", { eager: true, sizes: "(min-width: 900px) 34vw, 90vw", alt: "Ingrid Halvorsen, EA, who serves clients across Northern Colorado" })}<figcaption><strong>Ingrid Halvorsen, EA</strong><span>Owner</span></figcaption></figure>
 </div>${RIDGE}</section>
-<section class="section"><div class="wrap">
-${head("Find your town", "Every town we serve, on one map")}
+<section class="section"><div class="wrap split">
+<div class="prose"><p class="eyebrow">Find your town</p><h2>${esc(d.intro.h2)}</h2>${"<p>" + inline(firstSentence(d.intro.paragraphs[0])) + "</p>"}</div>
 ${serviceMap({ linkAll: true })}
 </div></section>
-<section class="section"><div class="wrap narrow prose"><h2>${esc(d.intro.h2)}</h2>${"<p>" + inline(firstSentence(d.intro.paragraphs[0])) + "</p>"}</div></section>
 ${d.groups.map((g, i) => `<section class="section ${i % 2 ? "" : "tint"}"><div class="wrap">
 <div class="section-head"><h2>${esc(g.h2)}</h2><p>${inline(firstSentence(g.intro))}</p></div>
 <ul class="county-list">${g.cities.map((x) => {
@@ -599,7 +598,7 @@ ${d.groups.map((g, i) => `<section class="section ${i % 2 ? "" : "tint"}"><div c
     return `<li><a href="/${citySlug(x.slug)}/"><h3>${hd(c.name)}</h3><small>${milesFromOffice(c)} mi</small></a><p>${inline(firstSentence(x.blurb))}</p></li>`;
   }).join("")}</ul>
 </div></section>`).join("")}
-<section class="section tint-sand"><div class="wrap narrow prose"><h2>${esc(d.remote.h2)}</h2>${"<p>" + inline(firstSentence(d.remote.paragraphs[0])) + "</p>"}</div></section>
+
 ${ctaBand(d.cta)}`;
   add("/service-areas/", layout({ urlPath: "/service-areas/", title: d.title, description: d.metaDescription, body, crumbs }));
 }
@@ -630,7 +629,7 @@ function renderAbout() {
 <div class="section-head"><h2>${esc(d.values.h2)}</h2></div>
 <ul class="why-list why-wide">${d.values.items.map((it) => `<li><h3>${hd(it.title)}</h3><p>${inline(firstSentence(it.text))}</p></li>`).join("")}</ul>
 </div></section>
-${faqBlock(d.faq)}
+${faqBlock(d.faq, "faq", "tint")}
 ${ctaBand(d.cta)}`;
   add("/about/", layout({ urlPath: "/about/", title: d.title, description: d.metaDescription, body, crumbs, graph: [personNode(), faqNode(d.faq.items), { "@type": "AboutPage", url: abs("/about/"), mainEntity: { "@id": PERSON_ID } }] }));
 }
