@@ -677,8 +677,6 @@ address { font-style: normal; }
 /* No rule before eyebrow labels. */
 .eyebrow::before { content: none; }
 
-/* Grid texture: only on the closing green band, which has no ruled lines inside. */
-.cta-band { background-image: linear-gradient(rgb(233 223 201 / 0.06) 1px, transparent 1px), linear-gradient(90deg, rgb(233 223 201 / 0.06) 1px, transparent 1px); background-size: 76px 76px; background-position: center top; }
 
 /* How it works: on scroll, each step's circle pops in and its dashed line draws to the next. */
 @media (prefers-reduced-motion: no-preference) {
@@ -691,3 +689,9 @@ address { font-style: normal; }
 
 /* Service Areas: map sits beside its intro instead of filling the page. */
 .split > .area-map { max-width: 34rem; width: 100%; justify-self: end; }
+
+/* About team: slower, staggered reveal so each portrait settles in turn. */
+@media (prefers-reduced-motion: no-preference) {
+  .js .team > li.rv { transition-duration: 1.3s, 1.3s, 0.45s, 0.45s; transition-delay: calc(var(--i, 0) * 320ms + 0.2s); }
+  .js .team > li.rv-img img { transition: clip-path 1.6s var(--ease), transform 2s var(--ease); transition-delay: calc(var(--i, 0) * 320ms + 0.2s); }
+}
