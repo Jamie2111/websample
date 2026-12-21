@@ -23,7 +23,7 @@ export const SITE = {
     linkedin: "https://linkedin.com/company/halvorsentax-sample",
     instagram: "https://instagram.com/halvorsentax.sample",
   },
-  ogImage: "https://halvorsentax.example/assets/share.png",
+  ogImage: "https://websample-eight.vercel.app/assets/share.png",
 };
 
 export const SERVICES = [

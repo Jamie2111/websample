@@ -6,15 +6,25 @@ const PORTRAIT = { w: 1200, h: 1500 };
 const LANDSCAPE = { w: 1600, h: 1067 };
 
 const ingrid = {
-  url: U + "photo-1770058428154-9eee8a6a1fbb", ...PORTRAIT, crop: "crop=faces,top",
+  url: U + "photo-1573497019940-1c28c88b4f3e", ...PORTRAIT, pos: "50% 30%",
   alt: "Ingrid Halvorsen, Enrolled Agent",
-  credit: "Beatriz Cattel, https://unsplash.com/photos/a-smiling-woman-with-long-brown-hair--UQ85UBIfwo",
+  credit: "Christina @ wocintechchat.com, https://unsplash.com/photos/SJvDxw0azqw",
 };
 
 export const PHOTOS = {
   ingrid,
-  ingrid2: { ...ingrid, ...LANDSCAPE },
-  ingrid3: { ...ingrid, ...LANDSCAPE },
+  // Same person as the headshot, reading through a client file: used where Ingrid's expertise is the point.
+  ingridReading: {
+    url: U + "photo-1573497490850-f4178bb9e133", ...PORTRAIT, pos: "50% 35%",
+    alt: "Ingrid Halvorsen reading through a client's file",
+    credit: "Christina @ wocintechchat.com, https://unsplash.com/@wocintechchat",
+  },
+  // An advisor walking a client through her numbers: used for the "why choose us" section.
+  advising: {
+    url: U + "photo-1551836022-4c4c79ecde51", ...LANDSCAPE,
+    alt: "Walking a business owner through her monthly reports on a tablet",
+    credit: "Amy Hirschi, https://unsplash.com/photos/K0c8ko3e6AA",
+  },
   marcus: {
     url: U + "photo-1771898343647-bd979ad8cca5", ...PORTRAIT, crop: "crop=faces,top",
     alt: "Marcus Delgado, Senior Bookkeeper",

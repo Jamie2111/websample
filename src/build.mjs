@@ -43,6 +43,15 @@ const ICON = {
   chevron: '<path d="M6 9l6 6 6-6"/>',
   menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
   quote: '<path d="M9 7c-3 1-4.5 3.5-4.5 7v3h5v-5H7c0-2 .8-3.3 2.5-4zM19 7c-3 1-4.5 3.5-4.5 7v3h5v-5H17c0-2 .8-3.3 2.5-4z"/>',
+  wrench: '<path d="M14.5 4.2a4.8 4.8 0 0 0-4.3 6.6L4 17v3h3l6.2-6.2a4.8 4.8 0 0 0 6.6-4.3l-2.9 1.1-2.4-2.4z"/>',
+  cup: '<path d="M5 9h11v4a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16M8.5 4v2.5M12 4v2.5"/>',
+  pint: '<path d="M7 8h9v10.5a1.5 1.5 0 0 1-1.5 1.5h-6A1.5 1.5 0 0 1 7 18.5z"/><path d="M16 11h1.5a1.5 1.5 0 0 1 1.5 1.5v2a1.5 1.5 0 0 1-1.5 1.5H16M7 8a2.6 2.6 0 0 1 4.5-2 2.6 2.6 0 0 1 4.5 2"/>',
+  scissors: '<circle cx="6.5" cy="7" r="2.5"/><circle cx="6.5" cy="17" r="2.5"/><path d="M8.6 8.4 19 18M8.6 15.6 19 6"/>',
+  house: '<path d="M4 11.5 12 5l8 6.5"/><path d="M6 10.5V19h12v-8.5M10 19v-4.5h4V19"/>',
+  people: '<circle cx="8.5" cy="8.5" r="2.6"/><circle cx="16" cy="9.5" r="2.2"/><path d="M3.5 19a5 5 0 0 1 10 0M13.5 19a3.6 3.6 0 0 1 7 0"/>',
+  sprout: '<path d="M12 20v-8M12 12c0-3.5-2.5-6-6.5-6 0 3.5 2.5 6 6.5 6zM12 14c0-3 2.2-5.5 6.5-5.5 0 3-2.2 5.5-6.5 5.5z"/>',
+  mountain: '<path d="M3 19 9.5 8l3.5 6 2-3 6 8z"/>',
+  briefcase: '<rect x="4" y="8" width="16" height="11" rx="1.5"/><path d="M9 8V6h6v2M4 13h16"/>',
 };
 const icon = (name, cls = "icon") =>
   `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${ICON[name]}</svg>`;
@@ -135,7 +144,7 @@ function photo(key, { sizes = "(min-width: 900px) 40vw, 100vw", cls = "", eager 
   if (!p) return `<div class="photo-missing ${cls}" role="img" aria-label="${esc(alt || key)}"></div>`;
   const src = (w) => `${p.url}${p.url.includes("?") ? "&" : "?"}w=${w}&q=75&auto=format&fit=crop${p.crop ? "&" + p.crop : ""}`;
   const set = [480, 800, 1200, 1600].map((w) => `${src(w)} ${w}w`).join(", ");
-  return `<img class="${cls}" src="${src(800)}" srcset="${set}" sizes="${sizes}" width="${p.w}" height="${p.h}" alt="${esc(alt ?? p.alt)}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async">`;
+  return `<img class="${cls}" src="${src(800)}" srcset="${set}" sizes="${sizes}" width="${p.w}" height="${p.h}" alt="${esc(alt ?? p.alt)}"${p.pos ? ` style="object-position:${p.pos}"` : ""}${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async">`;
 }
 
 // ---------- shared chrome ----------
@@ -269,6 +278,10 @@ ${noindex ? '<meta name="robots" content="noindex">' : '<meta name="robots" cont
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${abs(urlPath)}">
 <meta property="og:image" content="${SITE.ogImage}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Halvorsen Tax &amp; Bookkeeping logo">
+<meta name="twitter:image" content="${SITE.ogImage}">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#183F30">
@@ -332,6 +345,13 @@ const townLinks = (slugs = []) => `<ul class="town-links">${slugs.filter((s) => 
   return `<li><a href="/${citySlug(s)}/"><span>${esc(c.name)}</span><small>${milesFromOffice(c)} mi</small></a></li>`;
 }).join("")}</ul>`;
 
+// The three people a new client meets; shown on every landing page right under the hero.
+const TEAM = [
+  { name: "Ingrid Halvorsen, EA", role: "Owner, Enrolled Agent", photo: "ingrid" },
+  { name: "Marcus Delgado", role: "Senior Bookkeeper", photo: "marcus" },
+  { name: "Priya Raman", role: "Payroll & Client Services", photo: "priya" },
+];
+
 // Per-service proof strip (each set is unique to its page).
 const CRED_SETS = {
   bookkeeping: [["Closed by the 15th", "Every month, all year"], ["QuickBooks Online or Xero", "Whichever you already use"], ["One bookkeeper", "Assigned to your file for good"], ["Catch-up projects", "Scoped and priced before we start"]],
@@ -343,6 +363,19 @@ function credentialsBar(slug) {
   return `<section class="cred-bar" aria-label="At a glance"><div class="wrap cred-inner">
 ${CRED_SETS[slug].map(([v, l]) => `<div><strong>${esc(v)}</strong><span>${esc(l)}</span></div>`).join("\n")}
 </div></section>`;
+}
+
+// Industry cards: an icon picked from the industry name, so lists read at a glance on a phone.
+const INDUSTRY_ICONS = [[/contract|trade|roof|hvac|plumb|construct|landscap|crew|haul|mechanic|build/i, "wrench"],
+  [/restaurant|coffee|cafe|caf\u00e9|food|diner|bakery|kitchen/i, "cup"], [/brew|taproom|distill|winer|bar\b/i, "pint"],
+  [/salon|stylist|barber|beauty|spa\b/i, "scissors"], [/real estate|rental|landlord|propert|agent|lodg|vacation/i, "house"],
+  [/farm|ranch|acreage|garden|agri/i, "sprout"], [/outfit|guide|ski|trail|outdoor|tourism|mountain/i, "mountain"],
+  [/famil|household|individual|retire|side|job|w-2/i, "people"]];
+const industryIcon = (name) => (INDUSTRY_ICONS.find(([re]) => re.test(name)) || [null, "briefcase"])[1];
+// First sentence only: long explanations stay in the FAQ and service pages, cards stay scannable.
+const firstSentence = (t) => { const m = t.match(/^.*?[.!?](?=\s+[A-Z(])/s); return m ? m[0] : t; };
+function industryCards(items, { short = false } = {}) {
+  return `<ul class="serve-grid">${items.map((it) => `<li>${icon(industryIcon(it.name), "icon serve-icon")}<h3>${hd(it.name)}</h3><p>${inline(short ? firstSentence(it.text) : it.text)}</p></li>`).join("")}</ul>`;
 }
 
 // ---------- pages ----------
@@ -394,11 +427,11 @@ ${svcTabs.map(({ s, it, i }) => `<div class="tab-panel" role="tabpanel" id="pane
 
 <section class="section"><div class="wrap">
 <div class="section-head"><h2>${esc(d.whoWeServe.h2)}</h2><p>${inline(d.whoWeServe.intro)}</p></div>
-<dl class="ledger">${d.whoWeServe.items.map((it) => `<div><dt>${esc(it.name)}</dt><dd>${inline(it.text)}</dd></div>`).join("")}</dl>
+${industryCards(d.whoWeServe.items)}
 </div></section>
 
 <section class="section why why-green"><div class="wrap split split-top">
-<div class="why-head"><h2>${esc(d.why.h2)}</h2>${photo("jobsite", { sizes: "(min-width: 900px) 35vw, 100vw", cls: "why-photo" })}</div>
+<div class="why-head"><h2>${esc(d.why.h2)}</h2>${photo("advising", { sizes: "(min-width: 900px) 35vw, 100vw", cls: "why-photo" })}</div>
 <ul class="why-list">${d.why.items.map((it) => `<li><h3>${hd(it.title)}</h3><p>${inline(it.text)}</p></li>`).join("")}</ul>
 </div></section>
 
@@ -411,12 +444,6 @@ ${svcTabs.map(({ s, it, i }) => `<div class="tab-panel" role="tabpanel" id="pane
 <div class="section-head"><h2>${esc(d.testimonialsH2)}</h2></div>
 <div class="quote-row">${tests.map((t) => quoteBlock(t)).join("")}</div>
 <p class="center"><a class="text-link" href="${SITE.reviewUrl}" rel="noopener">Read our Google reviews ${icon("arrow", "icon icon-sm")}</a></p>
-</div></section>
-
-<section class="section spanish"><div class="wrap narrow">
-<h2 lang="es">${esc(d.spanish.h2)}</h2>
-<p lang="es">${inline(d.spanish.paragraphs[0])}</p>
-<p>${inline(d.spanish.paragraphs[1])}</p>
 </div></section>
 
 ${faqBlock(d.faq)}
@@ -437,7 +464,7 @@ ${ctaBand(d.cta)}`;
 function renderService(slug) {
   const d = readJSON(`services/${slug}.json`);
   const s = serviceBySlug[slug];
-  const photoKey = { bookkeeping: "desk", "tax-preparation": "office", payroll: "team2", "irs-tax-resolution": "ingrid2" }[slug];
+  const photoKey = { bookkeeping: "desk", "tax-preparation": "office", payroll: "team2", "irs-tax-resolution": "ingridReading" }[slug];
   const crumbs = [{ name: "Home", href: "/" }, { name: s.name }];
   const body = `
 <section class="hero hero-page"><div class="wrap hero-grid">
@@ -447,16 +474,17 @@ function renderService(slug) {
 ${credentialsBar(slug)}
 <section class="section"><div class="wrap">
 <div class="section-head"><h2>${esc(d.includes.h2)}</h2><p>${inline(d.includes.intro)}</p></div>
-<ul class="includes">${d.includes.items.map((it) => `<li>${icon("check")}<div><h3>${hd(it.title)}</h3><p>${inline(it.text)}</p></div></li>`).join("")}</ul>
+<ul class="include-cards">${d.includes.items.map((it) => `<li>${icon("check", "icon include-icon")}<h3>${hd(it.title)}</h3><p>${inline(firstSentence(it.text))}</p></li>`).join("")}</ul>
 </div></section>
-<section class="section tint"><div class="wrap split split-top">
-<div><h2>${esc(d.whoNeeds.h2)}</h2>
-<dl class="ledger ledger-single">${d.whoNeeds.items.map((it) => `<div><dt>${esc(it.name)}</dt><dd>${inline(it.text)}</dd></div>`).join("")}</dl></div>
-<aside class="signs"><h2>${esc(d.signs.h2)}</h2><ul>${d.signs.items.map((x) => `<li>${inline(x)}</li>`).join("")}</ul></aside>
+<section class="section tint"><div class="wrap">
+<div class="section-head"><h2>${esc(d.whoNeeds.h2)}</h2></div>
+${industryCards(d.whoNeeds.items, { short: true })}
+<div class="signs-row"><h2>${esc(d.signs.h2)}</h2><ul class="ticks">${d.signs.items.map((x) => `<li>${icon("check")}<span>${inline(x)}</span></li>`).join("")}</ul></div>
 </div></section>
 <section class="section"><div class="wrap split">
-<div class="split-media">${photo("ingrid3", { sizes: "(min-width: 900px) 40vw, 100vw", alt: "Ingrid Halvorsen, EA" })}</div>
-<div class="prose"><h2>${esc(d.expert.h2)}</h2>${paras(d.expert.paragraphs)}</div>
+<div class="split-media split-portrait">${photo("ingridReading", { sizes: "(min-width: 900px) 34vw, 100vw" })}</div>
+<div class="prose"><h2>${esc(d.expert.h2)}</h2>${paras(d.expert.paragraphs.slice(0, 1))}
+<p><a class="text-link" href="/about/#team">Meet Ingrid, Marcus and Priya ${icon("arrow", "icon icon-sm")}</a></p></div>
 </div></section>
 <section class="section tint-sand"><div class="wrap">
 <div class="section-head"><h2>${esc(d.howWeStart.h2)}</h2></div>
@@ -485,16 +513,16 @@ function renderCity(slug) {
   const tests = testimonialsFor(`city:${slug}`);
   const crumbs = [{ name: "Home", href: "/" }, { name: "Service Areas", href: "/service-areas/" }, { name: c.name }];
   const body = `
-<section class="hero hero-city"><div class="wrap hero-grid">
+<section class="hero hero-home hero-city"><div class="wrap hero-grid">
 <div class="hero-copy"><h1>${esc(d.h1)}</h1><p class="lead">${inline(d.heroLead)}</p>
 <p class="hero-meta">${icon("pin", "icon icon-sm")}<span>${c.county} County</span><span aria-hidden="true">·</span><span>${milesFromOffice(c)} mi to the office</span></p>
 ${ctaButtons()}</div>
-${serviceMap({ highlight: slug, linkAll: true, title: `Map showing ${c.name} and the Halvorsen office in Fort Collins` })}
+<figure class="hero-portrait">${photo("ingrid", { eager: true, sizes: "(min-width: 900px) 34vw, 90vw", alt: `Ingrid Halvorsen, EA, who works with ${c.name} clients` })}<figcaption><strong>Ingrid Halvorsen, EA</strong><span>Owner</span></figcaption></figure>
 </div>${RIDGE}</section>
-<section class="section"><div class="wrap split split-top">
-<div class="prose"><h2>${esc(d.local.h2)}</h2>${paras(d.local.paragraphs)}</div>
-<aside class="industries"><h2>${esc(d.industries.h2)}</h2>
-<dl class="ledger ledger-single">${d.industries.items.map((it) => `<div><dt>${esc(it.name)}</dt><dd>${inline(it.text)}</dd></div>`).join("")}</dl></aside>
+<section class="section team-strip"><div class="wrap">
+<div class="team-strip-head"><div><h2>${esc(d.people.h2)}</h2><p>${inline(d.people.paragraphs[0])}</p></div>
+${tests.map((t) => quoteBlock(t, "quote-side")).join("")}</div>
+<ul class="team-mini">${TEAM.map((m) => `<li>${photo(m.photo, { sizes: "(min-width: 900px) 22vw, 45vw", alt: m.name })}<p><strong>${esc(m.name)}</strong><span>${esc(m.role)}</span></p></li>`).join("")}</ul>
 </div></section>
 <section class="section tint"><div class="wrap">
 <div class="section-head"><h2>${esc(d.services.h2)}</h2><p>${inline(d.services.intro)}</p></div>
@@ -503,9 +531,13 @@ ${serviceMap({ highlight: slug, linkAll: true, title: `Map showing ${c.name} and
     return `<li><h3><a href="/${s.slug}/">${s.name}</a></h3><p>${inline(it.text)}</p></li>`;
   }).join("")}</ul>
 </div></section>
-<section class="section"><div class="wrap ${tests.length ? "split" : "narrow"}">
-<div class="prose"><h2>${esc(d.people.h2)}</h2>${paras(d.people.paragraphs)}</div>
-${tests.map((t) => quoteBlock(t, "quote-side")).join("")}
+<section class="section"><div class="wrap split">
+<div class="prose"><h2>${esc(d.local.h2)}</h2>${paras(d.local.paragraphs)}</div>
+${serviceMap({ highlight: slug, linkAll: true, title: `Map showing ${c.name} and the Halvorsen office in Fort Collins` })}
+</div></section>
+<section class="section tint-sand"><div class="wrap">
+<div class="section-head"><h2>${esc(d.industries.h2)}</h2></div>
+${industryCards(d.industries.items)}
 </div></section>
 ${faqBlock(d.faq)}
 <section class="section tint-sand"><div class="wrap">

@@ -163,7 +163,7 @@ address { font-style: normal; }
 .chips li + li { margin-left: 1rem; padding-left: 1rem; border-left: 1px solid var(--line); }
 .chips .icon { color: var(--slate); stroke-width: 2.2; }
 .hero-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.45rem; color: var(--slate); font-weight: 600; margin: -0.5rem 0 1.6rem; }
-.hero-portrait { position: relative; margin: 0; justify-self: end; width: min(100%, 25rem); }
+.hero-portrait { position: relative; margin: 0; justify-self: end; width: min(100%, 22rem); }
 .hero-portrait::before { content: ""; position: absolute; inset: 1.6rem -1.6rem -1.6rem 1.6rem; background: var(--sand) var(--contours); border-radius: 8px; }
 .hero-portrait img, .hero-portrait .photo-missing { position: relative; aspect-ratio: 4 / 5; width: 100%; object-fit: cover; border-radius: 8px; box-shadow: var(--shadow); }
 .hero-portrait figcaption { position: absolute; left: -1.25rem; bottom: 1.5rem; display: grid; background: var(--white); padding: 0.75rem 1.1rem; border-radius: var(--radius); box-shadow: var(--shadow); line-height: 1.25; }
@@ -570,3 +570,54 @@ address { font-style: normal; }
 /* Services arrow: hidden on desktop (hover opens the list); kept on phones, where it is the only way to open the list. */
 .sub-row .sub-toggle { display: none; }
 @media (max-width: 900px) { .sub-row .sub-toggle { display: inline-flex; } }
+
+
+/* ---------- Scannable cards (reviewer round, Dec 2026) ---------- */
+/* Industries: icon tile, short title, one or two lines. */
+.serve-grid { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 0; padding: 0; }
+.serve-grid li { background: var(--white); border: 1px solid var(--line); padding: 1.5rem 1.4rem 1.6rem; }
+.tint .serve-grid li, .tint-sand .serve-grid li { background: var(--white); }
+.serve-icon { width: 2.6rem; height: 2.6rem; padding: 0.55rem; background: var(--pine); color: var(--sand-50); stroke-width: 1.8; margin-bottom: 1rem; }
+.serve-grid h3 { font-size: 1.2rem; margin-bottom: 0.4rem; }
+.serve-grid p { margin: 0; color: var(--ink-2); font-size: 0.98rem; }
+
+/* What a service includes: numbered-feel cards instead of a long list. */
+.include-cards { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin: 0; padding: 0; border-top: 2px solid var(--pine); }
+.include-cards li { padding: 1.6rem 1.5rem 1.7rem 0; border-bottom: 1px solid var(--line); }
+.include-cards li:not(:nth-child(3n + 1)) { padding-left: 1.5rem; border-left: 1px solid var(--line); }
+.include-icon { color: var(--copper-text); stroke-width: 2.4; width: 1.4rem; height: 1.4rem; margin-bottom: 0.7rem; }
+.include-cards h3 { font-size: 1.15rem; margin-bottom: 0.35rem; }
+.include-cards p { margin: 0; color: var(--ink-2); font-size: 0.98rem; }
+
+/* Warning signs under the industry cards. */
+.signs-row { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: clamp(1.5rem, 4vw, 3.5rem); margin-top: clamp(2.5rem, 5vw, 3.5rem); align-items: start; }
+.signs-row h2 { font-size: clamp(1.5rem, 2.4vw, 1.9rem); }
+.split-portrait img { aspect-ratio: 4 / 5; max-height: 34rem; }
+
+/* Landing pages: the team right under the hero. */
+.team-strip-head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: start; margin-bottom: clamp(2rem, 4vw, 3rem); }
+.team-strip-head > div p { color: var(--ink-2); margin-top: 0.8rem; max-width: 60ch; }
+.team-strip-head .quote-side { margin: 0; }
+.team-mini { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2.5vw, 2rem); margin: 0; padding: 0; max-width: 54rem; }
+.team-mini img, .team-mini .photo-missing { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 25%; display: block; }
+.team-mini p { margin: 0.8rem 0 0; display: grid; gap: 0.15rem; }
+.team-mini strong { font-family: var(--serif); color: var(--pine-800); font-size: 1.1rem; }
+.team-mini span { color: var(--slate); font-weight: 600; font-size: 0.92rem; }
+
+@media (max-width: 900px) {
+  .serve-grid, .include-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .include-cards li, .include-cards li:not(:nth-child(3n + 1)) { padding: 1.4rem 1.1rem 1.5rem 0; border-left: 0; }
+  .include-cards li:nth-child(2n) { padding-left: 1.1rem; border-left: 1px solid var(--line); }
+  .signs-row, .team-strip-head { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .serve-grid, .include-cards { grid-template-columns: 1fr; }
+  .include-cards li, .include-cards li:nth-child(2n) { padding: 1.2rem 0 1.3rem; border-left: 0; }
+  .serve-grid li { display: grid; grid-template-columns: auto 1fr; column-gap: 1rem; padding: 1.2rem; }
+  .serve-icon { grid-row: span 2; margin: 0; }
+  .serve-grid h3 { align-self: center; margin: 0; }
+  .serve-grid p { grid-column: 2; margin-top: 0.3rem; }
+  .team-mini { grid-template-columns: 1fr; gap: 0.9rem; }
+  .team-mini li { display: grid; grid-template-columns: 4.5rem 1fr; gap: 1rem; align-items: center; }
+  .team-mini p { margin: 0; }
+}
