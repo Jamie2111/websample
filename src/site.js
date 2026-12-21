@@ -184,3 +184,24 @@
   window.addEventListener("resize", fit, { passive: true });
   window.addEventListener("load", fit);
 })();
+
+// Why choose us: the photo follows whichever point is hovered, focused or tapped.
+(() => {
+  const list = document.querySelector(".why-list[data-why], .why-list");
+  const stack = document.querySelector(".why-stack");
+  if (!list || !stack) return;
+  const imgs = [...stack.querySelectorAll("img")];
+  const items = [...list.querySelectorAll("li[data-why]")];
+  const show = (li) => {
+    const n = +li.dataset.why;
+    if (!imgs[n]) return;
+    items.forEach((x) => x.classList.toggle("is-on", x === li));
+    imgs.forEach((im, i) => im.classList.toggle("is-on", i === n));
+  };
+  // Load the other photos after the page settles so the swap is instant.
+  addEventListener("load", () => setTimeout(() => imgs.forEach((im) => (im.loading = "eager")), 1200));
+  items.forEach((li) => {
+    li.addEventListener("mouseenter", () => show(li));
+    li.addEventListener("click", () => show(li));
+  });
+})();

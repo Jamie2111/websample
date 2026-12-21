@@ -454,8 +454,8 @@ ${servicesTabs(d.services.items.map((it) => ({ service: it.service, text: it.sum
 
 
 <section class="section why why-green"><div class="wrap split split-top">
-<div class="why-head"><p class="eyebrow">Why choose us</p><h2>${esc(d.why.h2)}</h2>${photo("advising", { sizes: "(min-width: 900px) 35vw, 100vw", cls: "why-photo" })}</div>
-<div><ul class="why-list swipe">${d.why.items.map((it) => `<li><h3>${hd(it.title)}</h3><p>${inline(firstSentence(it.text))}</p></li>`).join("")}</ul>${swipeHint}</div>
+<div class="why-head"><p class="eyebrow">Why choose us</p><h2>${esc(d.why.h2)}</h2><div class="why-stack">${["advising", "whyFee", "whyCalendar", "whySame", "whyLanguage", "whyReplies"].map((k, i) => photo(k, { sizes: "(min-width: 900px) 35vw, 100vw", cls: "why-photo" + (i ? "" : " is-on") })).join("")}</div></div>
+<div><ul class="why-list swipe">${d.why.items.map((it, i) => `<li data-why="${i}"${i ? "" : ' class="is-on"'}><h3>${hd(it.title)}</h3><p>${inline(firstSentence(it.text))}</p></li>`).join("")}</ul>${swipeHint}</div>
 </div></section>
 
 <section class="section"><div class="wrap">

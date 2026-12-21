@@ -44,6 +44,32 @@ export const PHOTOS = {
     credit: "Vitaly Gariev, https://unsplash.com/photos/dU3KJqyYlO0",
   },
   // An advisor walking a client through her numbers: used for the "why choose us" section.
+  // Why choose us hover photos, one per point after the first.
+  whyFee: {
+    url: U + "photo-1562564055-71e051d33c19", ...LANDSCAPE,
+    alt: "A client signing an agreement across the table",
+    credit: "Gabrielle Henderson, https://unsplash.com/photos/HJckKnwCXxQ",
+  },
+  whyCalendar: {
+    url: U + "photo-1769596722510-b92780d03424", ...LANDSCAPE,
+    alt: "A monthly desk calendar on a wooden desk",
+    credit: "Swello, https://unsplash.com/photos/rjEyCqESNTk",
+  },
+  whySame: {
+    url: U + "photo-1698047682091-782b1e5c6536", ...LANDSCAPE,
+    alt: "An advisor greeting a returning client with a handshake",
+    credit: "Resume Genius, https://unsplash.com/photos/IESB4iFVuzA",
+  },
+  whyLanguage: {
+    url: U + "photo-1611095790444-1dfa35e37b52", ...LANDSCAPE,
+    alt: "Two men talking through numbers on a laptop",
+    credit: "Docusign, https://unsplash.com/photos/7RWBSYA9Rro",
+  },
+  whyReplies: {
+    url: U + "photo-1758874384700-68bfae2bb58e", ...LANDSCAPE,
+    alt: "A woman answering email at her laptop",
+    credit: "Vitaly Gariev, https://unsplash.com/photos/SjvJdV_dNAk",
+  },
   advising: {
     url: U + "photo-1551836022-4c4c79ecde51", ...LANDSCAPE,
     alt: "Walking a business owner through her monthly reports on a tablet",
