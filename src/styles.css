@@ -665,3 +665,26 @@ address { font-style: normal; }
 
 /* Hero fills the first screen exactly; --hero-top is measured by site.js. */
 .hero { min-height: max(34rem, calc(100vh - var(--hero-top, 10.5rem))); min-height: max(34rem, calc(100svh - var(--hero-top, 10.5rem))); }
+
+/* ---------- Two light textures (after The Financial Strategists) ---------- */
+/* 1. A faint grid on tinted and green sections. */
+.tint, .tint-sand { background-image: linear-gradient(rgb(31 77 58 / 0.05) 1px, transparent 1px), linear-gradient(90deg, rgb(31 77 58 / 0.05) 1px, transparent 1px); background-size: 76px 76px; background-position: center top; }
+.why-green { background-image: linear-gradient(rgb(233 223 201 / 0.06) 1px, transparent 1px), linear-gradient(90deg, rgb(233 223 201 / 0.06) 1px, transparent 1px); background-size: 76px 76px; background-position: center top; }
+
+/* 2. "Why choose us": numbered boxes inside gold corner brackets. */
+.why-list { counter-reset: why; position: relative; }
+.why-list li { counter-increment: why; }
+.why-list li::before { content: "0" counter(why); display: grid; place-items: center; width: 2.6rem; height: 2.6rem; margin-bottom: 0.9rem; border: 1px solid #c9a36b; color: #c9a36b; font: 400 1rem/1 var(--display); }
+@media (min-width: 601px) {
+  .why-green .why-list::before, .why-green .why-list::after { content: ""; position: absolute; width: 1.6rem; height: 1.6rem; border: 2px solid #c9a36b; pointer-events: none; }
+  .why-green .why-list::before { top: -0.6rem; left: -0.6rem; border-right: 0; border-bottom: 0; }
+  .why-green .why-list::after { bottom: -0.6rem; right: -0.6rem; border-left: 0; border-top: 0; }
+}
+
+/* Team strip: small round headshots with name beside them. */
+.team-mini { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem 2rem; max-width: none; padding-top: 1.75rem; border-top: 1px solid var(--line); }
+.team-mini li { display: grid; grid-template-columns: 4.5rem 1fr; gap: 1rem; align-items: center; }
+.team-mini img, .team-mini .photo-missing { width: 4.5rem; height: 4.5rem; aspect-ratio: 1 / 1; border-radius: 50%; object-position: 50% 22%; }
+.team-mini p { margin: 0; }
+@media (max-width: 900px) { .team-mini { grid-template-columns: 1fr; gap: 0.9rem; } }
+@media (min-width: 901px) { .split-portrait img { max-height: 28rem; } }

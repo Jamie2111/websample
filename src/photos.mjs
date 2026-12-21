@@ -26,11 +26,17 @@ export const PHOTOS = {
     credit: "Kelly Sikkema, https://unsplash.com/photos/8XrYtOYQDRU",
   },
   // Two cafe owners in front of their counter: the small employers payroll serves.
-  // A pen over a paycheck: used for the payroll service.
-  paycheck: {
-    url: U + "photo-1763872867598-b1b5f769d7e3", ...LANDSCAPE,
-    alt: "A pen about to fill in a paycheck",
-    credit: "Money Knack, https://unsplash.com/photos/E0sZxhBH8Ck",
+  // A small team in staff shirts: used for the payroll service.
+  staff: {
+    url: U + "photo-1641122669951-3e2aff778d3b", ...LANDSCAPE, pos: "65% 50%",
+    alt: "Employees in staff shirts at a small business",
+    credit: "Joao Viegas, https://unsplash.com/photos/IYLL5obdJhY",
+  },
+  // Someone reading a letter that just arrived: used for IRS tax resolution.
+  irsLetter: {
+    url: U + "photo-1758522487431-59d9a990dd5f", ...LANDSCAPE,
+    alt: "A woman reading a letter at her kitchen table",
+    credit: "Vitaly Gariev, https://unsplash.com/photos/JQvD_NvgPCA",
   },
   cafeOwners: {
     url: U + "photo-1753351052617-62818ffc9173", ...LANDSCAPE, pos: "50% 30%",
