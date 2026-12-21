@@ -205,3 +205,18 @@
     li.addEventListener("click", () => show(li));
   });
 })();
+
+// At the very bottom, the green closing band and footer fill the whole screen (the header slides away on scroll down).
+(() => {
+  const band = document.querySelector(".cta-band");
+  const foot = document.querySelector(".site-footer");
+  if (!band || !foot) return;
+  const fit = () => {
+    band.style.minHeight = "";
+    const need = innerHeight - foot.offsetHeight;
+    if (need > band.offsetHeight) band.style.minHeight = `${need}px`;
+  };
+  fit();
+  addEventListener("load", fit);
+  addEventListener("resize", fit);
+})();

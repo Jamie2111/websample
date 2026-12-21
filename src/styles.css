@@ -723,3 +723,6 @@ address { font-style: normal; }
 .cta-band h2 { margin-bottom: 0.6rem; }
 .site-footer { padding-top: 2rem; }
 .footer-base { margin-top: 1.25rem; padding-block: 0.9rem; }
+/* When the band stretches to fill the screen, keep its content centered. */
+.cta-band { display: flex; align-items: center; }
+.cta-band > .wrap { width: 100%; }

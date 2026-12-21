@@ -46,9 +46,9 @@ export const PHOTOS = {
   // An advisor walking a client through her numbers: used for the "why choose us" section.
   // Why choose us hover photos, one per point after the first.
   whyFee: {
-    url: U + "photo-1562564055-71e051d33c19", ...LANDSCAPE,
-    alt: "A client signing an agreement across the table",
-    credit: "Gabrielle Henderson, https://unsplash.com/photos/HJckKnwCXxQ",
+    url: U + "photo-1758518730384-be3d205838e8", ...LANDSCAPE,
+    alt: "An advisor and a client shaking hands across the desk on an agreed fee",
+    credit: "Vitaly Gariev, https://unsplash.com/photos/jEpZNyFSQwQ",
   },
   whyCalendar: {
     url: U + "photo-1769596722510-b92780d03424", ...LANDSCAPE,
