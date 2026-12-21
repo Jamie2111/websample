@@ -92,7 +92,7 @@
   const groups = ".why-list, .trail, .quote-row, .town-links, .includes, .team, .post-list, .county-list, .city-services, .other-services, .industries, .stat-inner, .cred-inner, .faq-list, .ticks, .contact-lines";
   const singles = "main .section-head, main .section .prose, main .split > *, .why-head, .signs, .quote-side, .cta-inner > *, .area-map:not(.hero .area-map), .tabs, .post-body > h2";
   const marked = new Set();
-  const mark = (el, i) => { if (el.closest(".hero") || el.closest(".tab-panel") || marked.has(el)) return; el.classList.add("rv"); el.style.setProperty("--i", Math.min(i, 6)); marked.add(el); };
+  const mark = (el, i) => { if (el.closest(".hero") || marked.has(el)) return; el.classList.add("rv"); el.style.setProperty("--i", Math.min(i, 6)); marked.add(el); };
   document.querySelectorAll(groups).forEach((g) => { if (g.classList.contains("swipe")) mark(g, 0); else [...g.children].forEach((el, i) => mark(el, i)); });
   document.querySelectorAll(singles).forEach((el) => mark(el, 0));
   document.querySelectorAll(".split-media, .why-head, .team > li").forEach((el) => { if (!el.closest(".hero")) el.classList.add("rv-img"); });
@@ -171,3 +171,16 @@
   figs.forEach((f) => io.observe(f));
 })();
 
+
+// First section fills exactly the screen below the header (and breadcrumbs), so nothing peeks in from the next section.
+(() => {
+  const hero = document.querySelector("main .hero");
+  if (!hero) return;
+  const fit = () => {
+    const top = hero.getBoundingClientRect().top + window.scrollY;
+    document.documentElement.style.setProperty("--hero-top", `${Math.round(top)}px`);
+  };
+  fit();
+  window.addEventListener("resize", fit, { passive: true });
+  window.addEventListener("load", fit);
+})();

@@ -26,6 +26,12 @@ export const PHOTOS = {
     credit: "Kelly Sikkema, https://unsplash.com/photos/8XrYtOYQDRU",
   },
   // Two cafe owners in front of their counter: the small employers payroll serves.
+  // A pen over a paycheck: used for the payroll service.
+  paycheck: {
+    url: U + "photo-1763872867598-b1b5f769d7e3", ...LANDSCAPE,
+    alt: "A pen about to fill in a paycheck",
+    credit: "Money Knack, https://unsplash.com/photos/E0sZxhBH8Ck",
+  },
   cafeOwners: {
     url: U + "photo-1753351052617-62818ffc9173", ...LANDSCAPE, pos: "50% 30%",
     alt: "Two cafe owners standing in front of their counter",
