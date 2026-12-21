@@ -1,0 +1,47 @@
+{
+  "title": "Privacy Policy | Halvorsen",
+  "metaDescription": "How the Halvorsen Tax & Bookkeeping website collects, uses and protects details you share through the booking calendar, email and phone links, and analytics.",
+  "h1": "Privacy Policy",
+  "updated": "2026-12-20",
+  "sections": [
+    {
+      "h2": "About this policy",
+      "paragraphs": [
+        "This is a sample privacy policy prepared for a demonstration website. Before relying on it, Halvorsen Tax & Bookkeeping, LLC should have its own legal counsel review and adapt it.",
+        "It explains, in plain English, what this website collects, why, and what choices you have. It covers the website only. Information you give us as a tax or bookkeeping client is also protected by the federal rules that apply to tax return preparers, and nothing here reduces those protections."
+      ]
+    },
+    {
+      "h2": "What we collect",
+      "paragraphs": [
+        "When you book a discovery call through the scheduling calendar, we receive the details you type in: usually your name, email address, phone number, the time you picked and any note you add about your situation.",
+        "If you use the email or phone links on the site, we receive whatever you choose to send or tell us. We also collect basic usage data automatically, such as the pages you visit, your browser and device type, the site that referred you, and a general location based on your IP address."
+      ]
+    },
+    {
+      "h2": "How we use it",
+      "paragraphs": [
+        "We use your contact details to answer your message, schedule and confirm your call, send reminders, and prepare for the conversation. Usage data helps us understand which pages are useful and fix the ones that are not.",
+        "Please do not send Social Security numbers, bank details or tax documents through the booking form or ordinary email. Once you become a client, we will give you access to a secure portal for those."
+      ]
+    },
+    {
+      "h2": "We never sell your information",
+      "paragraphs": [
+        "We do not sell, rent or trade personal information, and we do not share it with anyone for their own marketing. A small number of service providers, such as our scheduling, email and analytics tools, handle data on our behalf only to run those services."
+      ]
+    },
+    {
+      "h2": "Cookies and analytics",
+      "paragraphs": [
+        "The site uses cookies and similar tools to count visits and see how pages are used. The embedded booking calendar may set its own cookies so that it works properly. You can block or delete cookies in your browser settings; the site will still load, though the calendar may not."
+      ]
+    },
+    {
+      "h2": "Your choices and how to reach us",
+      "paragraphs": [
+        "You can ask us to show you, correct or delete the personal information we hold from this website. Email hello@halvorsentax.example or write to 418 Larkspur Lane, Suite 200, and we will respond within a reasonable time. If we change this policy, the date at the top of the page will change with it."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "slug": "firestone",
+  "city": "Firestone",
+  "title": "Bookkeeping & Payroll in Firestone, CO | Halvorsen",
+  "metaDescription": "Firestone restaurants and retailers with 5 to 50 employees: Gusto payroll, a careful move off your old provider, and monthly bookkeeping. Book a free call.",
+  "h1": "Bookkeeping and Payroll Services in Firestone, CO",
+  "heroLead": "Firestone restaurants, shops and service businesses keep hiring as Carbon Valley fills with young families. We run payroll in Gusto, keep the books current and move you off your old payroll provider without a single late paycheck.",
+  "local": {
+    "h2": "Payroll in a Carbon Valley that keeps growing",
+    "paragraphs": [
+      "Firestone shares the Carbon Valley with Frederick and Dacono, just east of I-25 along CO-119, with Longmont a short drive west. The valley's name goes back to its coal mining days, but today it is rooftops and shopping centers, with playgrounds, schools and new restaurants following the families who moved in.",
+      "For local employers, that growth shows up as hiring pressure. Picture a taco shop that opened with six people and has twenty a year later, including part-timers, tipped servers and high schoolers on summer hours. Payroll that felt simple at the start becomes the most error-prone task in the business, and mistakes land on people who are counting on that check."
+    ]
+  },
+  "industries": {
+    "h2": "Firestone employers on our payroll",
+    "items": [
+      {
+        "name": "Restaurants and coffee shops",
+        "text": "Tips, split shifts and frequent turnover make restaurant payroll harder than it looks. We set up tip reporting in Gusto and keep labor costs visible in the monthly books."
+      },
+      {
+        "name": "Retail and franchise locations",
+        "text": "Stores near the I-25 and CO-119 interchange often run lean staff with seasonal spikes. We onboard holiday hires quickly and make sure every one of them gets a W-2 in January."
+      },
+      {
+        "name": "Childcare, fitness and family services",
+        "text": "Daycares, gyms, dance studios and tutoring centers serve the young families arriving in town. They often mix hourly staff with contract instructors, and we sort out who belongs on payroll and who gets a 1099."
+      }
+    ]
+  },
+  "services": {
+    "h2": "Firestone paychecks, ledgers and filings",
+    "intro": "Payroll is the headline here, but it only works when the books and filings beside it are right too.",
+    "items": [
+      {
+        "service": "bookkeeping",
+        "text": "Gusto posts wages, taxes and tips into your QuickBooks Online or Xero file, and we reconcile it monthly so your labor percentage is a real number rather than a hunch. Here is how our [bookkeeping for restaurants and retailers](/bookkeeping/) runs."
+      },
+      {
+        "service": "tax-preparation",
+        "text": "A growing employer usually files an entity return, such as a partnership or S corporation, on top of the owners' personal 1040s. We prepare every one from the same reconciled books, as described on our [business tax return preparation](/tax-preparation/) page."
+      },
+      {
+        "service": "payroll",
+        "text": "Priya manages Gusto for teams of 5 to 50, files quarterly 941s, handles Colorado unemployment and FAMLI premiums, and prepares January's W-2 and 1099 forms. Our page on [Gusto payroll for small employers](/payroll/) walks through the details."
+      },
+      {
+        "service": "irs-tax-resolution",
+        "text": "A missed 941 deposit or a late quarterly filing can bring penalty notices quickly. If a previous provider left you with one, Ingrid can request relief and represent you through our [IRS payroll notice help](/irs-tax-resolution/)."
+      }
+    ]
+  },
+  "people": {
+    "h2": "Priya Raman keeps the paychecks moving",
+    "paragraphs": [
+      "Priya joined us in 2021 as Payroll and Client Services Manager, and new clients nearly always speak with her before anyone else. For Firestone employers she owns the payroll calendar: pay dates, tax deposits, quarterly filings and the January rush of W-2s.",
+      "Switching providers is where she does her most careful work. She pulls the year's earnings and withholding totals out of the old system, enters them in Gusto and checks the first Gusto run against your last one from the old provider before anything changes for your staff. Expect calls and video chats more than office visits, though our Fort Collins door is open to anyone who schedules ahead. Managers who would rather talk it through in Spanish can ask for Marcus."
+    ]
+  },
+  "faq": {
+    "h2": "Switching payroll in Firestone without the drama",
+    "items": [
+      {
+        "q": "When is the best time to switch payroll providers?",
+        "a": "The start of a quarter is cleanest, and January 1 is cleanest of all, because fewer year-to-date figures need to move. A mid-quarter switch works too. What matters most is that the old provider's final payroll and the first Gusto payroll neither overlap nor leave a gap."
+      },
+      {
+        "q": "Will my employees notice the change?",
+        "a": "Mostly in a good way. Each person receives an invitation to set up a Gusto account, enter direct deposit details and view pay stubs online. Their pay dates stay exactly the same."
+      },
+      {
+        "q": "Do you handle tip reporting and FAMLI premiums?",
+        "a": "Yes. We configure tips in Gusto so they are reported correctly, and we make sure FAMLI premiums are withheld and paid along with Colorado unemployment. Our article on [Colorado FAMLI for small employers](/colorado-famli-small-employers/) explains how the premium is shared between you and your staff."
+      }
+    ]
+  },
+  "nearby": {
+    "h2": "Frederick, Mead and the rest of the valley",
+    "intro": "Firestone owners often have a second location or a home in one of these towns, all of which we serve.",
+    "cities": [
+      "frederick",
+      "mead",
+      "longmont",
+      "berthoud",
+      "johnstown"
+    ]
+  },
+  "cta": {
+    "h2": "Move payroll before your next quarter begins",
+    "text": "Book a free call and Priya will look at your current provider, headcount and pay schedule, then map out a switch date that keeps every paycheck on time."
+  }
+}

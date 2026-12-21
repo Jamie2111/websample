@@ -1,0 +1,93 @@
+{
+  "slug": "eaton",
+  "city": "Eaton",
+  "title": "Bookkeeping and Tax Services in Eaton, CO | Halvorsen",
+  "metaDescription": "Eaton families with a trucking outfit, repair shop or side business: bookkeeping and tax returns that keep household and business money apart. Book a call.",
+  "h1": "Bookkeeping and Tax Services in Eaton, CO",
+  "heroLead": "In Eaton, the business checkbook and the family checkbook are often one and the same, and that is usually where tax headaches begin. Ingrid and our team sort the two apart, keep the books every month and prepare the returns for both.",
+  "local": {
+    "h2": "US-85 country, north of Greeley",
+    "paragraphs": [
+      "Eaton lies on US-85 just above Greeley, with Ault a little farther up the highway. It keeps a small-town pace even as Greeley's growth creeps closer, and many families here bring in money two or three different ways at once.",
+      "One spouse might drive for a hauling company while the other fixes engines in a pole barn behind the house, and a teenager sells crafts or mows lawns on the side. Each piece makes sense alone. Pile them onto one bank statement and they get tough to untangle at tax time, which is exactly the work we enjoy. Most Eaton clients skip the drive west and meet us on a phone or video call."
+    ]
+  },
+  "industries": {
+    "h2": "Eaton households that are part business",
+    "items": [
+      {
+        "name": "Owner-operator truckers",
+        "text": "Running your own rig means fuel, tires, repairs and nights on the road all hitting the account that pays for groceries. We group and document those costs so the deductions hold up."
+      },
+      {
+        "name": "Repair and fabrication shops",
+        "text": "Auto, small engine and welding shops often buy parts on a personal card and get paid in cash or through an app. A monthly reconciliation catches those gaps before they become a guess on the return."
+      },
+      {
+        "name": "Side businesses run from home",
+        "text": "Baking, photography, tutoring, an online store. These usually belong on a Schedule C, and keeping them separate from household spending makes them simple to report."
+      }
+    ]
+  },
+  "services": {
+    "h2": "One firm for the shop, the truck and the 1040",
+    "intro": "Here is how each service fits a household where business and family overlap.",
+    "items": [
+      {
+        "service": "bookkeeping",
+        "text": "We help you set up a dedicated business account if you lack one, reconcile it monthly and send a short profit and loss you can read in five minutes. Our [bookkeeping service page](/bookkeeping/) explains how we rescue books that have slid for a year or longer."
+      },
+      {
+        "service": "tax-preparation",
+        "text": "Ingrid prepares the family 1040 with its Schedule C, any partnership or S corporation return, and the matching Colorado filings. She looks at the whole household at once, the way [tax returns for Weld County families](/tax-preparation/) ought to be done."
+      },
+      {
+        "service": "payroll",
+        "text": "If the shop has a couple of employees, or your kids work in the family business, we run paychecks in Gusto and take care of [941s, W-2s and Colorado payroll filings](/payroll/). Wages paid to a family member get documented properly from the first check."
+      },
+      {
+        "service": "irs-tax-resolution",
+        "text": "Households with several income streams are more likely to receive a matching notice when one 1099 slips through the cracks. Ingrid reads the letter, tells you what it really means and handles the reply through our [help with IRS letters](/irs-tax-resolution/)."
+      }
+    ]
+  },
+  "people": {
+    "h2": "Ingrid handles Eaton returns herself",
+    "paragraphs": [
+      "Ingrid Halvorsen started the firm in 2014 after nearly a decade of public accounting experience in Denver, and her Enrolled Agent license, earned in 2016, lets her represent clients before the IRS. As a Loveland teenager she kept the ledger for her father's roofing crew, which is why she understands a home where shop talk happens over dinner.",
+      "For Eaton clients she usually opens with a video call, then sets a year-round rhythm: monthly books from our bookkeeping team, a planning check-in before the year closes, and the return in spring. If seeing the shop or the trucks helps, she can arrange a visit. Families who would rather work in Spanish are paired with Marcus."
+    ]
+  },
+  "faq": {
+    "h2": "What Eaton families want to know",
+    "items": [
+      {
+        "q": "Should my side business have its own bank account?",
+        "a": "Yes, even a small one. A separate account makes the books faster to keep and far easier to defend if the IRS asks how you arrived at your income. It also shows at a glance whether the side business truly earns money."
+      },
+      {
+        "q": "Do you prepare farm tax returns?",
+        "a": "Our focus is bookkeeping and tax work for small businesses and households, not specialized farm returns. If your household includes a working farm operation, we will say so on the first call so you can decide how to split the work."
+      },
+      {
+        "q": "Can I pay my teenager to work in the shop?",
+        "a": "Often, yes, as long as the work is real and the pay is reasonable for the job. Those wages should run through payroll with a record of hours and duties. We walk you through what that looks like before the first paycheck."
+      }
+    ]
+  },
+  "nearby": {
+    "h2": "Up and down the 85 corridor",
+    "intro": "Eaton clients often have work or family in these nearby towns.",
+    "cities": [
+      "ault",
+      "greeley",
+      "severance",
+      "windsor",
+      "evans"
+    ]
+  },
+  "cta": {
+    "h2": "Separate the business from the household this year",
+    "text": "Book a free call and tell us where the household income comes from. We will explain which pieces belong on which forms and what monthly help would involve."
+  }
+}

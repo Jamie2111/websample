@@ -1,0 +1,178 @@
+{
+  "slug": "irs-cp2000-notice-fort-collins",
+  "title": "IRS CP2000 Notice Help in Fort Collins, CO | Halvorsen",
+  "metaDescription": "Got an IRS CP2000 in Fort Collins? It proposes a change, it is not a bill. How to agree, dispute or explain it by the response date, with an Enrolled Agent.",
+  "h1": "Got an IRS CP2000? What Fort Collins Taxpayers Should Do Before the Response Date",
+  "datePublished": "2026-12-09",
+  "excerpt": "A CP2000 is the IRS proposing a change because a W-2 or 1099 it received does not match your return. Here is how to read it, how to answer it, and what the 90-day clock means if you let it slide.",
+  "body": [
+    {
+      "p": "The envelope says Internal Revenue Service, the notice inside runs several pages, and somewhere near the top is a dollar figure you did not expect. That is a CP2000. It feels like a bill, but it is not one, and it is not an audit either. It is the IRS telling you that income information it received from someone else does not match your return, and proposing a change. You get to respond before anything becomes final."
+    },
+    {
+      "p": "That window matters. Most CP2000s can be settled by mail, without an amended return, if you answer on time and send the right paperwork. Here is how to handle one, step by step."
+    },
+    {
+      "h2": "What a CP2000 actually says"
+    },
+    {
+      "p": "Employers, banks, brokerages and payment platforms send the IRS a copy of every W-2 and 1099 they issue. The IRS compares those forms against the return you filed. When something is missing or different, it calculates what your tax would be if its numbers were right and mails the result as a proposal. The change can raise your tax, lower it, or leave it the same."
+    },
+    {
+      "p": "The notice usually includes a summary of the proposed changes, a line-by-line list of the income items in question with the name of the payer who reported each one, a response form, and a payment voucher. The proposed amount may include interest and, in some cases, an accuracy-related penalty. Read the item list first. It tells you exactly which form triggered the mismatch."
+    },
+    {
+      "h2": "Why Northern Colorado households tend to get one"
+    },
+    {
+      "p": "The triggers are rarely exotic. The ones that come up most for families and owners around Fort Collins:"
+    },
+    {
+      "ul": [
+        "A stock or fund sale reported on Form 1099-B, especially an older holding where the broker did not send cost basis to the IRS, so the notice treats the full sale price as if it were profit",
+        "A Form 1099-K from a payment app or marketplace for side-business sales that were reported elsewhere on the return, or not at all",
+        "A retirement rollover that came through on Form 1099-R and was left off the return because no tax was due",
+        "A Form 1099-NEC for consulting or gig work, or a W-2 from a short seasonal job",
+        "Interest from a high-yield savings account that showed up on a Form 1099-INT after the return was filed"
+      ]
+    },
+    {
+      "h2": "Step 1: Find the response date and protect it"
+    },
+    {
+      "p": "The notice gives a specific date for your reply. Circle it. That date, not the date you opened the envelope, is the one that counts. If you need more time to gather records, the IRS allows you to ask for an extension using the contact options on the notice. Ask before the date passes, not after."
+    },
+    {
+      "p": "Keep the envelope and every page. Make a copy of anything you send, and note the date and method (mail, fax, or the IRS document upload tool referenced on the notice)."
+    },
+    {
+      "h2": "Step 2: Check each line against your own records"
+    },
+    {
+      "p": "Pull your filed return and the forms behind it. For every item on the notice, answer three questions. Did you receive this income? Did you already report it somewhere on the return, possibly on a different line or schedule? Is the IRS figure the right number, or is something like cost basis or a rollover missing from its picture?"
+    },
+    {
+      "h2": "Step 3: Pick your answer"
+    },
+    {
+      "p": "The response form gives you two boxes: you agree with all of the changes, or you do not agree with some or all of them. That second box covers partial agreement too."
+    },
+    {
+      "h3": "If the IRS has it right"
+    },
+    {
+      "p": "Check the agree box, sign the form (both spouses must sign if you filed jointly), and send it back with payment or a request for a payment plan. If you have nothing else to change on the return, you do not need to file an amended return."
+    },
+    {
+      "h3": "If it is partly right"
+    },
+    {
+      "p": "Check the disagree box, then say plainly which items you accept and which you dispute. Attach documents for the disputed items only: a broker's basis statement, purchase confirmations, or a schedule showing where income was already reported. A short, organized cover letter beats a thick stack of loose paper every time."
+    },
+    {
+      "h3": "If it is wrong"
+    },
+    {
+      "p": "Disagree and prove it. A rollover, for example, can be shown with the receiving account's statement or Form 5498. Income reported on Schedule C rather than as wages can be shown by pointing to the exact line. If the IRS accepts your explanation, you will get a letter closing the matter."
+    },
+    {
+      "h2": "Why an amended return is usually the wrong move"
+    },
+    {
+      "p": "Many people assume the right response is a Form 1040-X. Usually it is not. The IRS says an amended return is not needed if you agree and have nothing else to report. Filing one separately can create a second track that the IRS processes on its own timeline. The exception: if the CP2000 is correct and you also have other income, credits or deductions to fix, the IRS asks you to complete a 1040-X, write CP2000 across the top, and send it with your response form."
+    },
+    {
+      "h2": "What happens if the notice sits in a drawer"
+    },
+    {
+      "p": "Silence does not make a CP2000 go away. If you do not respond, or the IRS and you cannot agree, the next step is a statutory notice of deficiency (often a CP3219A) sent by certified mail. From that point you generally have 90 days to petition the U.S. Tax Court if you want to challenge the change before paying. The IRS can keep talking with you during those 90 days, but it cannot extend the deadline to petition, and the Tax Court cannot consider a late petition."
+    },
+    {
+      "p": "If no petition is filed, the IRS assesses the tax and sends a bill, and ordinary collection notices follow. There is a Colorado step too. When the IRS changes your federal return in a way that affects your Colorado return, the Colorado Department of Revenue requires an amended state return (Form DR 0104X) within 30 days of being notified by the IRS, even when the state tax does not change."
+    },
+    {
+      "h2": "A worked example: a hypothetical Fort Collins couple and a missing basis"
+    },
+    {
+      "p": "Say a Fort Collins couple sold mutual fund shares in 2024 for $40,000. They had bought most of those shares many years earlier, and their broker reported the sale proceeds to the IRS without the cost basis. A corrected 1099-B arrived late, and the sale never made it onto their return."
+    },
+    {
+      "p": "The CP2000 treats all $40,000 as income. Their own purchase records show a basis of $31,000, so the actual gain is $9,000. They check the disagree box, list the sale as the disputed item, and attach a one-page computation with the original purchase confirmations and year-end statements. They accept tax on the $9,000 gain. If the IRS accepts their records, the proposed change shrinks to match, and they avoid paying tax on $31,000 of their own money coming back to them."
+    },
+    {
+      "h2": "When you can handle a CP2000 yourself"
+    },
+    {
+      "p": "Plenty of these notices are simple. If the item is small, the IRS figure is right, and you can pay it, signing the form and paying is often the whole job. A forgotten 1099-INT for a few dollars of interest is a good example."
+    },
+    {
+      "p": "Get help when the notice involves business income, a penalty, a large amount, more than one tax year, missing cost basis, or anything you disagree with. Bring in help as well if you cannot pay the balance and need a payment arrangement. Those cases reward a careful written response, and the first reply is the one that sets the tone."
+    },
+    {
+      "h2": "Having an Enrolled Agent answer for you"
+    },
+    {
+      "p": "Ingrid Halvorsen is an [Enrolled Agent](/about/), a license issued by the IRS itself that authorizes her to argue a notice on a taxpayer's behalf. With a signed Form 2848 on file, she can call the IRS on your behalf, request an extension, and prepare and submit the response so you do not have to sit on hold. Our [IRS notice and tax resolution help](/irs-tax-resolution/) covers CP2000s along with back returns, payment plans and penalty relief."
+    },
+    {
+      "p": "Once the notice is resolved, the better fix is making sure it does not happen again. Our [tax preparation for individuals and owners](/tax-preparation/) matches every W-2 and 1099 you received against the return before it is filed, so a late or corrected form gets caught on our side instead of the IRS's."
+    },
+    {
+      "h2": "Talk to Halvorsen before your CP2000 response date"
+    },
+    {
+      "p": "Bring the notice, your filed return and whatever forms you have, even if the pile is incomplete. We will tell you on the first call whether this is a sign-and-pay situation or one worth disputing, and how much time you realistically have. [Schedule a free discovery call](/contact/) and get it handled well ahead of the date printed on the notice."
+    }
+  ],
+  "faq": {
+    "h2": "CP2000 questions we hear in Fort Collins",
+    "items": [
+      {
+        "q": "Is a CP2000 the same thing as an audit?",
+        "a": "No. It comes from an automated comparison between your return and the forms payers filed, and it is resolved by mail. Nobody is examining your whole return, though an ignored notice can still become a real tax bill."
+      },
+      {
+        "q": "Can I just call the IRS instead of mailing a response?",
+        "a": "You can call the number on the notice to ask questions or request more time. A written response with documents is still what resolves a disputed item, so plan on sending one."
+      },
+      {
+        "q": "Does interest keep running while I respond?",
+        "a": "Yes. Interest generally accrues on any additional tax until it is paid. If you agree with part of the change, paying that portion early can limit the interest on it while the rest is reviewed."
+      },
+      {
+        "q": "Will a CP2000 for one year trigger notices for other years?",
+        "a": "Not automatically. But if the same item, such as an unreported side business or recurring interest, also appears in other years, it is worth checking those returns before the IRS does."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "IRS: Understanding your CP2000 series notice",
+      "url": "https://www.irs.gov/individuals/understanding-your-cp2000-notice"
+    },
+    {
+      "label": "IRS: Understanding your CP3219A notice",
+      "url": "https://www.irs.gov/individuals/understanding-your-cp3219a-notice"
+    },
+    {
+      "label": "IRS Publication 5181, Tax Return Reviews by Mail (PDF)",
+      "url": "https://www.irs.gov/pub/irs-pdf/p5181.pdf"
+    },
+    {
+      "label": "IRS: About Form 2848, Power of Attorney and Declaration of Representative",
+      "url": "https://www.irs.gov/forms-pubs/about-form-2848"
+    },
+    {
+      "label": "Colorado Department of Revenue: Amending an individual income tax return",
+      "url": "https://tax.colorado.gov/amending-an-individual-income-tax-return"
+    },
+    {
+      "label": "U.S. Tax Court: Guidance for self-represented petitioners",
+      "url": "https://www.ustaxcourt.gov/petitioners_start.html"
+    }
+  ],
+  "related": [
+    "irs-tax-resolution",
+    "tax-preparation"
+  ]
+}

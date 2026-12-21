@@ -1,0 +1,56 @@
+{
+  "slug": "loveland",
+  "city": "Loveland",
+  "title": "Bookkeeping & Tax Prep in Loveland, CO | Halvorsen",
+  "metaDescription": "Months behind on your Loveland books? Halvorsen catches up contractors and trades in QuickBooks or Xero, then files the taxes. Start with a Loveland native.",
+  "h1": "Bookkeeping and Tax Preparation in Loveland, CO",
+  "heroLead": "For Loveland roofers, electricians, HVAC techs and the shops that supply them, we rebuild books that slipped months behind and then prepare the returns that rest on them. The monthly fee is flat and settled before any work begins.",
+  "local": {
+    "h2": "Ingrid's hometown, from Centerra to the canyon mouth",
+    "paragraphs": [
+      "Loveland is where Ingrid Halvorsen grew up, so she knows it as more than an exit on I-25. Local work runs along two spines: US-287 through the middle of town, lined with supply houses, body shops and contractor yards, and US-34, which carries traffic east to the Centerra shopping and medical district by the interstate and west into the Big Thompson Canyon toward Estes Park.",
+      "It is also a city where sculptors share a zip code with sheet metal shops. Bronze foundries, galleries and the Benson Sculpture Garden give Loveland its reputation for public art, and those artists juggle commissions, consignment and material costs much like a framer juggles draws. Our Fort Collins office is roughly 20 minutes north, though plenty of Loveland customers handle everything without leaving town."
+    ]
+  },
+  "industries": {
+    "h2": "Who calls us from Loveland",
+    "items": [
+      { "name": "HVAC, plumbing and electrical", "text": "Service trucks produce dozens of small invoices a week, and the receipts tend to live on the dashboard. We match each job, parts run and fuel stop to a bank line so your margin per call finally becomes visible." },
+      { "name": "Roofers and exterior crews", "text": "A hailstorm summer can double a roofer's volume before winter goes quiet. We set aside tax money during the busy months so April does not drain the cushion." },
+      { "name": "Artists and foundry work", "text": "Sculptors selling through galleries and shows are often paid months after the bronze is poured. We track consignment income, commissions and casting costs so each piece shows what it truly earned." }
+    ]
+  },
+  "services": {
+    "h2": "How the four services fit a Loveland business",
+    "intro": "Most Loveland clients start with one of these and add the rest once the books are current.",
+    "items": [
+      { "service": "bookkeeping", "text": "Whether your backlog is 6 months or 18 months deep, [catch-up bookkeeping](/bookkeeping/) works forward from the last clean bank reconciliation until every month ties out. From then on, a monthly close, done in QuickBooks Online or Xero, stops the slide from repeating." },
+      { "service": "tax-preparation", "text": "Once the ledger is trustworthy, we file the Schedule C, 1120-S or partnership return along with the matching Colorado forms. Our [tax preparation for owner-run companies](/tax-preparation/) adds check-ins before year end, not just in spring." },
+      { "service": "payroll", "text": "A crew that grows from two to eight people in one summer needs W-2s, 941s and Colorado FAMLI premiums handled without guesswork. Priya runs [Gusto payroll for trades](/payroll/) and speaks up when a 1099 helper looks more like an employee." },
+      { "service": "irs-tax-resolution", "text": "Late books usually mean late filings, and IRS notices follow close behind. Ingrid represents Loveland owners as an Enrolled Agent on [unfiled returns and IRS letters](/irs-tax-resolution/), including arranging a payment plan." }
+    ]
+  },
+  "people": {
+    "h2": "Working with Ingrid, a Loveland native",
+    "paragraphs": [
+      "Back in high school, Ingrid was already balancing the ledger at her dad's roofing outfit, which explains why a shoebox of crumpled supply-house receipts does not rattle her. For Loveland owners she often runs the first catch-up review herself, and she will meet at your shop or a job site if that beats driving to Fort Collins. Later check-ins are mostly calls or video chats, and she answers email by the next business day."
+    ]
+  },
+  "faq": {
+    "h2": "Loveland owners usually ask us this first",
+    "items": [
+      { "q": "My records are a mess going back years. Are they salvageable?", "a": "Very few backlogs are beyond repair. Bank and card statements let us reconstruct a year or more of activity even when receipts are gone, and we work the oldest months first so each tax year can be filed or amended in order." },
+      { "q": "Do I have to give up my old desktop accounting file?", "a": "We keep client files on QuickBooks Online or Xero only. Older history living in a desktop file usually migrates during the cleanup, sparing you two systems." },
+      { "q": "I sell sculpture and also teach classes. Is that one business or two?", "a": "Often it is one Schedule C with two income streams, though it depends on how you operate. We look at how you are paid and set categories so lesson fees and art sales are each reported correctly." }
+    ]
+  },
+  "nearby": {
+    "h2": "Also within driving distance of Loveland",
+    "intro": "We keep books for owners south and west of town too, from Berthoud farm country to the shops of Estes Park.",
+    "cities": ["berthoud", "johnstown", "windsor", "estes-park", "longmont"]
+  },
+  "cta": {
+    "h2": "Get your Loveland books current before spring",
+    "text": "A 20-minute discovery call shows how far behind you really are and what catching up involves. New business clients also get their last two returns checked for deductions that were missed."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "timnath",
+  "city": "Timnath",
+  "title": "Bookkeeping & Tax Services in Timnath, CO | Halvorsen",
+  "metaDescription": "Rental property, a side business or stock sales on your Timnath return? Ingrid Halvorsen, EA, prepares the complicated ones and keeps books for local shops.",
+  "h1": "Bookkeeping and Tax Services in Timnath, CO",
+  "heroLead": "Timnath households often bring us returns with a rental condo, a consulting sideline or a stack of brokerage forms attached. We prepare those with care and keep the books for the shops and service businesses opening around town.",
+  "local": {
+    "h2": "Across I-25 from Fort Collins, and still filling in",
+    "paragraphs": [
+      "Timnath sits on the east side of I-25 near Harmony Road, close enough that reaching our office means a quick hop west over the interstate. Farmland around the small town center has given way to subdivisions and shopping centers, while the Poudre River Trail follows the river along the edge of town.",
+      "Many residents are newcomers, some from out of state, and their tax situations moved with them. A first Colorado return after a midyear move, a house elsewhere turned into a rental, or company stock sold during the year can each turn a simple 1040 into a careful one. Meanwhile, the new retail centers along Harmony are filling with restaurants, fitness studios and service businesses that need books from their first week."
+    ]
+  },
+  "industries": {
+    "h2": "Timnath clients, at home and on Harmony Road",
+    "items": [
+      { "name": "Households with rentals", "text": "Keeping a former home as a rental brings depreciation, the repair versus improvement question and a Schedule E every year. We set it up correctly once and carry it forward." },
+      { "name": "Side businesses and consultants", "text": "A W-2 job plus freelance design or contract work means Schedule C income with nothing withheld. We track expenses and help size estimated payments so April is not a shock." },
+      { "name": "New storefront businesses", "text": "Studios, restaurants and service franchises in the new centers need their books open from the first card swipe. We build the chart of accounts around how the shop actually earns." }
+    ]
+  },
+  "services": {
+    "h2": "Four services, matched to Timnath needs",
+    "intro": "Personal returns and small business books often come from the same Timnath household, so we handle both.",
+    "items": [
+      { "service": "bookkeeping", "text": "For a new studio or shop, [bookkeeping from opening day](/bookkeeping/) records sales platforms, loan proceeds and buildout costs correctly instead of reconstructing them later. Your monthly statements land by the 15th." },
+      { "service": "tax-preparation", "text": "Ingrid prepares [individual returns that are not simple](/tax-preparation/), reconciling rental schedules, 1099-B stock sales, part-year Colorado filings and side income. Partnership and 1120-S business returns are handled here as well." },
+      { "service": "payroll", "text": "When a new Timnath shop hires its first handful of people, Priya sets up [payroll through Gusto](/payroll/) with Colorado withholding, unemployment and FAMLI premiums in place from the first paycheck." },
+      { "service": "irs-tax-resolution", "text": "Stock sales are a common trigger for IRS mismatch letters, especially when cost basis was missing from the form. Ingrid answers [IRS letters and proposed adjustments](/irs-tax-resolution/) as an Enrolled Agent and can often show the true tax owed is far smaller." }
+    ]
+  },
+  "people": {
+    "h2": "Ingrid takes the complicated returns herself",
+    "paragraphs": [
+      "Before founding the practice in 2014, Ingrid Halvorsen earned her accounting degree at CSU and logged eight Denver years with a regional practice of CPAs. Timnath clients with rentals, company stock or a move between states usually work with her directly, and she schedules a check-in during the year rather than meeting only in March. Some come by the Fort Collins office on a scheduled visit; others prefer video calls, which are easy to fit in during tax season when the office keeps evening hours. Shop owners on Xero are in good hands too, since she is a Xero Certified Advisor."
+    ]
+  },
+  "faq": {
+    "h2": "What newer Timnath residents tend to ask",
+    "items": [
+      { "q": "Colorado became home halfway through last year. Which returns do I owe?", "a": "Usually a part-year resident return for Colorado, plus one for the state you left if it taxes income. We split wages and other income by date so nothing gets taxed twice." },
+      { "q": "My brokerage form shows a gain I do not think I had. Why?", "a": "Shares from an employer plan or an old account often appear without a cost basis, so the form overstates the gain. We track down purchase records or plan statements and report the correct basis on Form 8949." },
+      { "q": "Can you keep books for a business that has not opened yet?", "a": "Yes, and that is the ideal time to start. Startup and buildout costs have their own tax treatment, and recording them properly before the doors open saves a cleanup later." }
+    ]
+  },
+  "nearby": {
+    "h2": "Towns around Timnath we serve",
+    "intro": "Windsor is just east along the river, and Wellington and Loveland are an easy drive up or down the interstate.",
+    "cities": ["windsor", "severance", "wellington", "loveland", "johnstown"]
+  },
+  "cta": {
+    "h2": "Send us the return that worries you",
+    "text": "Start with a 20-minute discovery call and tell Ingrid what is on this year's return. New business owners are also welcome to request a no-cost second opinion on their two prior returns."
+  }
+}

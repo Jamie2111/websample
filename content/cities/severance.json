@@ -1,0 +1,94 @@
+{
+  "slug": "severance",
+  "city": "Severance",
+  "title": "Bookkeeping Services in Severance, CO | Halvorsen",
+  "metaDescription": "Severance subcontractors and builders: job-cost bookkeeping, tidy 1099s and one flat monthly fee, kept by a bilingual ProAdvisor. Book a free call today.",
+  "h1": "Bookkeeping Services in Severance, CO",
+  "heroLead": "Severance is framing, pouring and wiring its way toward being a much bigger town, and the subs doing that work need books that keep pace. We track draws, change orders and crew pay by job, so you see which houses made money.",
+  "local": {
+    "h2": "Building out the fields north of Windsor",
+    "paragraphs": [
+      "Head north out of Windsor on a weekday morning and you will pass more pickups towing trailers than tractors. Severance has turned former farm ground into street after street of new homes, and every subdivision pulls in framers, concrete crews, drywall hangers and electricians, most of them small outfits with one or two owners.",
+      "Growth like that creates a particular bookkeeping problem. A sub might work for three builders at once, wait weeks on draws and front lumber on a credit card. Without job-by-job records, a busy season can end with a thin bank balance and no clear reason why. Marcus handles most Severance clients by phone and screen share, so the drive across I-25 to Fort Collins is optional."
+    ]
+  },
+  "industries": {
+    "h2": "Who keeps us busy in Severance",
+    "items": [
+      {
+        "name": "Framing and concrete subs",
+        "text": "These crews bill by phase and carry heavy labor costs between payments. We tag each invoice and timecard to its address, so margins show up house by house."
+      },
+      {
+        "name": "Finish trades",
+        "text": "Painters, flooring installers and trim carpenters often work through several builders' punch lists in one week. Records sorted by customer show which general contractor pays slowly and which jobs ran over."
+      },
+      {
+        "name": "Small home builders",
+        "text": "A builder with a few houses underway needs a running total of what each unfinished home has cost so far, matching what the lender sees. We keep that figure current so a draw request never becomes a weekend scramble."
+      }
+    ]
+  },
+  "services": {
+    "h2": "What we take off a Severance sub's plate",
+    "intro": "Four services under one roof, with one bookkeeper who learns your builders by name.",
+    "items": [
+      {
+        "service": "bookkeeping",
+        "text": "Marcus sets up job costing in QuickBooks Online or Xero, reconciles every account monthly and sends a profit report for each job alongside the company totals. Read how our [monthly bookkeeping for the trades](/bookkeeping/) works, starting with any cleanup you need."
+      },
+      {
+        "service": "tax-preparation",
+        "text": "Subs who grow fast sometimes jump from a Schedule C to an S corporation without anyone checking whether the timing made sense. Ingrid weighs that question with you before December, then prepares the federal and Colorado [business and personal tax returns](/tax-preparation/) from books she trusts."
+      },
+      {
+        "service": "payroll",
+        "text": "Once your first W-2 crew member is hired, Gusto runs the paychecks while we file quarterly 941s, Colorado unemployment and FAMLI. Every January we also send 1099s to the lower-tier subs you paid, a big part of [payroll for growing crews](/payroll/)."
+      },
+      {
+        "service": "irs-tax-resolution",
+        "text": "A builder's 1099 that disagrees with your own records is a common trigger for an IRS letter, and so are skipped estimated payments in a strong year. Ingrid can represent you as an Enrolled Agent through our [help answering IRS letters about 1099 income](/irs-tax-resolution/)."
+      }
+    ]
+  },
+  "people": {
+    "h2": "Marcus Delgado, your bookkeeper for Severance jobs",
+    "paragraphs": [
+      "Most Severance accounts land with Marcus Delgado, a 2019 hire who is now our senior bookkeeper and a certified ProAdvisor for QuickBooks Online. He builds your job list, sets up each builder as a customer and checks monthly that costs landed on the right address, not wherever the card swipe fell.",
+      "Marcus is fully bilingual, which helps on crews where the owner would rather go over the numbers in Spanish. Meetings fit a jobsite schedule: a lunch-hour video call, a quick phone check-in, or a sit-down in Fort Collins if you book ahead."
+    ]
+  },
+  "faq": {
+    "h2": "Severance subcontractors usually ask us",
+    "items": [
+      {
+        "q": "Do I really need a 1099 for every sub I pay?",
+        "a": "Not for every one. A 1099-NEC is generally required when you pay an unincorporated subcontractor above the IRS reporting threshold for the year, and most corporations are exempt. We collect W-9 forms as new subs come on, so January is not a hunt for tax ID numbers."
+      },
+      {
+        "q": "Can you split my costs by house or by builder?",
+        "a": "Yes. With the right subscription level, QuickBooks Online and Xero can both tag income and costs to a project, which we set up during onboarding. You then see labor and materials for each job beside what you billed."
+      },
+      {
+        "q": "My books fell behind last building season. Where do we start?",
+        "a": "First comes a catch-up, month by month from the last reconciled point until every account ties to the bank. Monthly work follows. For a preview of what usually turns up, skim [where Weld County trade books tend to go wrong](/bookkeeping-mistakes-northern-colorado-contractors/)."
+      }
+    ]
+  },
+  "nearby": {
+    "h2": "Neighbors up and down the county roads",
+    "intro": "Severance crews often have jobs in these towns too, and we keep books for businesses in each of them.",
+    "cities": [
+      "windsor",
+      "eaton",
+      "greeley",
+      "ault",
+      "timnath",
+      "wellington"
+    ]
+  },
+  "cta": {
+    "h2": "Get your job costs straight before spring starts",
+    "text": "A free call with Priya covers how many builders you work for, where the books stand and what monthly help from Marcus would look like."
+  }
+}

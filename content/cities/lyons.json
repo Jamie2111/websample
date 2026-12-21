@@ -1,0 +1,57 @@
+{
+  "slug": "lyons",
+  "city": "Lyons",
+  "title": "Bookkeeping & Tax Preparation in Lyons, CO | Halvorsen",
+  "metaDescription": "Bookkeeping and tax preparation in Lyons, CO for restaurants, musicians and event businesses with seasonal income. Meet an Enrolled Agent by phone or video.",
+  "h1": "Bookkeeping and Tax Preparation in Lyons, CO",
+  "heroLead": "Restaurants, musicians, festival vendors and outdoor outfitters in Lyons earn most of their money in a few busy months, and Halvorsen builds the books and the tax plan around that rhythm. Every meeting can run over the phone or a video link, so nobody has to make the drive.",
+  "local": {
+    "h2": "Red rock, two rivers and a crowded summer",
+    "paragraphs": [
+      "Lyons sits at the mouth of the St. Vrain canyons, where US-36 and CO-7 meet beneath the red sandstone the town has quarried for well over a century. Summer brings bluegrass and folk festivals, climbers, paddlers and a steady flow of visitors bound for Estes Park, and then the pace drops once the cottonwoods go bare.",
+      "The town rebuilt after the 2013 flood, and for a local owner, setting cash aside in strong months is part of that same resilience. Lyons is in Boulder County, roughly an hour south of our Fort Collins office by way of US-287, so nearly every Lyons client works with us remotely. Documents travel by email, and an office visit is still possible by appointment if you happen to be up north."
+    ]
+  },
+  "industries": {
+    "h2": "Lyons businesses with uneven months",
+    "items": [
+      { "name": "Restaurants and bars", "text": "Patio season can swell a kitchen's sales, then winter pulls them back while rent and loan payments stay fixed. Monthly books with tips and payroll tied in show which months are carrying the rest." },
+      { "name": "Musicians, artists and event producers", "text": "Festival gigs, merch tables, teaching income and grants arrive in bursts, often with 1099s from several payers. We gather all of it into one clean picture well before tax time." },
+      { "name": "Outdoor recreation", "text": "Guiding services and gear rentals hit their peak between May and September. Timing estimated tax payments around that peak keeps the off-season from feeling like a debt." }
+    ]
+  },
+  "services": {
+    "h2": "Services that flex with a seasonal calendar",
+    "intro": "Each of our four services connects to the others, which matters most when revenue swings.",
+    "items": [
+      { "service": "bookkeeping", "text": "Each month we reconcile sales, card deposits and tips in your accounting file (QuickBooks Online or Xero), closing your books by the 15th so June and January sit side by side. Explore our [bookkeeping for seasonal businesses](/bookkeeping/)." },
+      { "service": "tax-preparation", "text": "Ingrid prepares the business return, whether Schedule C, 1065 or 1120-S, together with your 1040 and Colorado filing, and sets quarterly estimates that rise and fall with the season. Read about [tax returns and planning check-ins](/tax-preparation/)." },
+      { "service": "payroll", "text": "Servers and line cooks often come on in spring and leave in fall, which means onboarding, tip reporting and year-end W-2s for everyone. Our [restaurant and seasonal payroll](/payroll/) runs through Gusto with 941s and FAMLI included." },
+      { "service": "irs-tax-resolution", "text": "A slow winter can leave a quarterly payment unpaid, and IRS notices tend to follow. Ingrid can negotiate an installment agreement or request penalty relief through our [resolution help for IRS balances](/irs-tax-resolution/)." }
+    ]
+  },
+  "people": {
+    "h2": "Ingrid plans your year from a video call",
+    "paragraphs": [
+      "Ingrid Halvorsen, owner and resident Enrolled Agent, works directly with most Lyons clients on tax planning and returns. A Loveland native who spends winter weekends skiing Loveland Pass, she understands businesses whose fortunes follow the weather.",
+      "A typical arrangement is a short video call each quarter to review results and set the next estimated payment, with email in between. Because she is certified in both QuickBooks Online and Xero, she can work inside whichever system your restaurant or studio already uses. For bookkeeping questions in Spanish, Marcus Delgado is a phone call away."
+    ]
+  },
+  "faq": {
+    "h2": "Lyons owners ask us about the off-season",
+    "items": [
+      { "q": "How do I pay estimated taxes when most of my income comes in summer?", "a": "The IRS allows the annualized income method, which bases each payment on when income was actually earned. That can mean smaller payments early in the year and larger ones after your busy months. Ingrid calculates it from your real books so the numbers hold up." },
+      { "q": "I play gigs and also have a day job. Do I need a bookkeeper?", "a": "Not always. If your music or creative income is modest, a well-kept spreadsheet and a careful return may be enough. Once you are juggling several payers, gear purchases and travel, monthly bookkeeping usually earns its keep." },
+      { "q": "Do I ever need to come to Fort Collins?", "a": "No. Lyons clients can share documents by email and hold every meeting by phone or video. If you are ever in town, we are glad to see you at the office by appointment." }
+    ]
+  },
+  "nearby": {
+    "h2": "Front Range neighbors along US-36 and CO-66",
+    "intro": "Longmont, Estes Park and Berthoud are each a reasonable drive from Lyons and have pages of their own.",
+    "cities": ["longmont", "estes-park", "berthoud", "loveland", "mead"]
+  },
+  "cta": {
+    "h2": "Plan for the quiet months now",
+    "text": "Set aside twenty minutes with us before festival season and come away knowing what to put aside. Calls and video work from anywhere along the St. Vrain."
+  }
+}

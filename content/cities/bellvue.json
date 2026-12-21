@@ -1,0 +1,57 @@
+{
+  "slug": "bellvue",
+  "city": "Bellvue",
+  "title": "Bookkeeping & Tax Help in Bellvue, CO | Halvorsen",
+  "metaDescription": "Bellvue, CO sole proprietors: Schedule C returns, side income and unopened IRS letters handled by an Enrolled Agent, with simple monthly books. Call today.",
+  "h1": "Bookkeeping and Tax Help in Bellvue, CO",
+  "heroLead": "For Bellvue artisans, small farmers and anyone earning money from a home business, Halvorsen keeps a simple set of books and prepares the Schedule C that goes with them. If a few IRS envelopes are sitting unopened on the counter, we can begin there.",
+  "local": {
+    "h2": "Bellvue, between Rist Canyon and Horsetooth",
+    "paragraphs": [
+      "Bellvue stretches across the valley west of Fort Collins, tucked behind the hogback ridge, with Rist Canyon Road climbing into the foothills and Horsetooth Reservoir just over the hill to the south. With no real downtown, the work happens on small acreages: pottery studios, woodshops, market gardens, horse boarding and remote jobs run from a spare bedroom.",
+      "Most people here are one person with a craft or a side gig on top of another job, filing a Schedule C and unsure which expenses count. Getting to our office means a quick trip into town, though a phone call often does the job."
+    ]
+  },
+  "industries": {
+    "h2": "Bellvue livelihoods that land on our desk",
+    "items": [
+      { "name": "Artisans and makers", "text": "Potters, jewelers and woodworkers selling at fairs and online have materials, booth fees and platform charges to track. We set up categories that make the Schedule C far easier to finish." },
+      { "name": "Small farms and acreages", "text": "Selling eggs, hay or vegetables from a few acres can count as a business or as a hobby in the eyes of the IRS. We help you keep records that show which one yours is." },
+      { "name": "Side income beside a job", "text": "Freelance design, consulting or weekend contracting on top of a regular paycheck usually means nothing was withheld on the extra money. We estimate what to set aside so the bill is expected." }
+    ]
+  },
+  "services": {
+    "h2": "What a Bellvue sole proprietor usually needs",
+    "intro": "Many Bellvue clients start with a single service and add another only when life calls for it.",
+    "items": [
+      { "service": "bookkeeping", "text": "Even a one-person business benefits from monthly reconciliation in QuickBooks Online or Xero that pulls personal charges apart from business ones. Our [bookkeeping for sole proprietors](/bookkeeping/) can stay as light as your activity allows." },
+      { "service": "tax-preparation", "text": "Ingrid prepares the full 1040 with Schedule C, self-employment tax and the Colorado return, then revisits your numbers mid-year so quarterly estimates keep pace with your sales. Read more about [Schedule C and personal returns](/tax-preparation/)." },
+      { "service": "payroll", "text": "If you hire a first helper for the busy months, we can set up Gusto, register for Colorado unemployment and FAMLI, and produce the W-2 when the year closes. Our [small-employer payroll](/payroll/) page covers the rest." },
+      { "service": "irs-tax-resolution", "text": "Unopened IRS letters rarely improve with age. Ingrid reads them, writes back for you, prepares any returns that were never filed, and asks for penalty relief or an installment arrangement, all outlined under [IRS letters and resolution](/irs-tax-resolution/)." }
+    ]
+  },
+  "people": {
+    "h2": "An Enrolled Agent who opens the envelopes with you",
+    "paragraphs": [
+      "Ingrid's Enrolled Agent status dates to 2016. The IRS itself grants that credential, and it lets her speak for taxpayers on notices, collections and unfiled years. Bring the stack of letters, sealed or not, to an appointment in town, or email photos of them, and she will explain in plain words what each one is asking.",
+      "Usually one sit-down meeting, followed by phone calls, is all a Bellvue client needs. If talking it through in Spanish would feel more comfortable, Marcus Delgado can join the conversation. Arrive in an old truck and expect questions, because a '78 Bronco restoration is her own after-hours project."
+    ]
+  },
+  "faq": {
+    "h2": "Bellvue questions about letters, side gigs and Schedule C",
+    "items": [
+      { "q": "I have several IRS letters I have not opened. What should I do first?", "a": "Open them, or bring them to us sealed, and note the dates printed on each. Many notices carry response deadlines, and acting before those pass keeps more options available. Ingrid will sort them by urgency and tell you what each requires." },
+      { "q": "Does a small amount of side income need to be reported?", "a": "Generally all self-employment income is reportable, and once net earnings reach $400 in a year, self-employment tax applies. Whether or not a payer sends you a 1099 does not change that. We help you work out what to report and which expenses reduce it." },
+      { "q": "Is my little farm a business or a hobby?", "a": "The IRS weighs factors such as whether you run it in a businesslike way, keep good records and are genuinely trying to make a profit. The answer affects which expenses you can deduct. We look at your situation and help you keep records that support it." }
+    ]
+  },
+  "nearby": {
+    "h2": "Foothill and north-county neighbors",
+    "intro": "Laporte is just down the road, and these other nearby towns each have a page too.",
+    "cities": ["laporte", "wellington", "loveland", "timnath", "windsor"]
+  },
+  "cta": {
+    "h2": "Bring the letters and we will read them together",
+    "text": "A free 20-minute call is a low-pressure way to find out where you stand. You will hear plainly what happens next and what it would take to get current."
+  }
+}

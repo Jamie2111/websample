@@ -1,0 +1,141 @@
+{
+  "service": "bookkeeping",
+  "name": "Bookkeeping",
+  "title": "Bookkeeping Services in Fort Collins, Colorado | Halvorsen",
+  "metaDescription": "Fort Collins bookkeepers working in QuickBooks Online or Xero for local businesses. Reconciled accounts and reports by the 15th, plus catch-up work. Call today.",
+  "h1": "Bookkeeping Services in Fort Collins, Colorado",
+  "heroLead": "Halvorsen keeps the books for Northern Colorado contractors, cafes, breweries and salons in QuickBooks Online or Xero, with every account reconciled and last month's reports in hand by the 15th. If your records have slipped months behind, we start with a cleanup and then keep them current.",
+  "includes": {
+    "h2": "What monthly bookkeeping with us actually covers",
+    "intro": "Every client gets the same core routine, scaled to the size of the business and the number of accounts we touch.",
+    "items": [
+      {
+        "title": "Bank and credit card reconciliations",
+        "text": "Each checking, savings, credit card and loan account is matched line by line against its statement. Anything that refuses to tie out gets flagged with a question to you, never a guess."
+      },
+      {
+        "title": "Transaction coding you can read",
+        "text": "Your chart of accounts uses plain labels, so materials mean materials and owner draws never end up in office supplies. Coding rules get reviewed monthly, which keeps the same vendor landing in the same category."
+      },
+      {
+        "title": "Two reports, every month",
+        "text": "By the 15th you receive a P&L and a balance sheet for the prior month, along with a short note on anything unusual. You learn whether last month made money before the current one is half over."
+      },
+      {
+        "title": "QuickBooks Online or Xero, your pick",
+        "text": "We work in both platforms and can take over the file you already have. Owners still on desktop software or a spreadsheet can move to the cloud with us, bringing their history along where the data allows."
+      },
+      {
+        "title": "Catch-up and cleanup projects",
+        "text": "Unrecorded months or years get rebuilt from bank statements, receipts and old reports, starting with the earliest gap. When the backlog is gone, the file rolls straight into the monthly routine."
+      },
+      {
+        "title": "A year-end file ready for your preparer",
+        "text": "Because December is reconciled like any other month, your return starts from finished numbers instead of a shoebox. The handoff is short when our own tax side reads that file."
+      }
+    ]
+  },
+  "whoNeeds": {
+    "h2": "Fort Collins businesses that lean on us for their books",
+    "items": [
+      {
+        "name": "Contractors and trades",
+        "text": "HVAC, plumbing and roofing outfits juggle deposits, progress payments, supply house charges and subcontractor bills all at once. We sort those streams until it is obvious which jobs earned money and which ones lost it. Our post on [the contractor bookkeeping errors we fix most often](/bookkeeping-mistakes-northern-colorado-contractors/) shows where the trouble usually starts."
+      },
+      {
+        "name": "Restaurants and coffee shops",
+        "text": "Point-of-sale deposits, tips, card processing fees and food vendor invoices add up to hundreds of small entries a month. Every deposit gets tied back to its sales report, so food and labor costs become numbers you can act on."
+      },
+      {
+        "name": "Craft breweries",
+        "text": "Grain, hops, cans and kegs arrive in bulk, sales flow through a taproom and sometimes a distributor, and the equipment loan never sleeps. Keeping those lines separate lets the P&L reflect how the brewery really runs."
+      },
+      {
+        "name": "Salons and solo professionals",
+        "text": "Booth rent, retail product, commissions and service income each deserve their own line. For stylists, real estate agents and other one-person operations, a tidy monthly file mostly means a far calmer April."
+      }
+    ]
+  },
+  "signs": {
+    "h2": "Signs your books need outside help",
+    "items": [
+      "Nobody has reconciled the business checking account since last spring, or maybe ever.",
+      "Your lender asked for a profit and loss statement and you had to piece one together from bank downloads.",
+      "There is cash in the account, yet you cannot say which jobs, products or months produced it.",
+      "Receipts live in a truck console, a shoebox or a camera roll with no system behind them.",
+      "You postponed an equipment lease or loan application because pulling the financials would take weeks."
+    ]
+  },
+  "expert": {
+    "h2": "Who keeps your books",
+    "paragraphs": [
+      "Marcus Delgado, our Senior Bookkeeper, has handled client books here since 2019. He is a QuickBooks Online ProAdvisor and is fully bilingual, which helps when the office manager sending receipts prefers Spanish and the owner reading reports prefers English.",
+      "Ingrid Halvorsen, EA, reviews the work. She logged eight years in Denver, inside a regional CPA practice, before launching this firm in 2014, and she holds ProAdvisor status in QuickBooks Online along with Certified Advisor status in Xero. Her very first set of books belonged to her dad's roofing business, back when she was still a Loveland teenager.",
+      "Since one person stays on your file month after month, nobody asks you to re-explain your business every quarter."
+    ]
+  },
+  "howWeStart": {
+    "h2": "Getting your books on track, step by step",
+    "steps": [
+      {
+        "title": "A free 20-minute call",
+        "text": "Tell us which software you use, how many accounts you have and when they were last balanced. Priya is usually the voice on the other end."
+      },
+      {
+        "title": "A flat monthly quote",
+        "text": "Based on your accounts and transaction volume, we name one fixed monthly amount before any work begins. Any catch-up project is scoped and priced in advance as well."
+      },
+      {
+        "title": "Access and cleanup",
+        "text": "You grant us access to bank feeds and the accounting file. We repair the history first, so the monthly routine begins from balanced accounts."
+      },
+      {
+        "title": "The monthly close",
+        "text": "From then on, each month is reconciled and closed by the 15th, with reports in your inbox and our questions batched into a single email."
+      }
+    ]
+  },
+  "faq": {
+    "h2": "Bookkeeping questions from Fort Collins owners",
+    "items": [
+      {
+        "q": "Can you catch up books that are a year or more behind?",
+        "a": "Yes. We rebuild the missing months from bank and card statements, then fill gaps with whatever receipts and invoices you can locate. Each period has to tie out before we move to the next. If tax returns are also late, we line up the catch-up with filing so both finish together."
+      },
+      {
+        "q": "Do I have to switch to QuickBooks Online or Xero?",
+        "a": "If you already use one of them, you stay put. Owners on desktop software or spreadsheets will hear a recommendation to move to one of the two, because cloud access lets us work without emailing files back and forth."
+      },
+      {
+        "q": "How much of my time does this take each month?",
+        "a": "Usually a few minutes. We send one batch of questions about transactions we cannot identify, and you answer when convenient. Snapping receipts as you spend shrinks that list even further."
+      }
+    ]
+  },
+  "otherServices": {
+    "h2": "Services that build on clean books",
+    "items": [
+      {
+        "service": "tax-preparation",
+        "text": "Reconciled books turn tax season into a review instead of a rebuild, since your return draws on finished figures."
+      },
+      {
+        "service": "payroll",
+        "text": "When we run payroll as well, wages and employer taxes post to the ledger through Gusto and match every month."
+      },
+      {
+        "service": "irs-tax-resolution",
+        "text": "If old IRS balances are part of the mess, organized records give Ingrid the proof she needs to answer notices."
+      }
+    ]
+  },
+  "areas": {
+    "h2": "Bookkeeping clients around Northern Colorado",
+    "intro": "We keep books for owners in Fort Collins and the towns along I-25 and the foothills, and most of them never need to visit the office.",
+    "cities": ["loveland", "windsor", "timnath", "wellington", "laporte", "bellvue", "berthoud", "longmont"]
+  },
+  "cta": {
+    "h2": "Find out what clean books would take",
+    "text": "A short call is enough to size up your accounts and how far behind they are. You will hear back with a flat monthly quote, no obligation attached."
+  }
+}

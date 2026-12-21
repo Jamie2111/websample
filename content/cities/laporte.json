@@ -1,0 +1,57 @@
+{
+  "slug": "laporte",
+  "city": "Laporte",
+  "title": "Bookkeeping Services in Laporte, Colorado | Halvorsen",
+  "metaDescription": "Laporte, CO bookkeeping for river outfitters, small ranches and home-based trades. Summer catch-up, books closed by the 15th, and meetings minutes away.",
+  "h1": "Bookkeeping Services in Laporte, CO",
+  "heroLead": "Laporte outfitters, ranch families and tradespeople working from home count on Halvorsen to keep their monthly books straight, even through the summer rush. When the season winds down and the receipts are stacked high, Marcus can clear the backlog.",
+  "local": {
+    "h2": "Close to the canyon, close to our office",
+    "paragraphs": [
+      "Laporte sits where the Cache la Poudre River leaves the foothills, just northwest of Fort Collins, and Ted's Place marks the junction where CO-14 turns up the canyon while US-287 keeps heading north toward Wyoming. The community is unincorporated, so a lot of the commerce here runs from a shop behind the house or a barn on a few acres rather than a storefront.",
+      "That closeness matters. Our office is a quick drive down Overland Trail or College Avenue, and many Laporte owners would rather drop off a box of paperwork and talk face to face. We are happy to arrange that by appointment, and phone or video fills in during July weeks when the river is running and nobody can get away."
+    ]
+  },
+  "industries": {
+    "h2": "Laporte work that follows the seasons",
+    "items": [
+      { "name": "River and fishing outfitters", "text": "Rafting companies and fly-fishing guides earn most of their year between late spring and Labor Day, then spend winter paying for gear and insurance. A fall reconciliation shows what the season truly netted and what has to last until May." },
+      { "name": "Small ranches and hay operations", "text": "Livestock sales, feed, fencing and equipment repairs make for tangled records. Consistent categories turn that tangle into numbers a working ranch can actually use." },
+      { "name": "Home-based trades", "text": "Welders, mechanics and carpenters running a home shop tend to run household and shop purchases through one card. Separating the two is usually the first thing we fix." }
+    ]
+  },
+  "services": {
+    "h2": "Four services, one team just down the road",
+    "intro": "Bookkeeping comes first for most Laporte clients, and the other three services draw on that same set of records.",
+    "items": [
+      { "service": "bookkeeping", "text": "Monthly, Marcus ties out every bank and card transaction in QuickBooks Online (or Xero, if that is your system), then emails a P&L and balance sheet. If summer left you months behind, our [catch-up bookkeeping and cleanup](/bookkeeping/) brings everything current." },
+      { "service": "tax-preparation", "text": "Once the books are clean, Ingrid prepares your 1040, Schedule C or business return with the Colorado filing alongside it. See the [returns we prepare for Poudre Valley households](/tax-preparation/) and their businesses." },
+      { "service": "payroll", "text": "Seasonal guides come and go, and each one needs proper withholding at hiring and a W-2 or 1099 at year end. Gusto runs it all, Colorado FAMLI included, through our [payroll for seasonal crews](/payroll/)." },
+      { "service": "irs-tax-resolution", "text": "Missed a quarterly payment during a hectic July? Ingrid can answer the IRS letter, request penalty relief where it qualifies, or arrange an installment plan by way of our [resolving IRS notices](/irs-tax-resolution/) service." }
+    ]
+  },
+  "people": {
+    "h2": "Marcus keeps your ledger, in English or Spanish",
+    "paragraphs": [
+      "Laporte accounts usually land with Marcus Delgado, a QuickBooks Online ProAdvisor who came aboard as senior bookkeeper in 2019. Because the drive is so short, plenty of clients meet him at the office for the first review of their books, then shift to email and a brief monthly call once things are running smoothly.",
+      "He switches between Spanish and English without missing a beat, which helps ranch families and crews who prefer one or the other. For a fall catch-up project, a single sit-down to sort the summer's receipts together often saves several rounds of back-and-forth email."
+    ]
+  },
+  "faq": {
+    "h2": "What Laporte owners ask once the season slows",
+    "items": [
+      { "q": "Our books are a whole summer behind, or worse. Can you still help?", "a": "There is no cutoff. We can rebuild books from bank and card statements even when a full year or more is missing, beginning with the oldest month and working forward. After that, monthly bookkeeping keeps you current." },
+      { "q": "Should my seasonal guides be employees or contractors?", "a": "It depends on how much control you have over their work, such as schedules, equipment and how trips are run. Guides you direct closely are often employees. We review the details with you and set up payroll or 1099 tracking to match." },
+      { "q": "Can we meet in person instead of on video?", "a": "Absolutely. The Fort Collins office is only minutes from Laporte, and in-person meetings are available by appointment. Bring your folders and we will go through them with you at the table." }
+    ]
+  },
+  "nearby": {
+    "h2": "More towns near the Poudre and US-287",
+    "intro": "Neighbors to the west and north of Fort Collins each have a page as well.",
+    "cities": ["bellvue", "wellington", "timnath", "windsor", "loveland"]
+  },
+  "cta": {
+    "h2": "Bring your summer receipts in this fall",
+    "text": "A free call with Priya sets up the first meeting, and Marcus takes it from there. Stop by the office or stay on the phone, whichever is easier for you."
+  }
+}

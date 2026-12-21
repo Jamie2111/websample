@@ -1,0 +1,56 @@
+{
+  "slug": "windsor",
+  "city": "Windsor",
+  "title": "Bookkeeping & IRS Tax Help in Windsor, CO | Halvorsen",
+  "metaDescription": "Windsor agents and builders: get help with 1099 income, quarterly estimates and IRS letters from Enrolled Agent Ingrid Halvorsen. A short call comes first.",
+  "h1": "Bookkeeping and IRS Tax Help in Windsor, CO",
+  "heroLead": "Agents, builders and new owners in Windsor get paid in lumps with no tax withheld, yet the IRS expects its share four times a year. We keep the commission books straight, size your quarterly payments and answer the letters when something slips.",
+  "local": {
+    "h2": "A town on two counties and two highways",
+    "paragraphs": [
+      "Windsor straddles the Larimer and Weld county line, with part of town in each, so neighbors a few streets apart can deal with different county offices. It also means our Windsor clients sometimes have paperwork that seems to belong to two places at once.",
+      "Main Street is CO-392, the same road that runs west to I-25 and on into Fort Collins in about 20 minutes, while CO-257 crosses town heading north and south. Between those roads, new subdivisions keep going up, which is why so many Windsor households include a licensed agent, a builder, a lender or someone who just formed a first LLC."
+    ]
+  },
+  "industries": {
+    "h2": "Windsor's 1099 crowd",
+    "items": [
+      { "name": "Real estate agents", "text": "Brokerages report your gross commission on a 1099-NEC, but splits, desk fees, signs and mileage are yours to prove. We build categories around how agents really spend, so the deduction side is as complete as the income side." },
+      { "name": "Builders and subcontractors", "text": "Draws, retainage and supplier credit can make a profitable year look broke on paper. We reconcile job by job so taxable income is clear before each estimate comes due." },
+      { "name": "First-year LLCs", "text": "New owners often meet self-employment tax for the first time in April. We get the books and a payment schedule in place before that surprise arrives." }
+    ]
+  },
+  "services": {
+    "h2": "Four ways we help Windsor earners",
+    "intro": "Commission income touches every one of these, so they work best together.",
+    "items": [
+      { "service": "bookkeeping", "text": "Monthly [bookkeeping for agents and small builders](/bookkeeping/) ties each closing statement and supplier bill to the bank. That clean record is what we use to set your quarterly payment, so the number rests on facts rather than a hunch." },
+      { "service": "tax-preparation", "text": "We prepare the 1040 with Schedule C, or the 1120-S if you elected S corporation status, plus the Colorado return. Our [individual and business tax preparation](/tax-preparation/) includes a midyear check-in so estimates get adjusted after a big quarter." },
+      { "service": "payroll", "text": "When an agent adds a transaction coordinator or a builder hires a site lead, payroll has to be done properly. Priya handles [Gusto payroll and quarterly filings](/payroll/), including the owner's own paycheck inside an S corporation." },
+      { "service": "irs-tax-resolution", "text": "If a 1099 never made it onto your return, the IRS will usually mail a CP2000 proposing extra tax. Read our [guide to the CP2000 notice](/irs-cp2000-notice-fort-collins/) or let Ingrid respond through [IRS tax resolution](/irs-tax-resolution/)." }
+    ]
+  },
+  "people": {
+    "h2": "Let Ingrid be the one on hold with the IRS",
+    "paragraphs": [
+      "Ingrid holds the Enrolled Agent credential, which is granted by the IRS itself. With your signed power of attorney she can call the agency, pull your transcripts and negotiate for you. Windsor clients usually begin with a phone conversation, email a scan of whatever arrived, and set up an in-person meeting in Fort Collins if they prefer paper on a desk. From February through mid-April the office also opens weekday evenings and Saturday mornings."
+    ]
+  },
+  "faq": {
+    "h2": "Windsor questions that show up after closing season",
+    "items": [
+      { "q": "How much should I set aside from each commission check?", "a": "That depends on your bracket, your deductions and whether a spouse has withholding, so we avoid a one-size percentage. After reviewing last year's return and this year's pace, we give you a dollar figure per quarter and revisit it when volume changes." },
+      { "q": "I missed an estimated payment. Is it too late?", "a": "Pay as soon as you can. The underpayment penalty works like interest, growing the longer the gap runs, so a late payment still shrinks it. We can also recalculate the remaining quarters to keep the rest of the year on track." },
+      { "q": "Should I become an S corporation?", "a": "Sometimes. It can trim self-employment tax for agents with steady profit, but it adds payroll, a separate return and stricter bookkeeping. Ingrid runs the comparison with your real numbers before recommending it either way." }
+    ]
+  },
+  "nearby": {
+    "h2": "Other towns along our Windsor routes",
+    "intro": "From Severance down to Johnstown, owners around Windsor get the same EA-backed help.",
+    "cities": ["severance", "timnath", "johnstown", "greeley", "loveland"]
+  },
+  "cta": {
+    "h2": "Bring us the letter, or the 1099 pile",
+    "text": "On a short discovery call, Ingrid or Priya will look at what arrived and tell you the next step. New business clients can also have their two most recent returns reviewed for deductions that slipped by."
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "slug": "berthoud",
+  "city": "Berthoud",
+  "title": "Bookkeeping Services in Berthoud, CO | Halvorsen",
+  "metaDescription": "Spreadsheet books in Berthoud gone sideways? Halvorsen cleans up the backlog, moves you to QuickBooks or Xero, and closes each month by the 15th. Let's talk.",
+  "h1": "Bookkeeping Services in Berthoud, CO",
+  "heroLead": "Plenty of Berthoud owners have run their books out of a spreadsheet for years, and it held up until it didn't. Halvorsen untangles those files, moves everything into QuickBooks Online (or Xero, if you prefer) and keeps it current from then on.",
+  "local": {
+    "h2": "A small town on US-287 with big-town paperwork",
+    "paragraphs": [
+      "Berthoud sits on US-287 between Loveland and Longmont, close enough to both that many local businesses sell into three towns at once. Shops along the historic Mountain Avenue downtown, electricians and fencing crews living on acreage, and the horse properties in between tend to share one habit: the owner does the books at the kitchen table late at night.",
+      "That spreadsheet starts out tidy. Then a second bank account appears, a truck gets financed, customers start paying through an app, and by year three nobody knows which tab is the real one. A cleanup is the sensible first step, and it is usually less painful than people fear.",
+      "To reach us, head north on US-287 through Loveland or hop on I-25. Many Berthoud owners come in once with a box of statements, then handle the rest by phone and email."
+    ]
+  },
+  "industries": {
+    "h2": "Berthoud businesses whose books we untangle",
+    "items": [
+      {
+        "name": "Trades working from acreage",
+        "text": "Plumbers, electricians and welders whose shop sits next to the house tend to run everything through one card. We split business from personal, set up categories for materials and fuel, and record equipment as assets rather than expenses."
+      },
+      {
+        "name": "Main street retail",
+        "text": "Downtown gift shops, boutiques and cafes juggle register deposits, card fees and sales tax. We match each deposit to the day's register report so your profit and loss traces back to the till."
+      },
+      {
+        "name": "Small farms and horse properties",
+        "text": "An acreage with boarded horses or a few cattle raises a fair question: business or hobby? Clean records are how you show a profit motive, and they shorten that conversation at tax time."
+      }
+    ]
+  },
+  "services": {
+    "h2": "Four ways we help, starting with the mess",
+    "intro": "Cleanup comes first, and the rest builds on clean records.",
+    "items": [
+      {
+        "service": "bookkeeping",
+        "text": "We take your spreadsheet, statements and receipts, rebuild each missing month, and reconcile every account to the bank. Then [monthly bookkeeping for Berthoud owners](/bookkeeping/) closes the books by the 15th so the backlog never returns."
+      },
+      {
+        "service": "tax-preparation",
+        "text": "Catch-up work often turns up deductions that never reached past returns, like business mileage or the shop heater. Ingrid then prepares your 1040 and Schedule C, or your S corporation return, from corrected numbers through our [tax preparation service](/tax-preparation/)."
+      },
+      {
+        "service": "payroll",
+        "text": "Paying a helper in cash or by personal check? We can move that person onto proper Gusto payroll. Our [payroll setup for small crews](/payroll/) covers withholding, 941 filings and year-end forms so a first hire never becomes a first penalty."
+      },
+      {
+        "service": "irs-tax-resolution",
+        "text": "Years of do-it-yourself books sometimes hide an unfiled return or an unopened envelope. Ingrid can file what is missing and deal with the IRS directly through [IRS tax resolution](/irs-tax-resolution/), which is far easier with real numbers in hand."
+      }
+    ]
+  },
+  "people": {
+    "h2": "Marcus handles the cleanup, start to finish",
+    "paragraphs": [
+      "Most catch-up work for Berthoud clients lands on Marcus Delgado. He is the firm's senior bookkeeper, a QuickBooks Online ProAdvisor, and the person who opens a spreadsheet that has grown for six years and works out, tab by tab, what each column was meant to track.",
+      "It starts with a short call with Priya, then a working session with Marcus, at the office if you schedule a visit, or over video with your screen shared. Once the backlog is gone, Marcus stays on to reconcile your accounts each month, in Spanish if that suits your family or crew better."
+    ]
+  },
+  "faq": {
+    "h2": "Before you hand over the spreadsheet",
+    "items": [
+      {
+        "q": "How far behind can my books be before it is too late to fix them?",
+        "a": "There isn't really a cutoff. Bank statements alone are usually enough to rebuild a year. Further back simply means a longer first phase, and you will hear the likely scope on the first call."
+      },
+      {
+        "q": "Do I need to stop using my spreadsheet right away?",
+        "a": "No. Keep recording things the way you do now while Marcus works through the backlog. When the new file is caught up, we switch over on a set date and you can retire the spreadsheet for good."
+      },
+      {
+        "q": "Will I have to drive up to Fort Collins?",
+        "a": "Only if you want to. Some owners like to drop off paperwork in person, while others send everything electronically and never leave home."
+      }
+    ]
+  },
+  "nearby": {
+    "h2": "Neighbors of Berthoud we work with too",
+    "intro": "If your business straddles Berthoud and a neighboring town, the same people cover both.",
+    "cities": ["loveland", "johnstown", "mead", "longmont", "milliken"]
+  },
+  "cta": {
+    "h2": "Retire the spreadsheet this year",
+    "text": "Tell Priya what shape your books are in and she will sketch out how a cleanup would go. New to us as a business client? We will also review your two most recent returns free for deductions that slipped by."
+  }
+}

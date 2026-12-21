@@ -1,0 +1,145 @@
+{
+  "service": "irs-tax-resolution",
+  "name": "IRS Tax Resolution",
+  "title": "IRS Tax Resolution in Fort Collins, Colorado | Halvorsen",
+  "metaDescription": "IRS letter, back taxes or unfiled returns? A Fort Collins Enrolled Agent handles notices, payment plans and penalty relief. Send us the letter and call today.",
+  "h1": "IRS Tax Resolution Services in Fort Collins, Colorado",
+  "heroLead": "A letter from the IRS is easier to face with an Enrolled Agent beside you. Ingrid Halvorsen, EA, reads the notice, deals with the IRS directly, prepares whatever returns are missing and arranges a payment plan or penalty relief that matches what you can really pay.",
+  "includes": {
+    "h2": "How we resolve IRS problems",
+    "intro": "Most cases begin with one notice. Here is what we can take off your plate from that point.",
+    "items": [
+      {
+        "title": "Notice and letter review",
+        "text": "We read every page, pull your IRS transcripts and explain in plain terms what the agency thinks you owe and why. Plenty of notices can be settled in writing once the facts are lined up."
+      },
+      {
+        "title": "Power of attorney and representation",
+        "text": "With a signed Form 2848, Ingrid becomes your authorized voice with the agency, so correspondence and calls about your case go to her instead of landing on you."
+      },
+      {
+        "title": "Unfiled back returns",
+        "text": "We rebuild income from IRS wage and income transcripts, bank records and whatever paperwork survives, then prepare the missing federal and Colorado returns."
+      },
+      {
+        "title": "Payment plans",
+        "text": "When a balance cannot be paid at once, we request an installment agreement sized to your budget and make sure the terms are ones you can keep."
+      },
+      {
+        "title": "Penalty relief",
+        "text": "First-time abatement and reasonable cause requests can remove failure-to-file and failure-to-pay penalties for people who qualify. We test for both before any balance gets paid."
+      },
+      {
+        "title": "Underreported income notices",
+        "text": "A CP2000 proposes extra tax when your return does not match what employers, banks or brokers reported. We compare the figures line by line and answer with documents when the IRS has it wrong. See our [plain-English guide to the CP2000 letter](/irs-cp2000-notice-fort-collins/) for deadlines and choices."
+      }
+    ]
+  },
+  "whoNeeds": {
+    "h2": "People who call us about the IRS",
+    "items": [
+      {
+        "name": "Owners with unfiled years",
+        "text": "Business got busy, one year slipped, then a couple more followed. We get you current in an orderly sequence, oldest problems first."
+      },
+      {
+        "name": "Employers behind on payroll taxes",
+        "text": "Missed 941 deposits draw quick IRS attention, and part of that debt can become a personal liability for the owner. These cases get our fastest response."
+      },
+      {
+        "name": "Anyone holding a CP2000 or audit letter",
+        "text": "A proposed adjustment or a request for records comes with a response date printed on it. We help you meet that date with an organized reply."
+      },
+      {
+        "name": "Families with a bill they cannot pay",
+        "text": "An unexpected balance after a side business took off or a stock sale went unreported is more common than people think. A payment plan often turns it into a manageable monthly amount."
+      }
+    ]
+  },
+  "signs": {
+    "h2": "Signs it is time to get an Enrolled Agent involved",
+    "items": [
+      "An IRS envelope has been sitting unopened on the kitchen counter for weeks.",
+      "The letter uses the words levy, lien or final notice.",
+      "You have gone two or more years without filing and do not know where to begin.",
+      "The IRS says you owe tax on income you do not recognize.",
+      "Your business skipped payroll tax deposits and the balance keeps climbing."
+    ]
+  },
+  "expert": {
+    "h2": "Represented by Ingrid Halvorsen, EA",
+    "paragraphs": [
+      "An EA may practice before the IRS without the limits placed on most preparers, so Ingrid can represent you in audits, collections and appeals no matter which state you live in. She has held the credential since 2016 and belongs to NAEA, the professional association for EAs.",
+      "Her approach is practical. She weighs what the IRS can prove, what you can document and what you can afford, then chooses the least painful route to a closed case. You stay informed by email, with answers inside one business day.",
+      "If a client or a relative is more at ease in Spanish, Marcus can join the conversation so every detail lands clearly."
+    ]
+  },
+  "howWeStart": {
+    "h2": "Your first weeks with an IRS case",
+    "steps": [
+      {
+        "title": "Confidential first call",
+        "text": "Tell us which notices you have and which years are open. Twenty minutes is usually enough to see the shape of the problem."
+      },
+      {
+        "title": "Flat fee and authorization",
+        "text": "We quote the case at a flat fee agreed in advance, then you sign Form 2848 so Ingrid can pull transcripts and talk with the IRS."
+      },
+      {
+        "title": "Get compliant",
+        "text": "Missing returns are prepared and filed first, because the IRS rarely grants a payment plan or relief while returns are outstanding."
+      },
+      {
+        "title": "Resolve and stay resolved",
+        "text": "Ingrid negotiates the installment agreement or relief request, and then we set up bookkeeping or estimated payments so the same trouble does not return."
+      }
+    ]
+  },
+  "faq": {
+    "h2": "IRS questions people ask us first",
+    "items": [
+      {
+        "q": "Can you help if I haven't filed taxes in a few years?",
+        "a": "Yes, and it is one of the most frequent reasons people call. We pull your IRS records to see what was reported under your name, prepare the missing returns, and then handle any balance as a single plan. The IRS generally concentrates on the most recent six years, so the project is often smaller than it feels."
+      },
+      {
+        "q": "Will the IRS keep contacting me once you are involved?",
+        "a": "With your Form 2848 on file, the IRS should direct contact about the covered matters to Ingrid. You will still get copies of mailed notices, and we ask you to forward them as they arrive."
+      },
+      {
+        "q": "Do I really have to answer a CP2000?",
+        "a": "Yes. Every CP2000 carries a response date, and once it passes the IRS can assess the proposed tax. You may agree, partly agree or dispute it, and we help you pick the right reply."
+      },
+      {
+        "q": "Can you get my penalties removed?",
+        "a": "Sometimes. If you had no penalties in the three prior years, first-time abatement may wipe out failure-to-file and failure-to-pay penalties. Otherwise we look for reasonable cause, such as a serious illness or a disaster, and document it."
+      }
+    ]
+  },
+  "otherServices": {
+    "h2": "Keeping the IRS out of your mailbox",
+    "items": [
+      {
+        "service": "tax-preparation",
+        "text": "Filing on time with us each year keeps a payment plan in good standing once you are current."
+      },
+      {
+        "service": "bookkeeping",
+        "text": "Monthly books leave you ready to answer any future IRS question in hours rather than weeks."
+      },
+      {
+        "service": "payroll",
+        "text": "Employers who fell behind on payroll taxes can move pay runs to Gusto with us so deposits happen on schedule."
+      }
+    ]
+  },
+  "areas": {
+    "h2": "IRS help from Laporte to Frederick",
+    "intro": "Representation runs through phone, fax and mail with the IRS, so you do not need to live near our office. We work with clients from the Carbon Valley towns up to the mouth of the Poudre Canyon.",
+    "cities": ["longmont", "firestone", "frederick", "mead", "johnstown", "greeley", "loveland", "laporte"]
+  },
+  "cta": {
+    "h2": "Stop dreading the mailbox",
+    "text": "Snap a photo of the letter and set up a free call. We will explain what it means and what needs to happen before its deadline."
+  }
+}

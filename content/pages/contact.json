@@ -1,0 +1,37 @@
+{
+  "title": "Contact Our Fort Collins, CO Tax Office | Halvorsen",
+  "metaDescription": "Reach Halvorsen Tax & Bookkeeping in Fort Collins: book a free 20-minute call, email, or visit by appointment. English or Spanish, answered next business day.",
+  "h1": "Contact Halvorsen Tax & Bookkeeping in Fort Collins, CO",
+  "heroLead": "Pick a time for a free call, send an email, or ring the office. Whichever you choose, a person on our team will get back to you by the end of the next business day.",
+  "calendar": {
+    "h2": "Grab a spot on the calendar",
+    "text": "The calendar below is for our 20-minute discovery call, which costs nothing. Choose an open slot and add a sentence about what prompted you to reach out, so we can come to the call prepared."
+  },
+  "visit": {
+    "h2": "Meeting at the office",
+    "paragraphs": [
+      "We see clients in person at 418 Larkspur Lane, Suite 200, by appointment only. Booking ahead means whoever handles your file is free and has it open when you walk in.",
+      "From February 1 to April 15 we keep later weekday hours and open Saturday mornings, which makes it easier to fit a meeting around a workday."
+    ]
+  },
+  "expect": {
+    "h2": "What happens after you reach out",
+    "items": [
+      {
+        "title": "On the call",
+        "text": "Priya or Ingrid will ask what is going on, which services you need, and how far behind things are, if at all. You will hang up knowing whether we fit and what the next step looks like."
+      },
+      {
+        "title": "Helpful to have nearby",
+        "text": "Your latest tax return, the name of your accounting or payroll software, and any letter from the IRS or the Colorado Department of Revenue. None of it is required; a rough picture is plenty to start."
+      },
+      {
+        "title": "How quickly we answer",
+        "text": "Emails and voicemails get a response within one business day. Write to us on a Friday afternoon and you can expect to hear back on Monday."
+      }
+    ]
+  },
+  "spanish": {
+    "text": "Si prefiere recibir atención en español, llámenos o escríbanos y pida hablar con Marcus."
+  }
+}

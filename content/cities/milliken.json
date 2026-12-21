@@ -1,0 +1,94 @@
+{
+  "slug": "milliken",
+  "city": "Milliken",
+  "title": "Bookkeeping and Tax Prep in Milliken, CO | Halvorsen",
+  "metaDescription": "Milliken family businesses: bring us your kitchen-table books and we tidy them for a clean return, prepared by an Enrolled Agent. Book a free call to start.",
+  "h1": "Bookkeeping and Tax Prep in Milliken, CO",
+  "heroLead": "Plenty of Milliken businesses are run from a farmhouse table with a laptop, a shoebox of receipts and a spouse who handles deposits. We turn that year of records into books a tax return can stand on, then prepare the return ourselves.",
+  "local": {
+    "h2": "Small-town Milliken, still close to the farm",
+    "paragraphs": [
+      "Milliken sits on CO-60 between Johnstown and Greeley, a Weld County town where irrigated fields begin right where the streets end. Many families go back generations here, and plenty of local businesses grew out of that rural work: equipment repair, excavation, fencing and small remodeling outfits.",
+      "What these owners tend to share is a habit of doing the bookkeeping themselves, at night, after the real work is done. That works fine most of the year. Trouble shows up in February, when the return needs categories that add up, accounts that reconcile and a mileage log that actually exists. Most Milliken clients send files through a secure portal and talk with us by phone rather than driving to Fort Collins."
+    ]
+  },
+  "industries": {
+    "h2": "Milliken work that crosses our desk",
+    "items": [
+      {
+        "name": "Small contractors",
+        "text": "Excavators, fencers, roofers and remodelers running one truck or a few. Their records are often close to right, so a year-end tune-up is quick rather than painful."
+      },
+      {
+        "name": "Family-run shops",
+        "text": "A welding shop out back, a small engine repair bay, a catering sideline. We pull household spending apart from business spending so deductions hold their ground."
+      },
+      {
+        "name": "Home-based services",
+        "text": "House cleaners, in-home childcare providers and online sellers working from a spare bedroom. They usually want help sorting which home costs count on a Schedule C."
+      }
+    ]
+  },
+  "services": {
+    "h2": "From the shoebox to a filed return",
+    "intro": "Hand us the whole year at once, or stay on for monthly help once things are tidy.",
+    "items": [
+      {
+        "service": "bookkeeping",
+        "text": "If you like keeping your own books, we review them before tax season, fix miscategorized transactions and reconcile each account to its statements. Owners who would rather quit doing it can switch to [ongoing monthly bookkeeping](/bookkeeping/) at a flat fee settled before we begin."
+      },
+      {
+        "service": "tax-preparation",
+        "text": "Ingrid files the business return, whether a Schedule C, a 1065 or an 1120-S, together with the state return, working from cleaned-up numbers instead of a spreadsheet summary. A midyear check-in keeps estimated payments from ambushing you, the whole idea behind our [year-round tax preparation](/tax-preparation/)."
+      },
+      {
+        "service": "payroll",
+        "text": "Hiring a seasonal helper, or paying a family member the proper way, brings payroll filings into the picture. We run it through Gusto and look after the [quarterly filings and W-2s for small employers](/payroll/), including Colorado unemployment and FAMLI."
+      },
+      {
+        "service": "irs-tax-resolution",
+        "text": "Keeping the books solo sometimes means a skipped year, or a notice that sat unopened in a drawer. As an Enrolled Agent, Ingrid can speak with the IRS for you and sort out [back returns and payment plans](/irs-tax-resolution/)."
+      }
+    ]
+  },
+  "people": {
+    "h2": "Priya answers first, Ingrid signs the return",
+    "paragraphs": [
+      "Your first conversation will most likely be with Priya Raman, who has run payroll and client services here since 2021. She learns what records you have, explains how to send files safely, and sets a realistic handoff date so your year-end package does not arrive in the last week of March.",
+      "The return itself is prepared by Ingrid Halvorsen, our owner and an Enrolled Agent. Back in high school she handled the ledgers for her dad's roofing outfit, so a ledger kept between dinner and bedtime does not faze her. Talk with her by phone or video, or come by the office if you call ahead. Spanish speakers can ask for Marcus, who is fully bilingual."
+    ]
+  },
+  "faq": {
+    "h2": "Before you hand over the shoebox",
+    "items": [
+      {
+        "q": "I already keep my own QuickBooks file. Will you take it over?",
+        "a": "Only if you want us to. Many Milliken owners keep entering their own transactions all year and just have us review and correct the file before the return. We show you every change, so next year goes smoother."
+      },
+      {
+        "q": "What do you need from me at year-end?",
+        "a": "All twelve months of bank and card statements, loan statements, any 1099s you received, payroll reports if you had employees, and your own records or software file. Priya sends a short checklist, so there is no guessing."
+      },
+      {
+        "q": "Can my spouse and I file our personal return with you too?",
+        "a": "Yes. Most owners we work with file a joint 1040 that includes the business, and doing both together keeps the numbers consistent. Rentals and stock sales fit on that return too."
+      }
+    ]
+  },
+  "nearby": {
+    "h2": "Down CO-60 and a little beyond",
+    "intro": "We also work with owners in the towns where Milliken families commute and shop.",
+    "cities": [
+      "johnstown",
+      "evans",
+      "greeley",
+      "windsor",
+      "berthoud",
+      "mead"
+    ]
+  },
+  "cta": {
+    "h2": "Clear the year-end pile off the table",
+    "text": "A free call with Priya is the simplest way to learn how far your records are from ready. If you are a new business client, we will also comb your two most recent returns for deductions that slipped past."
+  }
+}

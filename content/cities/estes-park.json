@@ -1,0 +1,87 @@
+{
+  "slug": "estes-park",
+  "city": "Estes Park",
+  "title": "Bookkeeping & Tax Prep in Estes Park, CO | Halvorsen",
+  "metaDescription": "Estes Park lodging, shops, outfitters and rental owners: Halvorsen plans cash flow and estimated taxes around a seasonal year, by phone or video from day one.",
+  "h1": "Bookkeeping and Tax Preparation in Estes Park, CO",
+  "heroLead": "Estes Park businesses earn most of their year in a few busy months, then live on it through a quiet winter. Halvorsen keeps the books, plans quarterly estimates and prepares returns with that rhythm in mind, almost entirely by phone and video.",
+  "local": {
+    "h2": "A gateway town with a summer-shaped calendar",
+    "paragraphs": [
+      "Estes Park is the front door to Rocky Mountain National Park, and its economy follows the visitors. Summer and early fall bring full motels, busy taffy and souvenir shops on Elkhorn Avenue, and outfitters booking every guided hike and fly fishing trip they can staff. By November, with Trail Ridge Road closed and the elk rut over, plenty of storefronts trim hours or close for weeks.",
+      "Getting here from Fort Collins means US-34 up the Big Thompson Canyon from Loveland, or US-36 from Lyons, and nobody wants to make that drive for a thirty-minute meeting in January. Most of our Estes Park clients never make that trip, since phone, video and shared documents do the job."
+    ]
+  },
+  "industries": {
+    "h2": "Who we work with in the Estes Valley",
+    "items": [
+      {
+        "name": "Lodging and cabins",
+        "text": "Motels, cabin resorts and B&Bs collect lodging taxes and take deposits for future stays. We track advance deposits separately so a strong spring of bookings is not mistaken for summer profit."
+      },
+      {
+        "name": "Shops and outfitters",
+        "text": "Retailers and guide services buy inventory and gear months before the first tourist shows up. Monthly books show how much of that spending you can carry and roughly when the cash comes back."
+      },
+      {
+        "name": "Short-term rental owners",
+        "text": "Nightly cabin and condo rentals raise their own tax questions. We track income by property and booking platform, separate repairs from improvements, and keep the paper trail that supports your deductions."
+      }
+    ]
+  },
+  "services": {
+    "h2": "Planning a full year from one busy season",
+    "intro": "Each service here is shaped around income that arrives unevenly.",
+    "items": [
+      {
+        "service": "bookkeeping",
+        "text": "We close your books by the 15th every month, the slow ones included, so you can compare this August with last August and see winter coming. With [year-round bookkeeping](/bookkeeping/) you will know in September how much cash has to last until Memorial Day."
+      },
+      {
+        "service": "tax-preparation",
+        "text": "Seasonal income makes estimated taxes awkward, since four equal payments rarely match when the money actually comes in. Our [tax preparation and planning check-ins](/tax-preparation/) size each estimate to the season and put rental income on the right schedule of your return."
+      },
+      {
+        "service": "payroll",
+        "text": "Staffing up in May and down in October packs a lot of onboarding and final paychecks into a few weeks. [Seasonal payroll through Gusto](/payroll/) takes care of the hires, the departures, every 941 and the state unemployment reports without extra work on your end."
+      },
+      {
+        "service": "irs-tax-resolution",
+        "text": "A thin winter sometimes means an estimated payment gets skipped and a penalty notice follows in spring. If that has happened, Ingrid can handle [IRS notices and penalty relief](/irs-tax-resolution/) as your Enrolled Agent, including asking for a payment plan that fits the off-season."
+      }
+    ]
+  },
+  "people": {
+    "h2": "Ingrid knows the canyon road and your numbers",
+    "paragraphs": [
+      "Ingrid Halvorsen, EA, the firm's owner, usually handles planning and returns for Estes Park clients herself. A Loveland native, she grew up near the mouth of the Big Thompson Canyon and has skied enough high-country winters to know how a mountain town's year runs.",
+      "Conversations happen over video, scheduled around your busy season. A common rhythm: a planning call in spring before you hire, a check-in after Labor Day once summer numbers are in, and a quick call before the January estimate is due. Marcus keeps the monthly books current in between, in English or Spanish."
+    ]
+  },
+  "faq": {
+    "h2": "What Estes Park owners ask us in the off-season",
+    "items": [
+      {
+        "q": "Do I have to pay the same estimated tax every quarter?",
+        "a": "Not necessarily. The IRS lets taxpayers with uneven income base each payment on what was actually earned so far that year, which can mean smaller spring payments and larger ones after summer. Ingrid will say whether that method suits you and keep the supporting worksheets."
+      },
+      {
+        "q": "How is income from my rental cabin taxed?",
+        "a": "It depends on how long guests usually stay and what services you provide. Many short-term rentals are reported on Schedule E, but hotel-style services can move the income to Schedule C and bring self-employment tax with it. We look at how your rental really operates before deciding."
+      },
+      {
+        "q": "Can we really do everything without meeting in person?",
+        "a": "Yes. Documents come to us electronically, we talk on the phone or over video, and you sign online. If you are down in Fort Collins anyway, stop by; just call ahead."
+      }
+    ]
+  },
+  "nearby": {
+    "h2": "Down the canyons from Estes Park",
+    "intro": "We also work with businesses along both main roads out of the mountains.",
+    "cities": ["lyons", "loveland", "longmont", "berthoud"]
+  },
+  "cta": {
+    "h2": "Plan for winter while it is still summer",
+    "text": "A short call now can settle how much to set aside for estimates and how long your cash needs to last. Choose a slot that works around your season."
+  }
+}

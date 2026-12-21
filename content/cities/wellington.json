@@ -1,0 +1,56 @@
+{
+  "slug": "wellington",
+  "city": "Wellington",
+  "title": "Bookkeeping Services in Wellington, CO | Halvorsen",
+  "metaDescription": "Running a business from your Wellington home? Marcus Delgado sets up clean books from day one and keeps business and family spending apart. Hablamos español.",
+  "h1": "Bookkeeping Services in Wellington, CO",
+  "heroLead": "Plenty of Wellington businesses start at the kitchen table, in the garage or out of a pickup. We set up books that keep company money and household money in separate lanes, so tax time becomes a quick sort instead of an excavation.",
+  "local": {
+    "h2": "Wellington, just up I-25 from the city",
+    "paragraphs": [
+      "Wellington sits north of Fort Collins along I-25, with CO-1 offering a quieter back road southwest toward US-287 and the north edge of the city. Our office is about a 25-minute drive away. The town has grown fast, and many newer households pair a commute south with a small business run from home.",
+      "That mix creates a specific bookkeeping problem. When one debit card buys groceries, drywall and a software subscription in the same afternoon, the records blur, and both deductions and personal spending get misjudged. The contractors, home child care providers, online sellers and consultants we serve here mostly need a clean starting point and someone checking it every month."
+    ]
+  },
+  "industries": {
+    "h2": "Home-based and growing in Wellington",
+    "items": [
+      { "name": "Contractors working out of the garage", "text": "Tools, trailers and a truck that also handles the school run need a clear rule for what counts as business. We document vehicle use and equipment so deductions hold up if the IRS ever asks." },
+      { "name": "Home daycares and studios", "text": "A licensed home daycare or a backyard music studio can deduct part of the house, but only with a sensible space and time calculation. We keep that math on file instead of reinventing it every spring." },
+      { "name": "Online sellers and side ventures", "text": "Craft shops, resale businesses and freelance gigs tend to begin as hobbies and grow into real income. We help draw that line, get a separate account opened and record sales from each platform." }
+    ]
+  },
+  "services": {
+    "h2": "Starting your Wellington books on the right foot",
+    "intro": "We begin with setup, then layer on other services as the business needs them.",
+    "items": [
+      { "service": "bookkeeping", "text": "Marcus opens a fresh QuickBooks Online or Xero file, connects only the business accounts and writes simple rules for the occasional shared purchase. Our [bookkeeping service](/bookkeeping/) then closes each month and sends a report you can read over coffee." },
+      { "service": "tax-preparation", "text": "Home office, vehicle and equipment deductions are where home-based returns most often go sideways. We prepare your [Schedule C and Colorado return](/tax-preparation/) from records that already keep the two worlds apart." },
+      { "service": "payroll", "text": "Hiring a first helper, or paying a spouse who works in the business, raises payroll questions fast. Priya can launch [small-business payroll](/payroll/) with a single employee and scale it as you grow." },
+      { "service": "irs-tax-resolution", "text": "Blended accounts sometimes lead to underreported income or disallowed expenses a few years down the road. If a letter appears, our [help with IRS notices](/irs-tax-resolution/) puts an Enrolled Agent between you and the agency." }
+    ]
+  },
+  "people": {
+    "h2": "Marcus sets you up and stays on your file",
+    "paragraphs": [
+      "Most Wellington setups land with Marcus Delgado, senior bookkeeper here since 2019, who holds ProAdvisor status for QuickBooks Online. He spends the first month learning how you actually work, then keeps your file month after month, so you are never reexplaining the business to a stranger. Most check-ins are phone or video calls that fit around a commute, and he is glad to hold any of them in Spanish. When sitting down together helps, Marcus books a time at the office in Fort Collins."
+    ]
+  },
+  "faq": {
+    "h2": "Before you open that second bank account",
+    "items": [
+      { "q": "Do I really need a separate business bank account?", "a": "A sole proprietor is not legally required to have one, but it is the single best habit for clean books. It makes deductions easy to prove and stops the business from quietly paying household bills." },
+      { "q": "I mixed everything together for a year. Now what?", "a": "Marcus goes through the statements line by line, tagging each transaction as business or personal and asking you about the unclear ones. Personal items paid from the business account become owner draws, and business costs paid personally become owner contributions." },
+      { "q": "Can I deduct my home office?", "a": "If a space is used regularly and exclusively for the business, usually yes, with a special rule for home daycares. We help you choose between the simplified method and actual expenses and keep the measurements on file." }
+    ]
+  },
+  "nearby": {
+    "h2": "Close to Wellington",
+    "intro": "We also work with owners west toward Laporte and east across the farm roads to Ault and Severance.",
+    "cities": ["laporte", "severance", "ault", "timnath", "bellvue"]
+  },
+  "cta": {
+    "h2": "Set up your Wellington books right the first time",
+    "text": "On a 20-minute call we will look at how money moves through your household and business today and what a clean split would take."
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "evans",
+  "city": "Evans",
+  "title": "Bilingual Bookkeeping & Tax Services in Evans, CO | Halvorsen",
+  "metaDescription": "Evans landscapers, builders and family businesses: bookkeeping, payroll and tax returns in English or Spanish with Marcus at Halvorsen. Set up a quick call.",
+  "h1": "Bilingual Bookkeeping and Tax Services in Evans, CO",
+  "heroLead": "In Evans, plenty of business owners would rather talk numbers in Spanish, and some switch languages mid-sentence. At Halvorsen you can do either, with books, payroll and taxes handled by people who know the trades that keep this town busy.",
+  "local": {
+    "h2": "Greeley's neighbor to the south, strung along US-85",
+    "paragraphs": [
+      "Evans runs along US-85 on Greeley's southern edge, with the South Platte River along its eastern side. Its economy leans on people who build and maintain things: landscaping crews, framers, concrete and drywall outfits, auto shops, and family businesses where a husband, wife and grown kids all take a turn with the paperwork.",
+      "Work here is seasonal in its own way. Landscaping and outdoor construction run hard from spring through fall, then shift to snow removal, holiday lighting or a slower winter. Fort Collins is a reasonable drive west and north, but most Evans owners prefer phone or video calls, and Ingrid sometimes heads out to see a job site in person when that tells her more than a spreadsheet would."
+    ]
+  },
+  "industries": {
+    "h2": "The crews and family shops of Evans",
+    "items": [
+      {
+        "name": "Landscaping",
+        "text": "Seasonal crews, truck and trailer payments, and a mix of cash and card income make landscaping books tricky. We set them up so you can see which jobs actually made money and what equipment you can afford next spring."
+      },
+      {
+        "name": "Construction subcontractors",
+        "text": "Framers, roofers and concrete crews often get paid by general contractors who ask for a W-9 and send a 1099. We tie those 1099s back to your deposits so your return matches what the IRS already has on file."
+      },
+      {
+        "name": "Family-run businesses",
+        "text": "When relatives work in the business, wages and taxes need extra care, especially for teenagers on the payroll or a spouse who helps part-time. We make sure every family member on the books is paid and reported correctly."
+      }
+    ]
+  },
+  "services": {
+    "h2": "Everything we do, in either language",
+    "intro": "Each of the four is available in whichever language you prefer, including reports and email.",
+    "items": [
+      {
+        "service": "bookkeeping",
+        "text": "Marcus sets up QuickBooks Online or Xero, reconciles your accounts, and walks you through the monthly P&L in Spanish if you like. [Bookkeeping for Evans contractors](/bookkeeping/) also tracks profit by job and cost by truck."
+      },
+      {
+        "service": "tax-preparation",
+        "text": "We handle personal 1040s with a Schedule C, partnership and S corporation returns, and the matching Colorado filings. Ingrid also checks for write-offs trades often overlook, such as safety gear, tools and phone bills, through our [tax preparation for families and businesses](/tax-preparation/)."
+      },
+      {
+        "service": "payroll",
+        "text": "Plenty of Evans crews grow from two people to eight in a single spring. Our [payroll services through Gusto](/payroll/) keep pace with every new hire and each quarterly filing, and Marcus can explain a pay stub to an employee in Spanish."
+      },
+      {
+        "service": "irs-tax-resolution",
+        "text": "An IRS letter is stressful in any language. Marcus can explain what it means first, and then Ingrid, an Enrolled Agent, can answer it for you through our [IRS tax resolution help](/irs-tax-resolution/)."
+      }
+    ]
+  },
+  "people": {
+    "h2": "Marcus, in Spanish or English",
+    "paragraphs": [
+      "Marcus Delgado joined Halvorsen as Senior Bookkeeper in 2019 and is certified as a ProAdvisor in QuickBooks Online. For many Evans clients he is the main contact from month to month: the one who reconciles the accounts, asks about unclear charges, and explains the reports in whichever language is easier.",
+      "Si prefiere hablar en español, Marcus le atiende con gusto. Meetings usually happen by phone or video, visits to our Fort Collins office can be arranged ahead of time, and Ingrid joins in when a business is buying equipment, taking on a big project or facing a tax question."
+    ]
+  },
+  "faq": {
+    "h2": "Questions Evans owners bring to Marcus",
+    "items": [
+      {
+        "q": "Can my tax return and reports be in Spanish?",
+        "a": "Partly. The IRS publishes a Spanish-language version of the individual Form 1040, though business returns are filed in English. Either way, Marcus can go through your return and monthly reports with you in Spanish, and emails can come in Spanish too."
+      },
+      {
+        "q": "I pay some workers in cash. Is that a problem?",
+        "a": "It can be, if they are really employees or if the payments never get recorded. We help you decide who is an employee and who is a contractor, then put those payments on the books properly so you can deduct them."
+      },
+      {
+        "q": "Is a one-truck business too small for you?",
+        "a": "Not at all. A one-truck operation is exactly the kind of business we set up for, and clean books at that size make the jump to a second crew much easier."
+      }
+    ]
+  },
+  "nearby": {
+    "h2": "Next door to Evans",
+    "intro": "Weld County neighbors get the same bilingual service.",
+    "cities": ["greeley", "milliken", "johnstown", "windsor"]
+  },
+  "cta": {
+    "h2": "Hablemos, or let's talk",
+    "text": "Call and ask for Marcus in Spanish or English, or pick a time that suits you. New business clients can have their last two returns reviewed for missed deductions at no charge."
+  }
+}

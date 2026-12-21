@@ -1,0 +1,94 @@
+{
+  "slug": "mead",
+  "city": "Mead",
+  "title": "Bookkeeping Services in Mead, CO: QBO and Xero | Halvorsen",
+  "metaDescription": "Mead bookkeeping for home-based professionals and contractors: QuickBooks Online or Xero set up right, with last month closed before the 15th. Book a call.",
+  "h1": "Bookkeeping Services in Mead, CO",
+  "heroLead": "Mead has grown from a farm town into a place where people run consulting practices from the guest room and drive I-25 to job sites. We pick the accounting software that suits how you work, set it up properly and finish last month's numbers before the 15th.",
+  "local": {
+    "h2": "Where I-25 meets CO-66",
+    "paragraphs": [
+      "Mead sits in southern Weld County right where CO-66 crosses I-25, close enough to Longmont that many residents work and shop there, and an easy run north to Fort Collins. Not long ago it was mostly farm ground around a small old town center. Today new neighborhoods keep filling in the fields around it.",
+      "That shift brought a different kind of owner. Many are former commuters who went independent: engineers, marketing consultants, therapists, IT contractors, and tradespeople who park a work van in the driveway. They are comfortable with software but rarely have time to configure it, and a careless setup quietly produces wrong numbers for years."
+    ]
+  },
+  "industries": {
+    "h2": "Mead businesses we keep current",
+    "items": [
+      {
+        "name": "Consultants and solo professionals",
+        "text": "Designers, engineers and coaches who bill by the hour or by the project. We connect invoicing to the books so you can see who owes you and what each client is worth."
+      },
+      {
+        "name": "Contractors on the I-25 corridor",
+        "text": "Electricians, plumbers and remodelers with jobs anywhere from Longmont to Johnstown. Job tracking and mileage records matter here, because so much of the cost is time spent driving."
+      },
+      {
+        "name": "Therapists and wellness practices",
+        "text": "Counselors, massage therapists and personal trainers who rent a room or see clients at home. Their books are usually simple, a good fit for a lean Xero or QuickBooks file."
+      }
+    ]
+  },
+  "services": {
+    "h2": "How we keep Mead books on schedule",
+    "intro": "Every service below runs off one monthly close, so the numbers agree everywhere they appear.",
+    "items": [
+      {
+        "service": "bookkeeping",
+        "text": "Each month Marcus ties every bank and card account to its statement, checks the categories and sends your income statement and balance sheet by mid-month. Learn more about our [QuickBooks Online and Xero bookkeeping](/bookkeeping/), including cleanup when a file has fallen behind."
+      },
+      {
+        "service": "tax-preparation",
+        "text": "Because the books close monthly, Ingrid can hold a planning check-in each fall using real figures instead of estimates. That makes [tax preparation for self-employed professionals](/tax-preparation/) quicker in spring and keeps quarterly estimates closer to the mark."
+      },
+      {
+        "service": "payroll",
+        "text": "When you hire an assistant or a second technician, we add Gusto and link it to your accounting file so wages post correctly on every pay date. Our [Gusto payroll setup](/payroll/) also covers Colorado unemployment, FAMLI and year-end W-2s."
+      },
+      {
+        "service": "irs-tax-resolution",
+        "text": "New owners commonly fall behind on estimated tax during their first year on their own. If that turns into a balance due or a penalty notice, Ingrid, an Enrolled Agent, can ask the IRS for [first-year penalty relief or an installment agreement](/irs-tax-resolution/)."
+      }
+    ]
+  },
+  "people": {
+    "h2": "Marcus sets up your file and closes it monthly",
+    "paragraphs": [
+      "Marcus Delgado joined us in 2019, runs our senior bookkeeping work and is a certified QuickBooks Online ProAdvisor. Ingrid holds that certification as well as Xero's advisor certification, so whichever platform you choose, someone here knows it in depth.",
+      "For most Mead clients the work is remote. Marcus runs a screen-share setup call, connects your bank feeds and builds the chart of accounts (the list of categories every transaction is sorted into). After that you hear from him monthly when the close is done, and he answers email within one business day in English or Spanish. In-person meetings in Fort Collins are available by appointment."
+    ]
+  },
+  "faq": {
+    "h2": "QuickBooks or Xero? Mead owners want to know",
+    "items": [
+      {
+        "q": "Which is better for me, QuickBooks Online or Xero?",
+        "a": "It depends on how you work. QuickBooks Online offers deeper job tracking for contractors and is what many US tax preparers expect to see. Xero tends to suit service businesses that want a simpler screen and several users without paying per seat. We recommend one after a short look at your invoicing and reporting needs."
+      },
+      {
+        "q": "What does closing the books by the 15th actually mean?",
+        "a": "By the middle of each month, every transaction from the prior month has been categorized, every account matches its statement, and your reports are ready to read. You can make May decisions using April's real numbers instead of a hunch."
+      },
+      {
+        "q": "I set up my own file years ago. Do I need to start over?",
+        "a": "Usually not. Marcus reviews the existing file, fixes the categories and settings causing trouble, and keeps your history intact. A fresh file only makes sense when the old one is beyond repair, and we tell you first."
+      }
+    ]
+  },
+  "nearby": {
+    "h2": "Carbon Valley, Longmont and points north",
+    "intro": "Mead is surrounded by towns where we also keep books for local owners.",
+    "cities": [
+      "longmont",
+      "firestone",
+      "frederick",
+      "berthoud",
+      "johnstown",
+      "milliken"
+    ]
+  },
+  "cta": {
+    "h2": "Choose the right software once",
+    "text": "On a free call we can tell you whether QuickBooks Online or Xero fits your Mead business and how a monthly close would work. No need to pick a platform first."
+  }
+}

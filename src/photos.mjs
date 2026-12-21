@@ -1,0 +1,63 @@
+// Placeholder photography: Unsplash License (free commercial use, hotlinking allowed).
+// Replace with the client's real photos before launch. Credits are kept here and in README.md.
+// url: base image URL (size params are added by the build). w/h: intrinsic aspect for layout (prevents CLS).
+const U = "https://images.unsplash.com/";
+const PORTRAIT = { w: 1200, h: 1500 };
+const LANDSCAPE = { w: 1600, h: 1067 };
+
+const ingrid = {
+  url: U + "photo-1770058428154-9eee8a6a1fbb", ...PORTRAIT, crop: "crop=faces,top",
+  alt: "Ingrid Halvorsen, Enrolled Agent",
+  credit: "Beatriz Cattel, https://unsplash.com/photos/a-smiling-woman-with-long-brown-hair--UQ85UBIfwo",
+};
+
+export const PHOTOS = {
+  ingrid,
+  ingrid2: { ...ingrid, ...LANDSCAPE },
+  ingrid3: { ...ingrid, ...LANDSCAPE },
+  marcus: {
+    url: U + "photo-1771898343647-bd979ad8cca5", ...PORTRAIT, crop: "crop=faces,top",
+    alt: "Marcus Delgado, Senior Bookkeeper",
+    credit: "Diego Suarez, https://unsplash.com/photos/smiling-man-in-white-shirt-with-arms-crossed-VkdH0Eemwqs",
+  },
+  priya: {
+    url: U + "photo-1768221677463-191fc4e15690", ...PORTRAIT, crop: "crop=faces,top",
+    alt: "Priya Raman, Payroll and Client Services Manager",
+    credit: "IMANA, https://unsplash.com/photos/a-young-woman-with-dark-wavy-hair-smiles-brightly-smiling-HVbaH3p9B8k",
+  },
+  team: {
+    url: U + "photo-1758518727613-00192aed759b", ...LANDSCAPE,
+    alt: "The Halvorsen team reviewing a client's documents at the conference table",
+    credit: "Vitaly Gariev, https://unsplash.com/photos/three-professionals-discussing-documents-at-a-table-Qzw2nMdXMMQ",
+  },
+  team2: {
+    url: U + "photo-1758518727613-00192aed759b", ...LANDSCAPE, crop: "crop=entropy",
+    alt: "Priya and the team going over a payroll schedule",
+    credit: "Vitaly Gariev, https://unsplash.com/photos/three-professionals-discussing-documents-at-a-table-Qzw2nMdXMMQ",
+  },
+  office: {
+    url: U + "photo-1542089363-bba089ffaa25", ...LANDSCAPE,
+    alt: "Bright conference room in the Fort Collins office",
+    credit: "S O C I A L . C U T, https://unsplash.com/photos/rectangular-brown-wooden-table-with-chairs-EwQhB7yNGOU",
+  },
+  jobsite: {
+    url: U + "photo-1581092446327-9b52bd1570c2", ...LANDSCAPE,
+    alt: "Reviewing plans with a contractor client in a site office",
+    credit: "ThisisEngineering, https://unsplash.com/photos/df7erzy97sg",
+  },
+  desk: {
+    url: U + "photo-1554224155-1696413565d3", ...LANDSCAPE,
+    alt: "Receipts and tax forms sorted on a desk for monthly bookkeeping",
+    credit: "Kelly Sikkema, https://unsplash.com/photos/stack-of-papers-flat-lay-photography-tQQ4BwN_UFs",
+  },
+  mountains: {
+    url: U + "photo-1658419654761-a5dc9905ba00", ...LANDSCAPE,
+    alt: "View west from Horsetooth Mountain toward the Front Range",
+    credit: "Kristian Ranstrom, https://unsplash.com/photos/a-landscape-with-hills-and-mountains-in-the-background-ES0ZyjH9ons",
+  },
+  horsetooth: {
+    url: U + "photo-1673817949631-7bea734cfd91", ...LANDSCAPE,
+    alt: "Horsetooth Rock above Fort Collins on a clear day",
+    credit: "Ivan Evans, https://unsplash.com/photos/a-large-mountain-with-trees-on-the-side-of-it-_b9ysdT7zvo",
+  },
+};

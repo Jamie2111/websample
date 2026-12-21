@@ -1,0 +1,145 @@
+{
+  "service": "payroll",
+  "name": "Payroll",
+  "title": "Payroll Services in Fort Collins, CO | Halvorsen",
+  "metaDescription": "Gusto payroll for Fort Collins employers with up to 50 staff: quarterly 941s, W-2s, 1099s, Colorado unemployment and FAMLI handled. Talk to us for a flat quote.",
+  "h1": "Payroll Services in Fort Collins, Colorado",
+  "heroLead": "Halvorsen runs payroll in Gusto for Northern Colorado employers with anywhere from one person to fifty on staff, covering the federal quarterly filings, year-end W-2s and 1099s, and the Colorado unemployment and FAMLI reports in between. Priya Raman owns the calendar, so paychecks and tax deposits go out on time.",
+  "includes": {
+    "h2": "Everything in a Halvorsen payroll month",
+    "intro": "Gusto produces the paychecks and direct deposits. We handle the setup, the oversight and the filings that surround them.",
+    "items": [
+      {
+        "title": "Gusto setup and onboarding",
+        "text": "We create a new Gusto account or take over your existing one, enter pay rates, deductions and tax registrations, and walk new hires through electronic onboarding paperwork."
+      },
+      {
+        "title": "Every pay run reviewed",
+        "text": "Hours, tips, bonuses and commissions get a second look before each payroll is approved, so errors are caught before money hits anyone's bank account."
+      },
+      {
+        "title": "Quarterly Form 941",
+        "text": "The federal 941 reports wages and withheld taxes every quarter. We check it against your tax deposits and the books before it goes to the IRS."
+      },
+      {
+        "title": "January forms for staff and contractors",
+        "text": "Employees receive W-2s and contractors receive 1099-NEC forms by the January 31 deadline. We start collecting missing W-9s in the fall so January stays calm."
+      },
+      {
+        "title": "Colorado unemployment and FAMLI",
+        "text": "We register you with the state, keep quarterly wage reports going to Colorado's unemployment insurance program and the FAMLI program, and set premiums up correctly for your headcount."
+      },
+      {
+        "title": "Payroll posted to your books",
+        "text": "Wages, employer taxes and benefit deductions sync to QuickBooks Online or Xero through the Gusto connection, then get reconciled with the rest of your accounts."
+      }
+    ]
+  },
+  "whoNeeds": {
+    "h2": "Northern Colorado employers we pay people for",
+    "items": [
+      {
+        "name": "Restaurants and coffee shops",
+        "text": "Tipped staff, shifting schedules and part-time turnover make food service payroll heavier than its headcount suggests. We report tips properly and keep new-hire paperwork current."
+      },
+      {
+        "name": "Contractors and trade crews",
+        "text": "A company paying both hourly crew members and independent subs needs both groups handled correctly. Seasonal hiring adds a wave of onboarding every spring, and we plan for it."
+      },
+      {
+        "name": "Craft breweries and taprooms",
+        "text": "Salaried brewers and hourly taproom staff earning tips often share a single payroll. Each pay type is set up so its cost lands in the right part of the P&L."
+      },
+      {
+        "name": "S corporation owners",
+        "text": "The IRS expects S corporation owners who work in the business to pay themselves a reasonable wage. We set up owner pay alongside your team, even when you are the only employee."
+      }
+    ]
+  },
+  "signs": {
+    "h2": "Signs payroll is costing you more than it should",
+    "items": [
+      "You or your office manager lose part of every payday typing hours in by hand.",
+      "A notice arrived about a late deposit or a quarterly return that did not match.",
+      "Nobody can say for certain whether your FAMLI registration and premiums are right.",
+      "Subcontractors are asking for their 1099s and you still have not collected their W-9s.",
+      "Payroll entries in your books never agree with what actually left the bank."
+    ]
+  },
+  "expert": {
+    "h2": "Priya keeps your payroll on schedule",
+    "paragraphs": [
+      "Priya Raman joined the firm in 2021 as Payroll & Client Services Manager, and she is often the first person a new client talks to. She builds each payroll calendar, chases timesheets before cutoff and fields questions about pay stubs and withholding.",
+      "Ingrid Halvorsen, EA, reviews the quarterly filings and steps in when a payroll tax notice comes in from the IRS or from the state labor department. Since the same firm keeps your books and prepares your taxes, payroll figures feed both without a second round of data entry.",
+      "Crew members who are more comfortable in Spanish can get their paycheck questions answered in Spanish, too."
+    ]
+  },
+  "howWeStart": {
+    "h2": "Switching payroll to us in four steps",
+    "steps": [
+      {
+        "title": "Intro call",
+        "text": "We learn your headcount, pay frequency, current provider and any filings that may have fallen behind."
+      },
+      {
+        "title": "Quote and timing",
+        "text": "You receive a flat monthly fee and a target first pay date, ideally at the start of a quarter so the filings split cleanly."
+      },
+      {
+        "title": "Setup in Gusto",
+        "text": "Employee records, year-to-date wages and tax account numbers move into Gusto, then we compare the first run against your last payroll."
+      },
+      {
+        "title": "Ongoing pay periods",
+        "text": "Each payroll runs on the calendar we agree on, while quarterly and annual filings happen quietly in the background."
+      }
+    ]
+  },
+  "faq": {
+    "h2": "Payroll questions from local employers",
+    "items": [
+      {
+        "q": "Do I have to use Gusto?",
+        "a": "Gusto is the platform we run, because it handles direct deposit, tax filings and employee self-service well for teams of this size. If you are on another system now, we will talk through the move on your first call."
+      },
+      {
+        "q": "What does FAMLI require from a small employer?",
+        "a": "FAMLI is the state's paid leave insurance. It charges a premium on wages every quarter that is split between the business and its workers, though the smallest employers get a break on their portion. We set the correct rates in Gusto and file the quarterly wage reports. Our article on [what FAMLI means for a ten-person shop](/colorado-famli-small-employers/) walks through the details."
+      },
+      {
+        "q": "Can you fix payroll filings from past quarters?",
+        "a": "Often, yes. If a 941 or state wage report was missed or filed incorrectly, we prepare the corrections, including Form 941-X on the federal side. When penalties were already assessed, Ingrid can request relief as your Enrolled Agent."
+      },
+      {
+        "q": "I am hiring my first employee. Where do I start?",
+        "a": "Start with a call before the first paycheck. We register you for the needed federal and Colorado tax accounts, set up Gusto and make sure the new hire's forms are complete on day one."
+      }
+    ]
+  },
+  "otherServices": {
+    "h2": "Where payroll connects to the rest",
+    "items": [
+      {
+        "service": "bookkeeping",
+        "text": "Payroll journal entries land in the same ledger Marcus reconciles each month."
+      },
+      {
+        "service": "tax-preparation",
+        "text": "Correct W-2 totals and owner wages make S corporation and Schedule C returns quicker to complete."
+      },
+      {
+        "service": "irs-tax-resolution",
+        "text": "If a payroll tax notice or unpaid 941 balance is already waiting, Ingrid can take it on as your representative."
+      }
+    ]
+  },
+  "areas": {
+    "h2": "Payroll for employers across Weld and Larimer counties",
+    "intro": "Our payroll clients run crews, kitchens and taprooms from the US-34 corridor up to the farm towns north of Fort Collins, and almost none of the work requires a trip to our office.",
+    "cities": ["greeley", "evans", "eaton", "ault", "severance", "windsor", "timnath", "wellington"]
+  },
+  "cta": {
+    "h2": "Hand off payday",
+    "text": "Tell us how many people you pay and how often. We will come back with a flat fee and a realistic start date."
+  }
+}

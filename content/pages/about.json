@@ -1,0 +1,105 @@
+{
+  "title": "About Ingrid Halvorsen, EA in Fort Collins, CO | Halvorsen",
+  "metaDescription": "Meet Ingrid Halvorsen, a Loveland-raised Enrolled Agent, and the small Fort Collins team that keeps Northern Colorado books, payroll and taxes current.",
+  "h1": "About Ingrid Halvorsen, Enrolled Agent in Fort Collins, Colorado",
+  "heroLead": "Ingrid kept her first set of books in high school, for her dad's roofing company in Loveland. Today she and two teammates do that same careful work for owner-run businesses and households around Northern Colorado.",
+  "story": {
+    "h2": "From a Loveland roofing office to Larkspur Lane",
+    "paragraphs": [
+      "Ingrid Halvorsen grew up in Loveland, where her father ran a roofing company. While classmates worked weekend shifts at the mall, she sat at the kitchen table matching supplier invoices to job folders. It taught her early that a small company rises or falls on whether somebody knows where the cash went.",
+      "She studied accounting at Colorado State University, then put in eight years with a Denver-based regional accounting firm of CPAs, seeing every type of entity and what happens when an owner hears from the accountant only once a year. Her favorite clients were contractors and restaurant owners who wanted someone closer to home.",
+      "In 2014 she moved back north and opened her own practice in Fort Collins, built around monthly bookkeeping for the sort of businesses she grew up around. Two years later she became an Enrolled Agent, so a client holding an IRS notice could hand it to her instead of being referred to a stranger.",
+      "The firm has grown deliberately. Marcus came aboard in 2019, Priya in 2021, and the three now share Suite 200 at 418 Larkspur Lane."
+    ]
+  },
+  "credentials": {
+    "h2": "Credentials worth checking",
+    "intro": "Listed plainly, so you can verify each one.",
+    "items": [
+      {
+        "name": "Enrolled Agent (Ingrid Halvorsen)",
+        "detail": "Since 2016, Ingrid has been enrolled to represent taxpayers before the IRS. Enrollment requires passing a three-part IRS exam and a background check, then keeping up with continuing education every year."
+      },
+      {
+        "name": "QuickBooks Online ProAdvisor (Ingrid and Marcus)",
+        "detail": "Both have completed Intuit's ProAdvisor training, so whoever opens your company file knows the software well."
+      },
+      {
+        "name": "Xero Certified Advisor (Ingrid)",
+        "detail": "For companies on Xero, Ingrid can set up a new file, repair an old one, or take over from a previous bookkeeper."
+      },
+      {
+        "name": "National Association of Enrolled Agents",
+        "detail": "Ingrid's NAEA membership keeps her current on tax law changes and IRS procedure."
+      },
+      {
+        "name": "Fort Collins Area Chamber of Commerce",
+        "detail": "The firm belongs to the local chamber and stays connected with the owners who make up this community."
+      }
+    ]
+  },
+  "team": {
+    "h2": "Three people who will know your file",
+    "members": [
+      {
+        "name": "Ingrid Halvorsen, EA",
+        "role": "Owner",
+        "bio": "Ingrid prepares and signs returns and personally handles every IRS matter, from a single letter to years of unfiled returns. She reviews the monthly books before they go out."
+      },
+      {
+        "name": "Marcus Delgado",
+        "role": "Senior Bookkeeper",
+        "bio": "Marcus joined in 2019, holds the QuickBooks Online ProAdvisor designation, and runs most reconciliations and catch-up projects. Owners can talk numbers with him in English or Spanish, whichever feels easier."
+      },
+      {
+        "name": "Priya Raman",
+        "role": "Payroll & Client Services Manager",
+        "bio": "Priya arrived in 2021 and manages Gusto payroll, quarterly 941s, W-2s, 1099s and Colorado FAMLI reporting. When someone calls for the first time, she is typically the one who picks up."
+      }
+    ]
+  },
+  "offHours": {
+    "h2": "When the office lights are off",
+    "paragraphs": [
+      "On winter weekends Ingrid is usually skiing Loveland Pass, which despite its name sits up on the Continental Divide, nowhere near her hometown. She coaches her daughter's soccer team, and her 1978 Ford Bronco is coming back to life a few bolts at a time, a project she says has taught her more patience than any April."
+    ]
+  },
+  "values": {
+    "h2": "Habits we keep with every client",
+    "items": [
+      {
+        "title": "Answer the email first",
+        "text": "An unanswered question tends to grow. Every client email gets a reply within one business day, even if it only says we are looking into it."
+      },
+      {
+        "title": "Say the uncomfortable number out loud",
+        "text": "If the books show a cash squeeze or a tax bill on the way, you hear it from us in plain words while there is still time to plan."
+      },
+      {
+        "title": "Settle the fee before the work",
+        "text": "Monthly clients pay one flat amount agreed at the start, so nobody hesitates to call for fear of an extra charge."
+      },
+      {
+        "title": "Keep each file with one person",
+        "text": "Whoever reconciles your accounts in March does it again in November, so fewer things slip past."
+      }
+    ]
+  },
+  "faq": {
+    "h2": "What people ask about Ingrid and the firm",
+    "items": [
+      {
+        "q": "What is an Enrolled Agent and how is it different from a CPA?",
+        "a": "An Enrolled Agent is a tax specialist licensed at the federal level by the IRS itself. EAs have unlimited practice rights before the IRS, meaning they can represent any taxpayer on any tax matter at any level of the agency, just as CPAs and attorneys can. CPAs are licensed by a state board and cover a broader range of accounting, including attest services that only CPA firms may provide. For returns, notices and payment plans, an EA is fully qualified, and tax is the entire focus of the credential."
+      },
+      {
+        "q": "Will Ingrid be the one working on my taxes?",
+        "a": "Yes. Ingrid prepares or reviews and signs each return the firm files, and IRS correspondence goes straight to her. You will talk with Marcus and Priya too, but you will never be passed to a seasonal preparer you have not met."
+      }
+    ]
+  },
+  "cta": {
+    "h2": "Talk with Ingrid's team before you decide",
+    "text": "Tell us where your books and taxes stand, and we will give you an honest picture of what it takes to bring them current."
+  }
+}

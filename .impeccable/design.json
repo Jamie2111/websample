@@ -1,0 +1,472 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-20T23:41:25+00:00",
+  "title": "Design System: Halvorsen Tax & Bookkeeping",
+  "extensions": {
+    "colorMeta": {
+      "pine": {
+        "role": "primary",
+        "displayName": "Front Range Pine",
+        "canonical": "#1f4d3a",
+        "oklch": "oklch(38.2% 0.061 163.9)",
+        "tonalRamp": [
+          "#070d0a",
+          "#192922",
+          "#2d493c",
+          "#446b59",
+          "#648d7a",
+          "#8fad9e",
+          "#bbcfc5",
+          "#e8f1ec"
+        ]
+      },
+      "pine-800": {
+        "role": "primary",
+        "displayName": "Deep Timber",
+        "canonical": "#173b2c",
+        "oklch": "oklch(32.1% 0.050 163.8)",
+        "tonalRamp": [
+          "#080d0a",
+          "#1b2822",
+          "#32483d",
+          "#4a695a",
+          "#6a8b7b",
+          "#93ac9f",
+          "#bdcec5",
+          "#e9f1ed"
+        ]
+      },
+      "pine-100": {
+        "role": "primary",
+        "displayName": "Lichen Wash",
+        "canonical": "#dfe9e3",
+        "oklch": "oklch(92.5% 0.013 159.9)",
+        "tonalRamp": [
+          "#0a0b0b",
+          "#232624",
+          "#3e4340",
+          "#5c635f",
+          "#7d8580",
+          "#a1a7a3",
+          "#c6cac8",
+          "#edefee"
+        ]
+      },
+      "slate": {
+        "role": "secondary",
+        "displayName": "Granite Slate",
+        "canonical": "#3b5b7a",
+        "oklch": "oklch(46.0% 0.063 248.6)",
+        "tonalRamp": [
+          "#070c10",
+          "#1b2632",
+          "#304457",
+          "#486480",
+          "#6886a3",
+          "#91a8bf",
+          "#bccbda",
+          "#e8eff7"
+        ]
+      },
+      "slate-700": {
+        "role": "secondary",
+        "displayName": "Deep Slate",
+        "canonical": "#2e4862",
+        "oklch": "oklch(39.3% 0.055 249.4)",
+        "tonalRamp": [
+          "#080c10",
+          "#1c2630",
+          "#334455",
+          "#4c647c",
+          "#6c859f",
+          "#94a7bb",
+          "#becbd8",
+          "#e9eff6"
+        ]
+      },
+      "copper": {
+        "role": "tertiary",
+        "displayName": "Survey Copper",
+        "canonical": "#b8733d",
+        "oklch": "oklch(61.9% 0.111 56.8)",
+        "tonalRamp": [
+          "#120903",
+          "#361e0c",
+          "#5f3716",
+          "#8b5121",
+          "#af7244",
+          "#c99a78",
+          "#e2c2ac",
+          "#fbebe0"
+        ]
+      },
+      "sand": {
+        "role": "neutral",
+        "displayName": "Trailhead Sand",
+        "canonical": "#e9dfc9",
+        "oklch": "oklch(90.6% 0.031 86.5)",
+        "tonalRamp": [
+          "#0c0b08",
+          "#28251e",
+          "#474136",
+          "#686050",
+          "#8a8270",
+          "#aba497",
+          "#cdc9c0",
+          "#f0eeea"
+        ]
+      },
+      "sand-100": {
+        "role": "neutral",
+        "displayName": "Ledger Sand",
+        "canonical": "#f2ebdc",
+        "oklch": "oklch(94.1% 0.021 85.9)",
+        "tonalRamp": [
+          "#0c0b09",
+          "#272520",
+          "#45423a",
+          "#666155",
+          "#878276",
+          "#a9a59b",
+          "#ccc9c3",
+          "#f0eeeb"
+        ]
+      },
+      "sand-50": {
+        "role": "neutral",
+        "displayName": "Paper Sand",
+        "canonical": "#f8f4eb",
+        "oklch": "oklch(96.8% 0.013 86.8)",
+        "tonalRamp": [
+          "#0c0b0a",
+          "#262522",
+          "#44423d",
+          "#64615a",
+          "#85827b",
+          "#a7a59f",
+          "#cbc9c5",
+          "#efeeec"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "Plain White",
+        "canonical": "#ffffff",
+        "oklch": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Field Ink",
+        "canonical": "#1b2621",
+        "oklch": "oklch(25.6% 0.018 165.5)",
+        "tonalRamp": [
+          "#0a0c0b",
+          "#222624",
+          "#3c4440",
+          "#59645f",
+          "#7a8680",
+          "#9fa7a3",
+          "#c5cbc8",
+          "#ecefee"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Weathered Ink",
+        "canonical": "#46524c",
+        "oklch": "oklch(42.6% 0.018 164.0)",
+        "tonalRamp": [
+          "#0a0c0b",
+          "#222624",
+          "#3c4440",
+          "#59645f",
+          "#7a8680",
+          "#9fa7a3",
+          "#c5cbc8",
+          "#ecefee"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Ruled Line",
+        "canonical": "#ddd3bf",
+        "oklch": "oklch(87.0% 0.029 84.6)",
+        "tonalRamp": [
+          "#0c0b08",
+          "#28251e",
+          "#474137",
+          "#686051",
+          "#8a8171",
+          "#aba498",
+          "#cdc9c0",
+          "#f0eeea"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "H1 keyword headlines, call band H2, tab panel H3, trail numerals, map office label."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section H2s in Libre Caslon Text; 1.6rem for sidebar-scale H2s."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "H3s, ledger terms, FAQ questions."
+      },
+      "statement": {
+        "displayName": "Statement",
+        "purpose": "Caslon statements in pine credential bars; never numerals."
+      },
+      "quote": {
+        "displayName": "Quote",
+        "purpose": "Italic testimonials in Deep Timber."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Hero and section intros in Weathered Ink."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, 68ch measure in prose, 70ch in posts."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Button text."
+      }
+    },
+    "shadows": [
+      {
+        "name": "float",
+        "value": "0 1px 2px rgb(27 38 33 / 0.06), 0 8px 24px -8px rgb(27 38 33 / 0.18)",
+        "purpose": "Things that float over the page: hero portrait and caption, hero media, services dropdown, mobile menu panel."
+      },
+      {
+        "name": "pine-lift",
+        "value": "0 10px 22px -10px rgb(23 59 44 / 0.65)",
+        "purpose": "Primary button hover only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All state transitions and draw-in animations."
+      },
+      {
+        "name": "ridge-draw",
+        "value": "ridge line 1.8s, chart line 1.6s after 0.35s, once",
+        "purpose": "Hero ridgeline drawing in on load."
+      },
+      {
+        "name": "tab-rise",
+        "value": "0.45s, 6px rise with fade",
+        "purpose": "Tab panel change."
+      },
+      {
+        "name": "here-pulse",
+        "value": "2.4s, twice, after 1s",
+        "purpose": "Current town pin on city maps; route draws over 2s."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce disables all of the above",
+        "purpose": "All animation is gated on no-preference."
+      }
+    ],
+    "focus": {
+      "light": "outline: 3px solid #b8733d; outline-offset: 3px",
+      "onPine": "outline-color: #e9dfc9"
+    },
+    "textures": [
+      {
+        "name": "contours",
+        "value": "Repeating 480x320 SVG of six soft horizontal curves, stroke #b8a98a at 35% opacity",
+        "purpose": "Sand fields, portrait plinth, photo placeholders, calendar placeholder, pine call band."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "nav-collapse",
+        "value": "1120px"
+      },
+      {
+        "name": "single-column",
+        "value": "900px"
+      },
+      {
+        "name": "toc-open",
+        "value": "901px (min-width)"
+      },
+      {
+        "name": "phone",
+        "value": "640px"
+      },
+      {
+        "name": "small-phone",
+        "value": "420px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Pine 'Book a Free Call' action with trailing arrow; the main conversion control on light grounds.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\">Book a Free Call <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></a>",
+      "css": ":root{--pine:#1f4d3a;--pine-800:#173b2c;--pine-100:#dfe9e3;--slate:#3b5b7a;--slate-700:#2e4862;--sand:#e9dfc9;--sand-50:#f8f4eb;--sand-100:#f2ebdc;--copper:#b8733d;--ink:#1b2621;--ink-2:#46524c;--line:#ddd3bf;--ease:cubic-bezier(0.16,1,0.3,1);--serif:'Libre Caslon Text',Georgia,serif;--display:'Libre Caslon Display','Libre Caslon Text',Georgia,serif;--sans:'Source Sans 3','Source Sans Pro',system-ui,sans-serif;} .ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:3.25rem;padding:.8rem 1.4rem;border-radius:6px;font:700 1.05rem/1.1 var(--sans);letter-spacing:.01em;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background-color .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease),box-shadow .35s var(--ease),transform .35s var(--ease);} .ds-btn:hover{transform:translateY(-1px);} .ds-btn:active{transform:none;} .ds-btn:focus-visible{outline:3px solid var(--copper);outline-offset:3px;} .ds-btn svg{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:transform .35s var(--ease);} .ds-btn:hover svg:last-child{transform:translateX(2px);} .ds-btn-primary{background:var(--pine);color:#fff;box-shadow:0 1px 0 rgb(0 0 0 / .08);} .ds-btn-primary:hover{background:var(--pine-800);color:#fff;box-shadow:0 10px 22px -10px rgb(23 59 44 / .65);}"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Pine-outlined phone button that sits beside the primary action.",
+      "html": "<a class=\"ds-btn ds-btn-ghost\" href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2\"/></svg> Call (970) 555-0142</a>",
+      "css": ":root{--pine:#1f4d3a;--pine-800:#173b2c;--pine-100:#dfe9e3;--slate:#3b5b7a;--slate-700:#2e4862;--sand:#e9dfc9;--sand-50:#f8f4eb;--sand-100:#f2ebdc;--copper:#b8733d;--ink:#1b2621;--ink-2:#46524c;--line:#ddd3bf;--ease:cubic-bezier(0.16,1,0.3,1);--serif:'Libre Caslon Text',Georgia,serif;--display:'Libre Caslon Display','Libre Caslon Text',Georgia,serif;--sans:'Source Sans 3','Source Sans Pro',system-ui,sans-serif;} .ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:3.25rem;padding:.8rem 1.4rem;border-radius:6px;font:700 1.05rem/1.1 var(--sans);letter-spacing:.01em;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background-color .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease),box-shadow .35s var(--ease),transform .35s var(--ease);} .ds-btn:hover{transform:translateY(-1px);} .ds-btn:active{transform:none;} .ds-btn:focus-visible{outline:3px solid var(--copper);outline-offset:3px;} .ds-btn svg{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:transform .35s var(--ease);} .ds-btn:hover svg:last-child{transform:translateX(2px);} .ds-btn-ghost{background:#fff;color:var(--pine);border-color:var(--pine);} .ds-btn-ghost:hover{background:var(--pine-100);color:var(--pine-800);}"
+    },
+    {
+      "name": "Light Buttons on Pine",
+      "kind": "button",
+      "refersTo": "button-light",
+      "description": "Sand and outline-light button pair used inside the pine call band; focus ring turns sand.",
+      "html": "<div class=\"ds-band\"><a class=\"ds-btn ds-btn-light\" href=\"#\">Book a Free Call <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></a> <a class=\"ds-btn ds-btn-outline-light\" href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2\"/></svg> (970) 555-0142</a></div>",
+      "css": ":root{--pine:#1f4d3a;--pine-800:#173b2c;--pine-100:#dfe9e3;--slate:#3b5b7a;--slate-700:#2e4862;--sand:#e9dfc9;--sand-50:#f8f4eb;--sand-100:#f2ebdc;--copper:#b8733d;--ink:#1b2621;--ink-2:#46524c;--line:#ddd3bf;--ease:cubic-bezier(0.16,1,0.3,1);--serif:'Libre Caslon Text',Georgia,serif;--display:'Libre Caslon Display','Libre Caslon Text',Georgia,serif;--sans:'Source Sans 3','Source Sans Pro',system-ui,sans-serif;} .ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:3.25rem;padding:.8rem 1.4rem;border-radius:6px;font:700 1.05rem/1.1 var(--sans);letter-spacing:.01em;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background-color .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease),box-shadow .35s var(--ease),transform .35s var(--ease);} .ds-btn:hover{transform:translateY(-1px);} .ds-btn:active{transform:none;} .ds-btn:focus-visible{outline:3px solid var(--copper);outline-offset:3px;} .ds-btn svg{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:transform .35s var(--ease);} .ds-btn:hover svg:last-child{transform:translateX(2px);} .ds-band{background:var(--pine);padding:2rem;display:flex;flex-wrap:wrap;gap:.85rem;} .ds-band .ds-btn{min-height:3.6rem;padding-inline:1.6rem;font-size:1.1rem;} .ds-band .ds-btn:focus-visible{outline-color:var(--sand);} .ds-btn-light{background:var(--sand);color:var(--pine-800);} .ds-btn-light:hover{background:#fff;} .ds-btn-outline-light{color:var(--sand-50);border-color:rgb(233 223 201 / .7);} .ds-btn-outline-light:hover{color:#fff;border-color:#fff;background:rgb(255 255 255 / .06);}"
+    },
+    {
+      "name": "Credential Chips",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Three white pills under the hero lead naming credentials, each with a slate check.",
+      "html": "<ul class=\"ds-chips\"><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"/></svg>Enrolled Agent led</li><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"/></svg>QuickBooks Online &amp; Xero</li><li><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"/></svg>Se habla español</li></ul>",
+      "css": ":root{--pine:#1f4d3a;--pine-800:#173b2c;--pine-100:#dfe9e3;--slate:#3b5b7a;--slate-700:#2e4862;--sand:#e9dfc9;--sand-50:#f8f4eb;--sand-100:#f2ebdc;--copper:#b8733d;--ink:#1b2621;--ink-2:#46524c;--line:#ddd3bf;--ease:cubic-bezier(0.16,1,0.3,1);--serif:'Libre Caslon Text',Georgia,serif;--display:'Libre Caslon Display','Libre Caslon Text',Georgia,serif;--sans:'Source Sans 3','Source Sans Pro',system-ui,sans-serif;} .ds-chips{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;margin:0;padding:0;font-family:var(--sans);} .ds-chips li{display:inline-flex;align-items:center;gap:.4rem;padding:.4rem .8rem;border:1px solid var(--line);border-radius:999px;background:#fff;font-weight:600;font-size:.98rem;color:var(--pine-800);} .ds-chips svg{width:1em;height:1em;fill:none;stroke:var(--slate);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;}"
+    },
+    {
+      "name": "Service Tabs",
+      "kind": "custom",
+      "refersTo": "tab",
+      "description": "Pill tabs over a pine-ruled two-column panel; the homepage services switcher.",
+      "html": "<div class=\"ds-tabs\"><div class=\"ds-tablist\" role=\"tablist\"><button role=\"tab\" aria-selected=\"true\">Bookkeeping</button><button role=\"tab\" aria-selected=\"false\">Tax Preparation</button><button role=\"tab\" aria-selected=\"false\">Payroll</button></div><div class=\"ds-panel\"><div><h3>Bookkeeping</h3><p>Accounts reconciled monthly, with clear reports you can read.</p></div><ul><li>Bank and card reconciliations</li><li>Monthly P&amp;L and balance sheet</li></ul></div></div>",
+      "css": ":root{--pine:#1f4d3a;--pine-800:#173b2c;--pine-100:#dfe9e3;--slate:#3b5b7a;--slate-700:#2e4862;--sand:#e9dfc9;--sand-50:#f8f4eb;--sand-100:#f2ebdc;--copper:#b8733d;--ink:#1b2621;--ink-2:#46524c;--line:#ddd3bf;--ease:cubic-bezier(0.16,1,0.3,1);--serif:'Libre Caslon Text',Georgia,serif;--display:'Libre Caslon Display','Libre Caslon Text',Georgia,serif;--sans:'Source Sans 3','Source Sans Pro',system-ui,sans-serif;} .ds-tabs{font-family:var(--sans);color:var(--ink);} .ds-tablist{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.25rem;} .ds-tablist [role=tab]{min-height:3rem;padding:.6rem 1.2rem;border:1.5px solid var(--line);background:#fff;border-radius:999px;font:700 1.02rem var(--sans);color:var(--ink);cursor:pointer;transition:background-color .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease);} .ds-tablist [role=tab]:hover{border-color:var(--pine);color:var(--pine);} .ds-tablist [role=tab]:focus-visible{outline:3px solid var(--copper);outline-offset:3px;} .ds-tablist [aria-selected=true],.ds-tablist [aria-selected=true]:hover{background:var(--pine);border-color:var(--pine);color:#fff;} .ds-panel{display:grid;grid-template-columns:1fr 1fr;gap:2rem;padding-top:1.5rem;border-top:1px solid var(--pine);} .ds-panel h3{font:400 2rem/1.1 var(--display);color:var(--pine-800);margin:0 0 .5rem;} .ds-panel p{color:var(--ink-2);margin:0;} .ds-panel ul{list-style:none;margin:0;padding:0;} .ds-panel li{padding-block:.85rem;border-bottom:1px solid var(--line);} .ds-panel li:last-child{border-bottom:0;}"
+    },
+    {
+      "name": "Ledger List",
+      "kind": "card",
+      "refersTo": "ledger",
+      "description": "Top-ruled term and description rows that replace cards for audiences and features.",
+      "html": "<dl class=\"ds-ledger\"><div><dt>Contractors and trades</dt><dd>Job costing and crew pay kept straight every month.</dd></div><div><dt>Craft breweries</dt><dd>Taproom sales and distribution kept in the ledger.</dd></div></dl>",
+      "css": ":root{--pine:#1f4d3a;--pine-800:#173b2c;--pine-100:#dfe9e3;--slate:#3b5b7a;--slate-700:#2e4862;--sand:#e9dfc9;--sand-50:#f8f4eb;--sand-100:#f2ebdc;--copper:#b8733d;--ink:#1b2621;--ink-2:#46524c;--line:#ddd3bf;--ease:cubic-bezier(0.16,1,0.3,1);--serif:'Libre Caslon Text',Georgia,serif;--display:'Libre Caslon Display','Libre Caslon Text',Georgia,serif;--sans:'Source Sans 3','Source Sans Pro',system-ui,sans-serif;} .ds-ledger{display:grid;grid-template-columns:repeat(2,1fr);column-gap:3rem;margin:0;font-family:var(--sans);} .ds-ledger>div{display:grid;grid-template-columns:minmax(9rem,13rem) 1fr;gap:1.25rem;padding-block:1.2rem;border-top:1px solid var(--line);} .ds-ledger dt{font:700 1rem/1.35 var(--serif);color:var(--pine-800);} .ds-ledger dd{margin:0;color:var(--ink-2);}"
+    },
+    {
+      "name": "Primary Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Sans nav items with sand hover fill; the current page carries a copper underline.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\">Services</a><a href=\"#\" aria-current=\"page\">About</a><a href=\"#\">Service Areas</a><a href=\"#\">Blog</a><a href=\"#\">Contact</a></nav>",
+      "css": ":root{--pine:#1f4d3a;--pine-800:#173b2c;--pine-100:#dfe9e3;--slate:#3b5b7a;--slate-700:#2e4862;--sand:#e9dfc9;--sand-50:#f8f4eb;--sand-100:#f2ebdc;--copper:#b8733d;--ink:#1b2621;--ink-2:#46524c;--line:#ddd3bf;--ease:cubic-bezier(0.16,1,0.3,1);--serif:'Libre Caslon Text',Georgia,serif;--display:'Libre Caslon Display','Libre Caslon Text',Georgia,serif;--sans:'Source Sans 3','Source Sans Pro',system-ui,sans-serif;} .ds-nav{display:flex;gap:.25rem;align-items:center;background:#fff;padding:.5rem;border-bottom:1px solid var(--line);} .ds-nav a{display:inline-flex;align-items:center;min-height:2.75rem;padding:.5rem .75rem;font:600 1.02rem/1 var(--sans);color:var(--ink);text-decoration:none;border-radius:6px;} .ds-nav a:hover{color:var(--pine);background:var(--sand-50);} .ds-nav a:focus-visible{outline:3px solid var(--copper);outline-offset:3px;} .ds-nav a[aria-current=page]{color:var(--pine);box-shadow:inset 0 -2px 0 var(--copper);border-radius:0;}"
+    },
+    {
+      "name": "Credential Bar",
+      "kind": "custom",
+      "refersTo": "credential-bar",
+      "description": "The committed pine band under the hero: Caslon statements in sand, divided by sand hairlines.",
+      "html": "<section class=\"ds-cred\"><div><strong>Closed by the 15th</strong><span>Every month, all year</span></div><div><strong>QuickBooks Online or Xero</strong><span>Whichever you already use</span></div><div><strong>One bookkeeper</strong><span>Assigned to your file for good</span></div></section>",
+      "css": ":root{--pine:#1f4d3a;--pine-800:#173b2c;--pine-100:#dfe9e3;--slate:#3b5b7a;--slate-700:#2e4862;--sand:#e9dfc9;--sand-50:#f8f4eb;--sand-100:#f2ebdc;--copper:#b8733d;--ink:#1b2621;--ink-2:#46524c;--line:#ddd3bf;--ease:cubic-bezier(0.16,1,0.3,1);--serif:'Libre Caslon Text',Georgia,serif;--display:'Libre Caslon Display','Libre Caslon Text',Georgia,serif;--sans:'Source Sans 3','Source Sans Pro',system-ui,sans-serif;} .ds-cred{background:var(--pine);color:var(--sand-50);display:grid;grid-template-columns:repeat(3,1fr);padding:0 1.5rem;} .ds-cred>div{padding:1.8rem 1.25rem;display:grid;gap:.25rem;border-left:1px solid rgb(233 223 201 / .22);} .ds-cred>div:first-child{border-left:0;padding-left:0;} .ds-cred strong{font:700 1.2rem/1.25 var(--serif);color:var(--sand);} .ds-cred span{color:#d4e0d8;font:1rem/1.35 var(--sans);}"
+    },
+    {
+      "name": "Trail Steps",
+      "kind": "custom",
+      "refersTo": "trail",
+      "description": "Numbered process steps: Display numerals in pine-ringed circles joined by a dashed slate trail.",
+      "html": "<ol class=\"ds-trail\"><li><h3>Book a call</h3><p>Twenty minutes, no cost.</p></li><li><h3>Send your records</h3><p>Secure upload, one checklist.</p></li><li><h3>Books closed by the 15th</h3><p>Every month after.</p></li></ol>",
+      "css": ":root{--pine:#1f4d3a;--pine-800:#173b2c;--pine-100:#dfe9e3;--slate:#3b5b7a;--slate-700:#2e4862;--sand:#e9dfc9;--sand-50:#f8f4eb;--sand-100:#f2ebdc;--copper:#b8733d;--ink:#1b2621;--ink-2:#46524c;--line:#ddd3bf;--ease:cubic-bezier(0.16,1,0.3,1);--serif:'Libre Caslon Text',Georgia,serif;--display:'Libre Caslon Display','Libre Caslon Text',Georgia,serif;--sans:'Source Sans 3','Source Sans Pro',system-ui,sans-serif;} .ds-trail{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin:0;padding:0;font-family:var(--sans);} .ds-trail li{counter-increment:s;position:relative;padding-top:4.25rem;} .ds-trail li::before{content:counter(s);position:absolute;top:0;left:0;width:3rem;height:3rem;display:grid;place-items:center;border-radius:50%;background:var(--sand-50);border:2px solid var(--pine);font:400 1.35rem/1 var(--display);color:var(--pine-800);z-index:1;} .ds-trail li::after{content:'';position:absolute;top:1.5rem;left:3.5rem;right:-1rem;border-top:2px dashed var(--slate);opacity:.45;} .ds-trail li:last-child::after{display:none;} .ds-trail h3{font:700 1.2rem/1.3 var(--serif);color:var(--pine-800);margin:0 0 .35rem;} .ds-trail p{color:var(--ink-2);margin:0;}"
+    },
+    {
+      "name": "Ridgeline Chart",
+      "kind": "custom",
+      "refersTo": "ridge",
+      "description": "Hero-foot ridge whose right peak becomes the copper rising line; draws in once.",
+      "html": "<div class=\"ds-ridge-wrap\"><svg class=\"ds-ridge\" viewBox=\"0 0 1440 120\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path class=\"ds-ridge-fill\" d=\"M0 70 C160 40 300 40 460 64 S760 92 980 60 L1040 72 L1120 48 L1200 58 L1290 30 L1440 10 L1440 120 L0 120 Z\"/><path class=\"ds-ridge-line\" d=\"M0 70 C160 40 300 40 460 64 S760 92 980 60\"/><path class=\"ds-ridge-chart\" d=\"M980 60 L1040 72 L1120 48 L1200 58 L1290 30 L1440 10\"/></svg></div>",
+      "css": ":root{--pine:#1f4d3a;--pine-800:#173b2c;--pine-100:#dfe9e3;--slate:#3b5b7a;--slate-700:#2e4862;--sand:#e9dfc9;--sand-50:#f8f4eb;--sand-100:#f2ebdc;--copper:#b8733d;--ink:#1b2621;--ink-2:#46524c;--line:#ddd3bf;--ease:cubic-bezier(0.16,1,0.3,1);--serif:'Libre Caslon Text',Georgia,serif;--display:'Libre Caslon Display','Libre Caslon Text',Georgia,serif;--sans:'Source Sans 3','Source Sans Pro',system-ui,sans-serif;} .ds-ridge-wrap{background:linear-gradient(180deg,#fff,var(--sand-50));padding-top:3rem;} .ds-ridge{display:block;width:100%;height:100px;} .ds-ridge-fill{fill:var(--pine);} .ds-ridge-line{fill:none;stroke:var(--pine);stroke-opacity:.35;stroke-width:1.5;vector-effect:non-scaling-stroke;} .ds-ridge-chart{fill:none;stroke:var(--copper);stroke-width:3;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke;} @media (prefers-reduced-motion:no-preference){.ds-ridge-chart{stroke-dasharray:600;stroke-dashoffset:600;animation:ds-draw 1.6s .35s var(--ease) forwards;}} @keyframes ds-draw{to{stroke-dashoffset:0;}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Front Range Field Guide",
+    "overview": "Every page reads like a well-kept field guide to Northern Colorado: white and warm sand grounds, ruled ledger lines where a template would put cards, faint topographic contours in the sand fields, and one ridgeline at the foot of the hero whose right peak becomes a rising copper chart line. The system is calm, local and orderly. It is explicitly not the Wall Street navy-and-gold accounting look, and not a generic grid of rounded cards.\n\nDensity is generous. Sections breathe on a fluid vertical rhythm, type is large (18px body), and buttons are big and unmistakable because the client asked for big, clear buttons and the audience often arrives stressed. Pine green carries weight: it owns the primary action and one committed band per page (the credential bar after the hero, and the closing call band). Slate does the quiet structural work. Copper is a single, small signal that means \"you are here\" or \"this is rising.\"\n\nGrounds stay light everywhere. The darkest surface in the system is pine, used in bands, never as a page background; the footer is sand.",
+    "keyCharacteristics": [
+      "Light white and sand grounds; pine bands as the only dark surfaces.",
+      "Hairline ledger rules (top borders) structure content instead of cards.",
+      "Topographic contour texture in sand fields and on the pine call band.",
+      "The ridgeline-into-chart SVG at the foot of each hero.",
+      "Libre Caslon for headings and statements, Source Sans 3 for everything read at length.",
+      "Copper reserved for location and the rising line."
+    ],
+    "rules": [
+      {
+        "name": "The You Are Here Rule",
+        "body": "Copper marks only location and ascent: the ridge chart line, the logo chart stroke, the current map town and its route, the current nav item underline, and focus rings. Every other accent is slate or pine. If copper appears on a button, icon, rule or heading, it is wrong.",
+        "section": "colors"
+      },
+      {
+        "name": "The Light Grounds Rule",
+        "body": "No dark page backgrounds. Pine appears as a committed band (the credential bar, the call band), never as a whole page or footer.",
+        "section": "colors"
+      },
+      {
+        "name": "The Swapped Ring Rule",
+        "body": "Focus is a 3px copper outline offset 3px on light grounds; inside pine bands the same ring turns sand so it stays visible.",
+        "section": "colors"
+      },
+      {
+        "name": "The Statement Not Numeral Rule",
+        "body": "Proof bars state facts in Caslon Text (\"Closed by the 15th\", \"Enrolled Agent review\"). Never oversized numerals, counters, or invented metrics.",
+        "section": "typography"
+      },
+      {
+        "name": "The Keyword H1 Rule",
+        "body": "The H1 follows the agency formula \"[Services] in [City], [State]\" and is set in Display; the design must accommodate a long, literal H1 rather than a short slogan.",
+        "section": "typography"
+      },
+      {
+        "name": "The Map Shows, List Navigates Rule",
+        "body": "On phones the map is a picture of where you are; the town list is how you move. Never rely on tapping 13px map labels.",
+        "section": "layout"
+      },
+      {
+        "name": "The Ruled Not Boxed Rule",
+        "body": "Content groups are separated by top rules (1px Ruled Line for ledgers, includes, counties, FAQ and contact info; 1px pine above tab panels and the \"signs\" aside; 2px pine above reasons, quotes, posts and linked service lists). Do not wrap them in shadowed or bordered cards.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep copper to the ridge chart, logo chart stroke, current map town and route, current nav underline and focus rings.",
+      "Do separate content with top rules (1px line or pine, 2px pine) instead of cards.",
+      "Do put one committed pine band after the hero and close with the pine call band; keep every other ground white or sand.",
+      "Do set proof as Caslon statements with a sans line beneath.",
+      "Do keep tap targets at 44px or more and body text at 17px or more.",
+      "Do set H1s in Libre Caslon Display at 400 and let the long keyword formula wrap at 16 to 18 characters.",
+      "Do let the town list carry navigation under 640px.",
+      "Do keep every 6-word run of body copy unique across pages, and keep em and en dashes (and their HTML entities) out of all text; tools/check-content.py and tools/check-html.py enforce both."
+    ],
+    "donts": [
+      "Don't use dark page backgrounds or a dark footer.",
+      "Don't use navy-and-gold Wall Street styling.",
+      "Don't use copper for buttons, icons, headings or rules.",
+      "Don't show oversized numerals, counters, star ratings or review counts.",
+      "Don't wrap lists in shadowed, rounded cards; reserve the Float shadow for things that hover over the page.",
+      "Don't use handshake or piggy-bank stock imagery."
+    ]
+  }
+}

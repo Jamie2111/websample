@@ -1,0 +1,145 @@
+{
+  "service": "tax-preparation",
+  "name": "Tax Preparation",
+  "title": "Tax Preparation in Fort Collins, Colorado | Halvorsen",
+  "metaDescription": "Fort Collins tax returns prepared by an Enrolled Agent: 1040s, sole proprietors, partnerships, S corps and Colorado filings, with planning all year. Book a call.",
+  "h1": "Tax Preparation Services in Fort Collins, Colorado",
+  "heroLead": "Ingrid Halvorsen, EA, prepares individual and business returns for Northern Colorado owners and families, from a single Schedule C to partnership and S corporation filings, plus the matching Colorado returns. Check-ins during the year mean April brings fewer surprises.",
+  "includes": {
+    "h2": "Returns we prepare and what comes with them",
+    "intro": "Federal and state filings are handled as one job, and business clients get planning time spread across the calendar.",
+    "items": [
+      {
+        "title": "Form 1040 for individuals and families",
+        "text": "This covers wage earners who also have rental property, stock sales, a side business or a midyear move. The federal return and your Colorado individual return (DR 0104) go out as one package."
+      },
+      {
+        "title": "Schedule C for sole proprietors",
+        "text": "Freelancers, single-member LLCs, real estate agents and owner-operators report business income on this schedule. We look hard at vehicle use, home office, equipment purchases and health insurance, where self-employed people most often under-claim."
+      },
+      {
+        "title": "Form 1065 for partnerships",
+        "text": "Multi-member LLCs and partnerships file an information return and issue a K-1 to each partner. We prepare both and confirm that partner capital accounts agree with the books."
+      },
+      {
+        "title": "Form 1120-S for S corporations",
+        "text": "An S corporation return hinges on accurate payroll, shareholder distributions and basis tracking. Clients whose bookkeeping or payroll we already handle find those pieces lined up before we start."
+      },
+      {
+        "title": "Colorado business and individual returns",
+        "text": "Each federal filing gets its Colorado counterpart, including the DR 0106 for partnerships and S corporations. Part-year residents and owners who earn income in other states get the allocation worked out carefully."
+      },
+      {
+        "title": "Planning check-ins through the year",
+        "text": "We schedule conversations before year-end to review estimated payments, a planned equipment purchase or a change in entity type while a decision can still change the outcome. Waiting until spring only lets you report what already happened."
+      }
+    ]
+  },
+  "whoNeeds": {
+    "h2": "Who brings their return to Halvorsen",
+    "items": [
+      {
+        "name": "Self-employed owners",
+        "text": "Trade owners with a truck and a crew, stylists renting a chair and agents paid on commission all report on Schedule C. Each of them benefits from a preparer who reads the books as closely as the forms."
+      },
+      {
+        "name": "Partnerships and S corporations",
+        "text": "Breweries with two or three owners, restaurant groups and growing contractors often run as one of these entities. Their calendar-year deadline lands on March 15, a full month before personal returns are due."
+      },
+      {
+        "name": "Households beyond a simple W-2",
+        "text": "Rentals, brokerage statements, a spouse with freelance income or a home sale each add schedules. We handle the extra pages without turning your return into a guessing game."
+      },
+      {
+        "name": "Anyone whose preparer just retired",
+        "text": "When a longtime accountant closes up shop, we pick up from the prior returns and depreciation schedules they left behind, so nothing slips through the change."
+      }
+    ]
+  },
+  "signs": {
+    "h2": "When it is time for a different preparer",
+    "items": [
+      "You only hear from your current preparer in March, and nobody ever asks about the year ahead.",
+      "A large balance came due in April and no one warned you it was coming.",
+      "Mileage, depreciation or a home office went unclaimed because there was never time to ask.",
+      "Your partnership or S corporation return always seems to go on extension at the last possible minute.",
+      "You have filed the same way for years and doubt anyone has checked for missed deductions."
+    ]
+  },
+  "expert": {
+    "h2": "Prepared and signed by an Enrolled Agent",
+    "paragraphs": [
+      "Ingrid became an Enrolled Agent in 2016. The IRS grants that credential after a three-part exam covering individual returns, business returns and representation, and it requires ongoing continuing education to keep.",
+      "For business owners that depth matters, because a return rarely stands alone. Ingrid reads the ledger Marcus keeps and the payroll Priya runs, so the figures on your return come from records she already knows well.",
+      "Any new business client may also ask Ingrid for a free second look at the two returns they filed most recently. Ingrid checks them for overlooked deductions and unused credits, then tells you plainly whether amending is worth the effort."
+    ]
+  },
+  "howWeStart": {
+    "h2": "From first call to filed return",
+    "steps": [
+      {
+        "title": "Talk it through",
+        "text": "On a free 20-minute call we cover what you filed last year, what changed since and which entities are involved."
+      },
+      {
+        "title": "Fee set before work starts",
+        "text": "You get a flat fee for the return, or for the return bundled with monthly books, before you send a single document."
+      },
+      {
+        "title": "Gather documents once",
+        "text": "Prior returns, W-2s, 1099s, K-1s and statements come to us by secure upload. We reply with one list of anything missing rather than a trickle of emails."
+      },
+      {
+        "title": "Review, sign, e-file",
+        "text": "Ingrid walks you through the finished return before it is filed, including what to expect next year and whether estimated payments make sense."
+      }
+    ]
+  },
+  "faq": {
+    "h2": "Tax filing questions we hear before April",
+    "items": [
+      {
+        "q": "How does the free return review for new business clients work?",
+        "a": "Send us your two prior years of returns and Ingrid looks for missed deductions, depreciation that was never taken and credits left unused. There is no charge, and you will get a straight answer on whether amended returns would pay off."
+      },
+      {
+        "q": "Can you file my return if my books are behind?",
+        "a": "Yes, though we usually finish the bookkeeping first so the return rests on reconciled numbers. Near a deadline we file an extension instead. An extension buys time to file but not to pay, so we estimate what you owe and help you send it on time."
+      },
+      {
+        "q": "When are business returns due?",
+        "a": "Calendar-year partnerships and S corporations file by March 15. Sole proprietors report on their personal 1040, which is due April 15 along with the Colorado individual return."
+      },
+      {
+        "q": "I moved to Colorado partway through the year. Can you help?",
+        "a": "We can. A midyear move means splitting income between two states, and we prepare the Colorado part-year return with your federal one. If you also owe the old state a return, mention it on your intro call so we can plan for it."
+      }
+    ]
+  },
+  "otherServices": {
+    "h2": "Pairs well with your tax return",
+    "items": [
+      {
+        "service": "bookkeeping",
+        "text": "Monthly books closed by the 15th mean your business return is a final check, not a reconstruction."
+      },
+      {
+        "service": "payroll",
+        "text": "Accurate W-2s, 1099s and owner wages from our payroll side flow directly into your business and personal filings."
+      },
+      {
+        "service": "irs-tax-resolution",
+        "text": "If earlier years were never filed or a notice shows up later, the Enrolled Agent who prepared your return can also represent you."
+      }
+    ]
+  },
+  "areas": {
+    "h2": "Tax clients from Estes Park to Mead",
+    "intro": "Returns are prepared in our Fort Collins office for families and owners across Larimer, Weld and Boulder counties, and nearly every step works remotely through calls and uploads.",
+    "cities": ["estes-park", "lyons", "loveland", "berthoud", "johnstown", "milliken", "mead", "windsor"]
+  },
+  "cta": {
+    "h2": "Start this year's return with a plan",
+    "text": "Book a call to talk through what changed for you this year. New business clients can request the complimentary two-year return review during that same conversation."
+  }
+}

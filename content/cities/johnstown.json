@@ -1,0 +1,87 @@
+{
+  "slug": "johnstown",
+  "city": "Johnstown",
+  "title": "Bookkeeping and Payroll in Johnstown, CO | Halvorsen",
+  "metaDescription": "Johnstown restaurants, retailers and contractors: Halvorsen runs Gusto payroll, tip reporting, 941s and FAMLI alongside your monthly books. Start with a call.",
+  "h1": "Bookkeeping and Payroll in Johnstown, CO",
+  "heroLead": "Johnstown employers with hourly crews, tipped servers or a growing roster of part-timers need payroll that is right on every run. Halvorsen runs payroll and keeps your ledger in step with it, so wages, taxes and your P&L always agree.",
+  "local": {
+    "h2": "Where I-25 meets US-34, payroll gets busy",
+    "paragraphs": [
+      "The commercial side of town, clustered where I-25 crosses US-34, has filled in with big retail, sit-down and quick-service restaurants, and service businesses that open their doors with a dozen employees instead of two. The older part of town, off CO-60, still has its contractors, ag suppliers and family shops.",
+      "Fast hiring brings payroll headaches: onboarding paperwork, correct withholding from the first check, shifting schedules, and tip income moving through every restaurant shift. Fort Collins is only a short hop up I-25, yet most Johnstown payroll work happens remotely, with a sit-down meeting whenever you want one."
+    ]
+  },
+  "industries": {
+    "h2": "Payroll-heavy businesses in Johnstown",
+    "items": [
+      {
+        "name": "Restaurants and bars",
+        "text": "Servers and bartenders report their tips, which then have to be added to wages, taxed and shown on each W-2. We capture cash and card tips every pay period and track the employer credit for Social Security and Medicare paid on tips."
+      },
+      {
+        "name": "Retail near the interchange",
+        "text": "Stores that staff up for the holidays and trim back in January handle a lot of hiring and separation paperwork quickly. Colorado expects prompt final pay when someone leaves, and we make sure those last checks are right."
+      },
+      {
+        "name": "Contractors and trades",
+        "text": "Crews here often mix W-2 employees with 1099 subcontractors on the same job. We keep the two groups apart, collect a W-9 before the first payment, and get every 1099 out on time each January."
+      }
+    ]
+  },
+  "services": {
+    "h2": "Payroll first, with the rest close behind",
+    "intro": "Payroll brought you here, but it works best next to clean books.",
+    "items": [
+      {
+        "service": "bookkeeping",
+        "text": "Each Gusto run posts to your ledger with wages, employer taxes and tip liabilities in the right accounts. Our [bookkeeping for growing employers](/bookkeeping/) then reconciles the payroll accounts monthly, so labor cost on your P&L is a number you can use when pricing a menu or bidding a job."
+      },
+      {
+        "service": "tax-preparation",
+        "text": "Restaurant and retail owners taxed as S corporations need a reasonable salary for themselves and a clean 1120-S at year end. Our [business tax preparation](/tax-preparation/) works from the same payroll records, so W-2s, the corporate return and your personal 1040 line up."
+      },
+      {
+        "service": "payroll",
+        "text": "We run Gusto payroll for teams from one person up to fifty, file each quarterly 941, and send in the state unemployment wage reports and FAMLI premiums on time. See how [payroll for Johnstown employers](/payroll/) treats tips, W-2s and contractor forms."
+      },
+      {
+        "service": "irs-tax-resolution",
+        "text": "Missed payroll tax deposits get small employers into trouble quickly, because those penalties stack fast. If a notice has already arrived, [help with IRS payroll tax notices](/irs-tax-resolution/) starts with Ingrid, who can speak to the IRS for you as an Enrolled Agent."
+      }
+    ]
+  },
+  "people": {
+    "h2": "Priya runs the payroll side",
+    "paragraphs": [
+      "The first Halvorsen voice a Johnstown business usually hears belongs to Priya Raman, who manages payroll and client services. She asks how many people you employ, how they are paid and whether tips are involved, then explains what a move to Gusto would look like.",
+      "Once you are set up, Priya keeps an eye on each payroll run, answers employee questions about pay stubs, and raises new Colorado requirements before they catch you out. Calls and video chats cover nearly everything, and if some of your staff are more comfortable in Spanish, Marcus can go over their paychecks with them."
+    ]
+  },
+  "faq": {
+    "h2": "Johnstown payroll questions, answered plainly",
+    "items": [
+      {
+        "q": "Can we switch payroll providers in the middle of the year?",
+        "a": "Yes, though a quarter boundary is the tidiest time. Priya collects everything paid so far this year from your old system, so January W-2s reflect the whole year. We choose a cutover date that does not fall on a payday."
+      },
+      {
+        "q": "What is FAMLI, and does it apply to my business?",
+        "a": "FAMLI is a state-run insurance program that replaces part of a worker's pay during family or medical leave, funded by premiums on wages. Nearly every Colorado employer has to register and report quarterly, although the smallest employers are treated differently on the employer share. We handle registration, premiums and filings. Our [FAMLI guide for small employers](/colorado-famli-small-employers/) has more."
+      },
+      {
+        "q": "Do my servers really have to report cash tips?",
+        "a": "They do. Employees generally report tips to you by the 10th of the following month, and you run them through payroll so the right taxes are withheld. We make the process simple enough that staff actually follow it."
+      }
+    ]
+  },
+  "nearby": {
+    "h2": "Other towns near the interchange",
+    "intro": "Neighboring towns get the very same people.",
+    "cities": ["milliken", "windsor", "loveland", "berthoud", "mead"]
+  },
+  "cta": {
+    "h2": "Get the next payroll right",
+    "text": "Bring a recent pay register to a short call with Priya and she will tell you what switching involves. Nothing changes until you say so."
+  }
+}

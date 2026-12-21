@@ -1,0 +1,199 @@
+{
+  "title": "Bookkeeping, Tax & Payroll in Fort Collins, CO | Halvorsen",
+  "metaDescription": "Bookkeeping, tax returns, payroll and IRS help for Fort Collins businesses from an Enrolled Agent. Flat monthly fees, books closed by the 15th. Book a free call.",
+  "h1": "Bookkeeping, Tax Preparation and Payroll in Fort Collins, Colorado",
+  "heroLead": "Halvorsen Tax & Bookkeeping is the Fort Collins practice of Ingrid Halvorsen, EA, keeping books, running payroll and filing returns for owner-run businesses across Northern Colorado. And when the IRS mails you a letter, she can answer it as your representative.",
+  "heroChips": [
+    "Enrolled Agent led",
+    "QuickBooks Online & Xero",
+    "Se habla español"
+  ],
+  "stats": [
+    {
+      "value": "Enrolled Agent",
+      "label": "Federally licensed to represent you"
+    },
+    {
+      "value": "QuickBooks ProAdvisor",
+      "label": "Certified in QuickBooks Online"
+    },
+    {
+      "value": "Xero Certified Advisor",
+      "label": "Trained on the Xero platform"
+    },
+    {
+      "value": "Since 2014",
+      "label": "Ingrid's own Fort Collins practice"
+    }
+  ],
+  "about": {
+    "h2": "One Fort Collins office for the whole money side of your business",
+    "paragraphs": [
+      "Ingrid grew up in Loveland, studied accounting at CSU and spent eight years with a regional CPA firm in Denver before coming home to start her own practice in 2014. Two years later she earned the Enrolled Agent credential, which lets her stand in for clients when the IRS comes calling.",
+      "She works alongside Marcus Delgado, who keeps client books in English and Spanish, and Priya Raman, who runs payroll and is usually the first friendly voice you hear. All three work from the same set of records, so your bookkeeper, payroll lead and tax preparer never have to guess at each other's numbers."
+    ]
+  },
+  "services": {
+    "h2": "What we do for Northern Colorado owners",
+    "intro": "Four services, listed in the order most new clients need them, and every one of them handled in-house.",
+    "items": [
+      {
+        "service": "bookkeeping",
+        "summary": "Your accounts reconciled monthly in the cloud, with clear reports you can actually use. Months or even years behind? We get you caught up first.",
+        "bullets": [
+          "Bank and card reconciliations",
+          "Monthly P&L and balance sheet",
+          "Catch-up and cleanup projects",
+          "QuickBooks Online or Xero"
+        ]
+      },
+      {
+        "service": "tax-preparation",
+        "summary": "Federal and Colorado returns for individuals, sole proprietors, partnerships and S corporations. Check-ins before December help you dodge a painful April.",
+        "bullets": [
+          "Form 1040 and Schedule C",
+          "Partnership 1065 and S corp 1120-S",
+          "Colorado state filings",
+          "Year-round planning check-ins"
+        ]
+      },
+      {
+        "service": "payroll",
+        "summary": "Paychecks for teams of up to 50 people through Gusto, from a first hire's paperwork to January's year-end forms. Federal and Colorado filings stay current, so notices stay rare.",
+        "bullets": [
+          "Direct deposit through Gusto",
+          "Quarterly 941 filings",
+          "W-2s and 1099s each January",
+          "Colorado unemployment and FAMLI"
+        ]
+      },
+      {
+        "service": "irs-tax-resolution",
+        "summary": "Ingrid represents you before the IRS as an Enrolled Agent, starting with the letter in your hand. Back returns, installment plans and penalty relief are all part of the work.",
+        "bullets": [
+          "IRS letters and notices",
+          "Unfiled back returns",
+          "Payment plans",
+          "Penalty abatement requests"
+        ]
+      }
+    ]
+  },
+  "whoWeServe": {
+    "h2": "Who we work with",
+    "intro": "Most clients are owner-run businesses with somewhere between 1 and 25 employees, plus households whose returns outgrew a single W-2 long ago.",
+    "items": [
+      {
+        "name": "Contractors and trades",
+        "text": "HVAC, plumbing and roofing owners who want to see profit by job, keep crew pay straight and stay ahead of quarterly estimates."
+      },
+      {
+        "name": "Restaurants and coffee shops",
+        "text": "Daily sales, tips and food costs reconciled, so your margins are known every month and not only at tax time."
+      },
+      {
+        "name": "Craft breweries",
+        "text": "Taproom sales, distribution, equipment loans and multiple owners, kept in order in the ledger and on the business return."
+      },
+      {
+        "name": "Salons",
+        "text": "Owners sorting out booth rent, retail product and commissions, with payroll ready for the stylists who are employees."
+      },
+      {
+        "name": "Real estate agents",
+        "text": "Commission income, mileage and marketing costs tracked through the year, so your Schedule C comes from records rather than memory."
+      },
+      {
+        "name": "Families with more than a W-2",
+        "text": "Returns that include rentals, freelance income or brokerage sales, prepared by someone who understands the business side too."
+      }
+    ]
+  },
+  "why": {
+    "h2": "Why owners choose Halvorsen",
+    "items": [
+      {
+        "title": "An Enrolled Agent at the helm",
+        "text": "Ingrid holds the IRS's own credential, so the person preparing your return can also defend it."
+      },
+      {
+        "title": "One flat monthly fee",
+        "text": "We settle the price before work begins, and it does not creep upward with every phone call or question."
+      },
+      {
+        "title": "Books closed by the 15th",
+        "text": "Last month's numbers are reconciled and waiting in your inbox by mid-month, all year long."
+      },
+      {
+        "title": "The same person every month",
+        "text": "Your bookkeeper already knows your vendors, your slow season and your quirks, because they handled last month too."
+      },
+      {
+        "title": "English or Spanish, your call",
+        "text": "Marcus works with owners and their staff in either language, from onboarding through monthly questions."
+      },
+      {
+        "title": "Replies by the next business day",
+        "text": "Every email gets a real answer within one business day, even at the height of tax season."
+      }
+    ]
+  },
+  "process": {
+    "h2": "How getting started works",
+    "steps": [
+      {
+        "title": "A free 20-minute conversation",
+        "text": "Tell us what is going on, whether that means late books, a new hire or an IRS envelope. No preparation needed."
+      },
+      {
+        "title": "A flat fee, agreed up front",
+        "text": "You see one monthly price in writing before we touch anything, based on your accounts and the work involved."
+      },
+      {
+        "title": "Onboarding and catch-up",
+        "text": "We connect to your bank feeds, Gusto and accounting file, then bring any overdue months up to date."
+      },
+      {
+        "title": "Your monthly rhythm",
+        "text": "Books close by the 15th, payroll runs on schedule, and Ingrid checks in about taxes well before deadlines get close."
+      }
+    ]
+  },
+  "testimonialsH2": "In our clients' own words",
+  "spanish": {
+    "h2": "Atención en español",
+    "paragraphs": [
+      "Marcus Delgado trabaja con nuestros clientes en español, desde la contabilidad de cada mes hasta las dudas sobre nómina e impuestos. Puede llamarnos o escribirnos en el idioma que le resulte más cómodo.",
+      "Marcus also works with clients entirely in Spanish, covering monthly books, payroll questions and tax paperwork. Reach out in whichever language feels most natural to you."
+    ]
+  },
+  "faq": {
+    "h2": "Questions before your first call",
+    "items": [
+      {
+        "q": "How much does bookkeeping cost?",
+        "a": "It depends on the number of accounts and transactions. We quote a flat monthly fee after a free call."
+      },
+      {
+        "q": "Do I need to be in Fort Collins to work with you?",
+        "a": "No. A good share of our clients live elsewhere in Colorado, and they never need to set foot in our building. Neighbors in town are welcome to schedule an in-person meeting."
+      },
+      {
+        "q": "Which software do you use?",
+        "a": "QuickBooks Online and Xero for bookkeeping, and Gusto for payroll. Ingrid and Marcus are both QuickBooks Online ProAdvisors, and Ingrid is also a Xero Certified Advisor."
+      },
+      {
+        "q": "How do I send you my documents?",
+        "a": "Most clients connect their bank feeds so transactions reach us directly, then upload statements, receipts and tax forms through a secure link. If you prefer paper, schedule a drop-off and bring the box."
+      }
+    ]
+  },
+  "areas": {
+    "h2": "Fort Collins and 20 surrounding towns",
+    "intro": "Our clients stretch from Wellington and Ault in the north down to Longmont and Frederick, and west into the mountains at Estes Park and Lyons, covering most of Larimer and Weld counties plus a corner of Boulder County."
+  },
+  "cta": {
+    "h2": "Book a consultation with Ingrid Halvorsen, EA",
+    "text": "Grab a slot on our calendar, or ring (970) 555-0142 and ask for Priya. Bring your questions, even the messy ones."
+  }
+}

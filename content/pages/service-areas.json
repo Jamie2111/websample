@@ -1,0 +1,127 @@
+{
+  "title": "Tax & Bookkeeping in Northern Colorado | Halvorsen",
+  "metaDescription": "Bookkeeping, payroll, tax prep and IRS help for Larimer, Weld and Boulder County businesses, run from Fort Collins with one flat monthly fee. Find your town.",
+  "h1": "Tax and Bookkeeping Services Across Northern Colorado",
+  "heroLead": "Our office is in Fort Collins, yet most of the work happens in the towns strung along I-25, US-34 and US-287. Pick your community below to see how we help owners there.",
+  "intro": {
+    "h2": "One office, three counties",
+    "paragraphs": [
+      "Northern Colorado does not pay much attention to county lines. A Windsor roofer might bid jobs in Larimer and Weld in the same week, and a Frederick family might bank in Longmont and file taxes on rental income from a Greeley duplex. We keep that in mind when setting up job costing, payroll and sales tax tracking, because a company that works in several towns has more to keep straight than one that stays put.",
+      "If you are in Fort Collins itself, our [bookkeeping services](/bookkeeping/) and [tax preparation](/tax-preparation/) pages describe what we do in town. For everywhere else, each county section below links to a page written for your community, covering the industries we see there and how meetings usually work. Spanish-language service is available in every one of these towns; just ask for Marcus."
+    ]
+  },
+  "groups": [
+    {
+      "county": "Larimer County",
+      "h2": "Larimer County towns",
+      "intro": "Larimer is our home county, stretching from the farm ground along I-25 west through the foothills and up the Big Thompson to Estes Park. Berthoud and Windsor both reach across into Weld, so a few of these towns appear on more than one county map.",
+      "cities": [
+        {
+          "slug": "loveland",
+          "blurb": "Loveland is Ingrid's hometown, and its contractors, makers and retailers along US-34 are a short run down US-287 when a face-to-face review makes sense."
+        },
+        {
+          "slug": "wellington",
+          "blurb": "Wellington sits just up I-25, close enough that an owner can drop off a shoebox of receipts on the way to a Fort Collins job instead of scanning every page."
+        },
+        {
+          "slug": "timnath",
+          "blurb": "Timnath has grown quickly east of I-25, and its newer companies often need a first real chart of accounts and a first payroll that is set up correctly from day one."
+        },
+        {
+          "slug": "berthoud",
+          "blurb": "Berthoud, which spills over the line into Weld County, has plenty of small contractors and home-based companies that want a bookkeeper they can reach by name."
+        },
+        {
+          "slug": "estes-park",
+          "blurb": "Lodging, outfitter and restaurant income in Estes Park rises and falls with the Rocky Mountain National Park season, so we plan payroll and estimated taxes around the quiet months."
+        },
+        {
+          "slug": "laporte",
+          "blurb": "Near the mouth of Poudre Canyon, Laporte's ranch families, river outfitters and trades shops can have their returns and books handled from just down the road."
+        },
+        {
+          "slug": "bellvue",
+          "blurb": "Bellvue properties out toward Horsetooth Reservoir and Rist Canyon raise questions about hobby farms, short-term rentals and home businesses that we sort out well before filing season."
+        }
+      ]
+    },
+    {
+      "county": "Weld County",
+      "h2": "Weld County communities",
+      "intro": "Weld covers a huge amount of ground, from Greeley's city blocks to the farm towns lining US-85. Agriculture, oil field services, construction and brand-new subdivisions all show up in the ledgers we keep here, and Windsor and Johnstown both straddle the Larimer line.",
+      "cities": [
+        {
+          "slug": "windsor",
+          "blurb": "Windsor agents and builders often have uneven income, so we pair monthly books with quarterly estimate check-ins that keep April from becoming an ambush."
+        },
+        {
+          "slug": "greeley",
+          "blurb": "Greeley, the county seat and home of the University of Northern Colorado, brings us salons, restaurants, ag suppliers and family service shops, and Spanish-speaking owners there can work with Marcus from start to finish."
+        },
+        {
+          "slug": "johnstown",
+          "blurb": "Businesses near the I-25 and US-34 junction in Johnstown frequently sell into Loveland, Windsor and Greeley at once, which makes tidy sales records by location worth the effort."
+        },
+        {
+          "slug": "evans",
+          "blurb": "Just south of Greeley on US-85, Evans has a strong base of landscapers, mechanics and contractors, and we keep their books in English, Spanish or a mix of both."
+        },
+        {
+          "slug": "severance",
+          "blurb": "Severance has shifted from a quiet farm town to a commuter community between Windsor and Eaton, and its newer households often bring first-time questions about home offices and side gigs."
+        },
+        {
+          "slug": "milliken",
+          "blurb": "Milliken's family-run trades and ag operations along CO-60 and CO-257 need payroll that flexes as crews grow in spring and shrink after harvest."
+        },
+        {
+          "slug": "eaton",
+          "blurb": "Eaton growers and the companies that serve them need books that follow a crop year, with equipment purchases and depreciation mapped out long before the return is due."
+        },
+        {
+          "slug": "mead",
+          "blurb": "Mead lies right off I-25 northeast of Longmont, an easy drive for Ingrid when an owner wants her to look at a job site or a tangled file in person."
+        },
+        {
+          "slug": "firestone",
+          "blurb": "Firestone, one of the Carbon Valley towns, is full of young families and home-based ventures that benefit from tracking side income properly from the very first sale."
+        },
+        {
+          "slug": "frederick",
+          "blurb": "Frederick's oil and gas history still turns up on local tax returns as mineral royalty income, which we report correctly alongside wages and business profit."
+        },
+        {
+          "slug": "ault",
+          "blurb": "Ault sits well north on US-85, so owners there tend to work with us by portal and phone and save the drive for a year-end sit-down."
+        }
+      ]
+    },
+    {
+      "county": "Boulder County",
+      "h2": "Boulder County: Longmont and Lyons",
+      "intro": "Our Boulder County clients cluster in the north end of the county, within about an hour's drive of our office. Longmont's eastern edge also crosses into Weld.",
+      "cities": [
+        {
+          "slug": "longmont",
+          "blurb": "Longmont breweries, tech startups and trades firms often outgrow a do-it-yourself QuickBooks file, and we step in to clean it up and keep it closed every month."
+        },
+        {
+          "slug": "lyons",
+          "blurb": "Lyons, at the foot of the US-36 climb toward Estes Park, has artists, guides and small shops whose income tends to arrive in bursts around the summer festival weekends."
+        }
+      ]
+    }
+  ],
+  "remote": {
+    "h2": "Working with us from elsewhere in Colorado",
+    "paragraphs": [
+      "Roughly 40 percent of our clients are not in Northern Colorado at all. They are spread across the state, from the Denver suburbs to mountain towns, and they work with us the same way a Loveland client would.",
+      "Documents travel through a secure client portal rather than email attachments, meetings happen by video call or phone, and signatures are electronic. You keep the same bookkeeper every month and the same next-business-day email reply, whether you are ten minutes from our office or on the far side of a mountain pass."
+    ]
+  },
+  "cta": {
+    "h2": "Don't see your town listed?",
+    "text": "Ask anyway. A quick conversation will tell us both whether we can look after your books and taxes from here."
+  }
+}

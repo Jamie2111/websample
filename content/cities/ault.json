@@ -1,0 +1,57 @@
+{
+  "slug": "ault",
+  "city": "Ault",
+  "title": "Bookkeeping Services in Ault, Colorado | Halvorsen",
+  "metaDescription": "Monthly bookkeeping for Ault, CO shops, farms and ranch families. Start with a free call with Priya, get organized, and see a clear P&L by the 15th each month.",
+  "h1": "Bookkeeping Services in Ault, CO",
+  "heroLead": "Ault's main-street shops and the farm and ranch families around town can hand Halvorsen their monthly books and get back clear, simple reports. It starts with a no-cost phone conversation with Priya, who helps you figure out what you actually need.",
+  "local": {
+    "h2": "Ault, where US-85 crosses CO-14",
+    "paragraphs": [
+      "Ault lies just up US-85 from Eaton in Weld County, with CO-14 running east and west straight through town. Irrigated farmland and cattle operations surround a compact main street of family-owned shops and services, and more than a few households draw income from each.",
+      "For many Ault businesses, the books live in a shoebox, a spiral notebook or a spouse's spreadsheet. That works until a loan application, a filing deadline or a new hire calls for real numbers. Because CO-14 heads directly west into Fort Collins, our office is within easy reach for an appointment, and phone calls handle the routine work in between."
+    ]
+  },
+  "industries": {
+    "h2": "Who Priya hears from in and around Ault",
+    "items": [
+      { "name": "Main-street shops", "text": "A gift shop, barber or small cafe sees steady but modest sales and has little time for paperwork. Simple monthly bookkeeping tells the owner whether this month beat last month, and why." },
+      { "name": "Farm and ranch families", "text": "Crop checks, cattle sales and equipment loans rarely land on a neat schedule. Organized records make lender meetings and tax season far less painful." },
+      { "name": "Ag-related trades", "text": "Custom harvesters, welders and trucking outfits that serve local farms juggle fuel, parts and seasonal help. We keep each cost in its proper category so nothing is guessed at in March." }
+    ]
+  },
+  "services": {
+    "h2": "Starting simple in Ault and adding only what helps",
+    "intro": "Bookkeeping is where most Ault clients begin, and the rest can follow whenever it makes sense.",
+    "items": [
+      { "service": "bookkeeping", "text": "We set up QuickBooks Online or Xero, connect your bank accounts and reconcile every month, so a profit and loss report reaches your inbox by the 15th. Learn how our [simple monthly bookkeeping](/bookkeeping/) works." },
+      { "service": "tax-preparation", "text": "With tidy books, preparing the owner's 1040, a Schedule C, or a 1065 or 1120-S business return goes faster and takes fewer late nights. Ingrid handles that through our [tax preparation for Weld County owners](/tax-preparation/)." },
+      { "service": "payroll", "text": "Adding a part-time clerk or a seasonal farm hand? We run payroll in Gusto, file quarterly 941s and stay current on state unemployment premiums and Colorado FAMLI, as laid out in our [Gusto payroll setup](/payroll/)." },
+      { "service": "irs-tax-resolution", "text": "Should an IRS notice show up in the mailbox, Ingrid can respond as your Enrolled Agent, set up a payment plan or ask for penalty relief. See our [help with IRS tax notices](/irs-tax-resolution/)." }
+    ]
+  },
+  "people": {
+    "h2": "Ault owners start with Priya",
+    "paragraphs": [
+      "Since 2021 Priya Raman has run our payroll desk and client services, which puts her on the phone with nearly every newcomer before anyone else here. For Ault owners she asks what you sell, how customers pay you, who works for you and where your records live today, then lays out a plan in plain language.",
+      "After that, Marcus Delgado takes over the monthly bookkeeping, and he can do it in Spanish for anyone who would rather. Priya stays your contact for payroll questions and scheduling. You can visit us in Fort Collins whenever an appointment suits, though plenty of Ault clients prefer to keep things to phone calls and email."
+    ]
+  },
+  "faq": {
+    "h2": "Ault owners often start by asking",
+    "items": [
+      { "q": "What happens on the first call with Priya?", "a": "It runs about 20 minutes. Priya asks how your business operates today, what records you have and what worries you most, then suggests whether bookkeeping, payroll or tax help fits. There is no cost and no obligation." },
+      { "q": "My records are a shoebox of receipts. Is that a problem?", "a": "Not at all. Lots of small businesses start right there. We gather bank and card statements, match receipts where they exist, and build clean books from that point forward." },
+      { "q": "Do I need QuickBooks, or can you use what I have now?", "a": "We keep books in QuickBooks Online or Xero, nothing else. If today's records sit in another program or on paper, we can move your history into one of those two, and you can log in to see your numbers whenever you like." }
+    ]
+  },
+  "nearby": {
+    "h2": "Up and down US-85 and close by",
+    "intro": "Eaton, Greeley and other northern Weld County towns are covered on their own pages.",
+    "cities": ["eaton", "severance", "greeley", "windsor", "wellington"]
+  },
+  "cta": {
+    "h2": "A short call with Priya is the first step",
+    "text": "Tell her about your shop or operation and she will map out a simple starting point. No paperwork is needed before that first conversation."
+  }
+}

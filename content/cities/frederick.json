@@ -1,0 +1,57 @@
+{
+  "slug": "frederick",
+  "city": "Frederick",
+  "title": "Bookkeeping & Tax Preparation in Frederick, CO | Halvorsen",
+  "metaDescription": "Frederick, CO business returns, from sole-owner Schedule Cs to 1065s and 1120-S filings, plus planning check-ins all year with an Enrolled Agent over video.",
+  "h1": "Bookkeeping and Tax Preparation in Frederick, CO",
+  "heroLead": "For Carbon Valley owners filing a Schedule C, a partnership 1065 or an S corporation 1120-S, Halvorsen prepares the return and keeps the books that feed it. Calls and video cover nearly everything, so the trip north is optional.",
+  "local": {
+    "h2": "Serving Frederick from the far end of our map",
+    "paragraphs": [
+      "Frederick grew up around coal. The mines that once defined Carbon Valley closed long ago, and today the town spreads east from I-25 along CO-52, filling with young families and with the companies that support oil and gas work across southwest Weld County. That mix shows up in the returns we prepare, from a field-service outfit with three pickups to a home bakery or a new two-partner excavation LLC.",
+      "Of all the towns on our list, this one sits farthest south of the Fort Collins office, so the working relationship is built around phone calls, video meetings and email. If you would still rather sit across a desk, appointments are open, and the drive up the interstate takes roughly an hour."
+    ]
+  },
+  "industries": {
+    "h2": "Who we tend to help in Carbon Valley",
+    "items": [
+      { "name": "Energy field services", "text": "Hot-shot drivers and well-site crews carry heavy vehicle costs and wait on uneven payments from operators. We track mileage, depreciation and receivables so the return reflects what the year really earned." },
+      { "name": "Newer family households", "text": "Plenty of Frederick families arrived with a W-2 job and later added a side business, a rental or some stock sales. One combined 1040 that accounts for every piece avoids an April surprise." },
+      { "name": "Building and home trades", "text": "Framers, electricians and landscapers ride the subdivision construction cycle around town. Job-level books reveal which builders pay promptly and which projects quietly lost money." }
+    ]
+  },
+  "services": {
+    "h2": "Returns first, with the books and payroll behind them",
+    "intro": "Business tax preparation is the Frederick work we do most, supported by three services that keep those returns accurate.",
+    "items": [
+      { "service": "bookkeeping", "text": "A return is only as reliable as the ledger underneath it, so we reconcile your accounts monthly, using QuickBooks Online or Xero, and close them by the 15th. See how our [monthly bookkeeping service](/bookkeeping/) runs before you call." },
+      { "service": "tax-preparation", "text": "Ingrid prepares sole-proprietor Schedule Cs, partnership 1065s and S corporation 1120-S returns, plus the owners' 1040s and Colorado filings, then meets with you mid-year to adjust estimates before they turn into penalties. Details live on our [business and personal tax preparation](/tax-preparation/) page." },
+      { "service": "payroll", "text": "Whether your Frederick crew is 3 people or 30, we run payroll through Gusto, send in the 941 every quarter, and issue W-2s and contractor 1099s each January. Colorado unemployment and FAMLI filings come with it, as our [Gusto payroll service](/payroll/) explains." },
+      { "service": "irs-tax-resolution", "text": "An unfiled year or an IRS notice about a partnership return is something Ingrid handles personally as an Enrolled Agent, including payment plans and penalty relief requests. Start with [how we answer IRS letters](/irs-tax-resolution/) for business owners." }
+    ]
+  },
+  "people": {
+    "h2": "Ingrid on your returns, wherever you are",
+    "paragraphs": [
+      "Ingrid Halvorsen, the firm's owner and Enrolled Agent, personally prepares business returns for most Frederick clients. Her eight years with a Denver regional CPA firm, before she opened Halvorsen in 2014, made this end of I-25 familiar ground. As a teenager she balanced the ledger at her father's roofing company, which may explain why trades owners find her easy to talk to.",
+      "Planning check-ins happen by phone or video during the year, timed around the quarterly estimated tax deadlines. Between those conversations, Marcus Delgado keeps the monthly books, and he is glad to go over them in Spanish whenever that suits you better."
+    ]
+  },
+  "faq": {
+    "h2": "What Frederick owners ask about business returns",
+    "items": [
+      { "q": "My LLC has two members. Which return does it file?", "a": "A two-member LLC usually files a partnership return, Form 1065, and each member receives a K-1 to report on a personal return. Some LLCs elect S corporation status and file an 1120-S instead. We confirm how yours is set up before preparing anything." },
+      { "q": "What happens at a year-round planning check-in?", "a": "We compare year-to-date profit with last year, estimate what you are likely to owe, and suggest any change to your quarterly payments. Most April surprises get headed off right there." },
+      { "q": "Will you look over returns another preparer filed?", "a": "Yes. New business clients can ask us to examine their two most recent returns at no charge, and we will flag deductions or credits that appear to have been missed. Amending is your call, made only after we explain it." }
+    ]
+  },
+  "nearby": {
+    "h2": "Other Carbon Valley and I-25 towns we serve",
+    "intro": "Firestone, Longmont and the communities along the interstate toward Fort Collins have pages of their own.",
+    "cities": ["firestone", "longmont", "mead", "johnstown", "berthoud"]
+  },
+  "cta": {
+    "h2": "Talk through your next Frederick return",
+    "text": "Twenty minutes on the phone is enough to sort out which forms you need and when we could begin. Grab a slot on a day your crew is between jobs."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "greeley",
+  "city": "Greeley",
+  "title": "Bookkeeping & Payroll Services in Greeley, CO | Halvorsen",
+  "metaDescription": "Greeley restaurants, salons and farm suppliers get monthly books and Gusto payroll from a bilingual team. Marcus explains your numbers in English or Spanish.",
+  "h1": "Bookkeeping and Payroll Services in Greeley, CO",
+  "heroLead": "Greeley employers with tipped staff, seasonal crews or a busy downtown storefront get monthly books and payroll from two people who learn their names. Spanish is available from the very first conversation.",
+  "local": {
+    "h2": "The Weld County seat, 30 miles down the road",
+    "paragraphs": [
+      "Greeley is the county seat of Weld, the heart of Colorado's farm economy, and a big share of local work still runs on cattle, dairy, crops and the plants that process them. That shapes the books: suppliers bill on long terms, crews swell at harvest, and cash arrives in seasons rather than steady months.",
+      "Downtown, in the blocks around the historic county courthouse, independent restaurants, barbers and salons serve University of Northern Colorado students alongside a large Spanish-speaking community. Our office sits about 30 miles west, reached by US-34 and I-25 or across through Windsor, so most Greeley owners stay in touch through calls and video, driving over only when a face-to-face meeting earns the mileage."
+    ]
+  },
+  "industries": {
+    "h2": "Greeley businesses that keep our payroll desk busy",
+    "items": [
+      { "name": "Salons and barbershops", "text": "Booth rent, commission stylists and retail product all land in one register and need splitting apart. Marcus sorts them so you can see which chairs and services actually cover the lease." },
+      { "name": "Restaurants and food trucks", "text": "Tips, comps, food cost and weekend overtime make restaurant payroll easy to get wrong. Each month we reconcile sales reports to deposits and confirm reported tips reach every W-2." },
+      { "name": "Farm and food suppliers", "text": "Feed, equipment and trucking firms tied to agriculture see income bunch up around harvest. We track receivables and seasonal labor so a slow February does not look like a crisis." }
+    ]
+  },
+  "services": {
+    "h2": "What Halvorsen handles for Greeley employers",
+    "intro": "Payroll and bookkeeping lead here, with taxes and IRS help close behind.",
+    "items": [
+      { "service": "bookkeeping", "text": "Marcus reconciles every account monthly, in whichever of QuickBooks Online or Xero you use, then delivers a P&L you can follow without a glossary. Read about [monthly bookkeeping with Marcus](/bookkeeping/), offered in English or Spanish." },
+      { "service": "tax-preparation", "text": "Your return is built from books Marcus has already closed, which shortens tax season and trims the surprises. We prepare [business and personal returns](/tax-preparation/) for salon partnerships, S corporations and sole owners alike." },
+      { "service": "payroll", "text": "Priya runs [payroll for Greeley employers](/payroll/) through Gusto for teams of 1 to 50, covering 941 filings each quarter, W-2s in January and Colorado unemployment. She keeps FAMLI premiums current too, which our [FAMLI explainer for small employers](/colorado-famli-small-employers/) covers in depth." },
+      { "service": "irs-tax-resolution", "text": "A missed payroll deposit can bring IRS penalties quickly. If that has already happened, Ingrid can ask for penalty relief or arrange a plan as your Enrolled Agent. Learn how [IRS penalty relief requests](/irs-tax-resolution/) work." }
+    ]
+  },
+  "people": {
+    "h2": "Marcus and Priya, your Greeley contacts",
+    "paragraphs": [
+      "Since joining us in 2019, Marcus Delgado has become our senior bookkeeper, and he carries the QuickBooks Online ProAdvisor credential. Owners who would rather talk money in Spanish can handle every monthly review with him that way.",
+      "Priya Raman leads payroll and client services, and new clients typically meet her before anyone else. She sets up Gusto, brings in your year-to-date pay history and stays your contact for every pay run. Meetings happen by video or phone, and anyone who wants to sit across a desk can schedule time at our Fort Collins location."
+    ]
+  },
+  "faq": {
+    "h2": "What Greeley employers want to know before switching payroll",
+    "items": [
+      { "q": "Can my employees get help in Spanish too?", "a": "Yes. When the owner asks, Marcus will sit with employees who prefer Spanish and explain pay stubs, withholding changes or new-hire forms. That keeps your crew from guessing about their own paychecks." },
+      { "q": "We are partway through the year. Can payroll still move to you?", "a": "It can, though a quarter's first payroll makes the tidiest changeover point. Priya collects every earlier pay run from this calendar year so January W-2s come out right, and nobody misses a paycheck during the change." },
+      { "q": "How often will I hear from you?", "a": "Monthly, you receive financial statements plus a short note from Marcus on anything unusual. Payroll runs on your schedule, weekly or every two weeks, and emailed questions get a reply within a business day." }
+    ]
+  },
+  "nearby": {
+    "h2": "Nearby Weld County towns we work with",
+    "intro": "Greeley's neighbors, from Evans just south to Eaton and Ault up US-85, get the same bilingual service.",
+    "cities": ["evans", "eaton", "ault", "windsor", "milliken", "johnstown"]
+  },
+  "cta": {
+    "h2": "Talk payroll with Priya this week",
+    "text": "Set up a short discovery call and Priya will sketch how your current pay runs would move over. Prefer Spanish? Ask for Marcus when you schedule."
+  }
+}
