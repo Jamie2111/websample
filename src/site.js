@@ -92,8 +92,8 @@
   const groups = ".why-list, .trail, .quote-row, .town-links, .includes, .team, .post-list, .county-list, .city-services, .other-services, .industries, .stat-inner, .cred-inner, .faq-list, .ticks, .contact-lines";
   const singles = "main .section-head, main .section .prose, main .split > *, .why-head, .signs, .quote-side, .cta-inner > *, .area-map:not(.hero .area-map), .tabs, .post-body > h2";
   const marked = new Set();
-  const mark = (el, i) => { if (el.closest(".hero") || marked.has(el)) return; el.classList.add("rv"); el.style.setProperty("--i", Math.min(i, 6)); marked.add(el); };
-  document.querySelectorAll(groups).forEach((g) => [...g.children].forEach((el, i) => mark(el, i)));
+  const mark = (el, i) => { if (el.closest(".hero") || el.closest(".tab-panel") || marked.has(el)) return; el.classList.add("rv"); el.style.setProperty("--i", Math.min(i, 6)); marked.add(el); };
+  document.querySelectorAll(groups).forEach((g) => { if (g.classList.contains("swipe")) mark(g, 0); else [...g.children].forEach((el, i) => mark(el, i)); });
   document.querySelectorAll(singles).forEach((el) => mark(el, 0));
   document.querySelectorAll(".split-media, .why-head, .team > li").forEach((el) => { if (!el.closest(".hero")) el.classList.add("rv-img"); });
   const io = new IntersectionObserver((entries) => {
