@@ -23,8 +23,7 @@ export const SITE = {
     linkedin: "https://linkedin.com/company/halvorsentax-sample",
     instagram: "https://instagram.com/halvorsentax.sample",
   },
-  ogImage:
-    "https://images.unsplash.com/photo-1770058428154-9eee8a6a1fbb?w=1200&h=630&q=80&auto=format&fit=crop&crop=faces,top",
+  ogImage: "https://halvorsentax.example/assets/share.png",
 };
 
 export const SERVICES = [

@@ -710,6 +710,7 @@ for (const p of pages) {
 }
 fs.copyFileSync(path.join(ROOT, "src/styles.css"), path.join(DIST, "assets/styles.css"));
 fs.copyFileSync(path.join(ROOT, "src/site.js"), path.join(DIST, "assets/site.js"));
+fs.copyFileSync(path.join(ROOT, "src/share.png"), path.join(DIST, "assets/share.png"));
 fs.writeFileSync(path.join(DIST, "assets/favicon.svg"), FAVICON);
 fs.writeFileSync(path.join(DIST, "assets/logo.svg"), LOGO_FILE);
 const indexable = pages.filter((p) => !p.noindex);
