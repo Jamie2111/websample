@@ -54,7 +54,7 @@ Plus `sitemap.xml`, `robots.txt`, canonical + Open Graph tags on every page, and
 
 ## Placeholder photo credits (Unsplash License)
 
-Ingrid: Beatriz Cattel. Marcus: Diego Suarez. Priya: IMANA. Team: Vitaly Gariev. Office: S O C I A L . C U T. Job site: ThisisEngineering. Desk: Kelly Sikkema. Front Range view: Kristian Ranstrom. Horsetooth Rock (also the social share image): Ivan Evans. Photo page links are in `src/photos.mjs`. These are stock models, not the real team: swap them for real photos before launch.
+Ingrid (headshot and reading photo): Christina @ wocintechchat.com. Marcus: Diego Suarez. Priya: IMANA. Team and cafe owners (payroll): Vitaly Gariev. Client meeting (why section): Amy Hirschi. Tax forms and desk: Kelly Sikkema. Office: S O C I A L . C U T. Job site: ThisisEngineering. Front Range view: Kristian Ranstrom. Horsetooth Rock: Ivan Evans. The social share image is `src/share.png`, rendered from `tools/share-card.html`. Photo page links are in `src/photos.mjs`. These are stock models, not the real team: swap them for real photos before launch.
 
 ## Fact-check list (flagged by the writers)
 

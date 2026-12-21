@@ -9,7 +9,7 @@
     "h2": "Ault, where US-85 crosses CO-14",
     "paragraphs": [
       "Ault lies just up US-85 from Eaton in Weld County, with CO-14 running east and west straight through town. Irrigated farmland and cattle operations surround a compact main street of family-owned shops and services, and more than a few households draw income from each.",
-      "For many Ault businesses, the books live in a shoebox, a spiral notebook or a spouse's spreadsheet. That works until a loan application, a filing deadline or a new hire calls for real numbers. Because CO-14 heads directly west into Fort Collins, our office is within easy reach for an appointment, and phone calls handle the routine work in between."
+      "For many Ault businesses, the books live in a spiral notebook or a spouse's spreadsheet. That works until a loan application, a filing deadline or a new hire calls for real numbers. Because CO-14 heads directly west into Fort Collins, our office is within easy reach for an appointment, and phone calls handle the routine work in between."
     ]
   },
   "industries": {
@@ -40,8 +40,8 @@
   "faq": {
     "h2": "Ault owners often start by asking",
     "items": [
-      { "q": "What happens on the first call with Priya?", "a": "It runs about 20 minutes. Priya asks how your business operates today, what records you have and what worries you most, then suggests whether bookkeeping, payroll or tax help fits. There is no cost and no obligation." },
-      { "q": "My records are a shoebox of receipts. Is that a problem?", "a": "Not at all. Lots of small businesses start right there. We gather bank and card statements, match receipts where they exist, and build clean books from that point forward." },
+      { "q": "What happens on the first call with Priya?", "a": "It runs about 20 minutes. Priya asks how your business operates today, what records you have and what worries you most, then suggests whether bookkeeping, payroll or tax help fits. The call is free." },
+      { "q": "My records are a pile of paper receipts. Is that a problem?", "a": "Not at all. Lots of small businesses start right there. We gather bank and card statements, match receipts where they exist, and build clean books from that point forward." },
       { "q": "Do I need QuickBooks, or can you use what I have now?", "a": "We keep books in QuickBooks Online or Xero, nothing else. If today's records sit in another program or on paper, we can move your history into one of those two, and you can log in to see your numbers whenever you like." }
     ]
   },

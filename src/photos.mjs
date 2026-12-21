@@ -19,6 +19,18 @@ export const PHOTOS = {
     alt: "Ingrid Halvorsen reading through a client's file",
     credit: "Christina @ wocintechchat.com, https://unsplash.com/@wocintechchat",
   },
+  // Hands working through a Form 1040: the tax preparation service.
+  taxForms: {
+    url: U + "photo-1772588627342-5ec373e236d8", ...LANDSCAPE,
+    alt: "Working through a Form 1040 with a calculator at hand",
+    credit: "Kelly Sikkema, https://unsplash.com/photos/8XrYtOYQDRU",
+  },
+  // Two cafe owners in front of their counter: the small employers payroll serves.
+  cafeOwners: {
+    url: U + "photo-1753351052617-62818ffc9173", ...LANDSCAPE, pos: "50% 30%",
+    alt: "Two cafe owners standing in front of their counter",
+    credit: "Vitaly Gariev, https://unsplash.com/photos/dU3KJqyYlO0",
+  },
   // An advisor walking a client through her numbers: used for the "why choose us" section.
   advising: {
     url: U + "photo-1551836022-4c4c79ecde51", ...LANDSCAPE,

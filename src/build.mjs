@@ -316,7 +316,7 @@ ${secondary === "call" ? `<a class="btn btn-ghost btn-lg" href="tel:${SITE.phone
 function faqBlock(faq, id = "faq") {
   if (!faq || !faq.items?.length) return "";
   return `<section class="section faq" id="${id}" aria-labelledby="${id}-h"><div class="wrap narrow">
-<h2 id="${id}-h">${esc(faq.h2)}</h2>
+<p class="eyebrow">Common questions</p><h2 id="${id}-h">${esc(faq.h2)}</h2>
 <div class="faq-list">${faq.items.map((f) => `<details><summary><span>${esc(f.q)}</span>${icon("chevron", "icon faq-chev")}</summary><div class="faq-a">${paras([f.a])}</div></details>`).join("")}</div>
 </div></section>`;
 }
@@ -345,6 +345,7 @@ const townLinks = (slugs = []) => `<ul class="town-links">${slugs.filter((s) => 
   return `<li><a href="/${citySlug(s)}/"><span>${esc(c.name)}</span><small>${milesFromOffice(c)} mi</small></a></li>`;
 }).join("")}</ul>`;
 
+const HOME = readJSON("pages/home.json");
 // The three people a new client meets; shown on every landing page right under the hero.
 const TEAM = [
   { name: "Ingrid Halvorsen, EA", role: "Owner, Enrolled Agent", photo: "ingrid" },
@@ -374,8 +375,35 @@ const INDUSTRY_ICONS = [[/contract|trade|roof|hvac|plumb|construct|landscap|crew
 const industryIcon = (name) => (INDUSTRY_ICONS.find(([re]) => re.test(name)) || [null, "briefcase"])[1];
 // First sentence only: long explanations stay in the FAQ and service pages, cards stay scannable.
 const firstSentence = (t) => { const m = t.match(/^.*?[.!?](?=\s+[A-Z(])/s); return m ? m[0] : t; };
+const firstSentences = (t, n) => { let out = "", rest = t; for (let i = 0; i < n && rest; i++) { const f = firstSentence(rest); out += (out ? " " : "") + f; rest = rest.slice(f.length).trim(); } return out; };
+// Section heading with a short eyebrow label, the pattern all four reference sites use.
+const head = (eyebrow, h2, intro = "", id = "") => `<div class="section-head"><p class="eyebrow">${esc(eyebrow)}</p><h2${id ? ` id="${id}"` : ""}>${esc(h2)}</h2>${intro ? `<p>${inline(intro)}</p>` : ""}</div>`;
+// Service selector: one panel at a time, each with a photo, a short summary and a checklist.
+function servicesTabs(items) {
+  return `<div class="tabs" data-tabs>
+<div class="tab-list" role="tablist" aria-label="Services">
+${items.map((it, i) => `<button role="tab" id="tab-${it.service}" aria-controls="panel-${it.service}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}">${serviceBySlug[it.service].name}</button>`).join("")}
+</div>
+${items.map((it) => { const sv = serviceBySlug[it.service]; return `<div class="tab-panel tab-panel-photo" role="tabpanel" id="panel-${sv.slug}" aria-labelledby="tab-${sv.slug}">
+<figure class="panel-photo">${photo(SERVICE_PHOTO[sv.slug], { sizes: "(min-width: 900px) 40vw, 100vw" })}</figure>
+<div class="panel-copy"><h3>${sv.name}</h3><p>${inline(it.text)}</p>
+${it.bullets ? `<ul class="ticks">${it.bullets.map((x) => `<li>${icon("check")}<span>${inline(x)}</span></li>`).join("")}</ul>` : ""}
+<a class="btn btn-primary" href="/${sv.slug}/">Explore ${sv.name} ${icon("arrow")}</a></div>
+</div>`; }).join("")}
+</div>`;
+}
+const swipeHint = `<p class="swipe-hint" aria-hidden="true">Swipe for more ${icon("arrow", "icon icon-sm")}</p>`;
+
+// Image cards for the four services, used on the home page and every landing page.
+const SERVICE_PHOTO = { bookkeeping: "desk", "tax-preparation": "taxForms", payroll: "cafeOwners", "irs-tax-resolution": "ingridReading" };
+function serviceCards(items) {
+  return `<ul class="svc-cards">${items.map((it) => {
+    const sv = serviceBySlug[it.service];
+    return `<li><a href="/${sv.slug}/">${photo(SERVICE_PHOTO[sv.slug], { sizes: "(min-width: 900px) 24vw, (min-width: 600px) 45vw, 100vw" })}<div><h3>${sv.name}</h3><p>${inline(plain(firstSentence(it.text)))}</p><span class="text-link">Learn more ${icon("arrow", "icon icon-sm")}</span></div></a></li>`;
+  }).join("")}</ul>`;
+}
 function industryCards(items, { short = false } = {}) {
-  return `<ul class="serve-grid">${items.map((it) => `<li>${icon(industryIcon(it.name), "icon serve-icon")}<h3>${hd(it.name)}</h3><p>${inline(short ? firstSentence(it.text) : it.text)}</p></li>`).join("")}</ul>`;
+  return `<ul class="serve-grid swipe">${items.map((it) => `<li>${icon(industryIcon(it.name), "icon serve-icon")}<h3>${hd(it.name)}</h3><p>${inline(short ? firstSentence(it.text) : it.text)}</p></li>`).join("")}</ul>${swipeHint}`;
 }
 
 // ---------- pages ----------
@@ -403,53 +431,45 @@ ${photo("ingrid", { eager: true, sizes: "(min-width: 900px) 34vw, 90vw", alt: "I
 </figure>
 </div>${RIDGE}</section>
 <section class="stat-bar" aria-label="At a glance"><div class="wrap stat-inner">
-${d.stats.map((s) => `<div><strong>${esc(s.value)}</strong><span>${esc(s.label)}</span></div>`).join("")}
+${d.stats.map((st) => `<div><strong>${esc(st.value)}</strong><span>${esc(st.label)}</span></div>`).join("")}
 </div></section>
 
 <section class="section about-teaser"><div class="wrap split">
-<div class="split-media">${photo("team", { sizes: "(min-width: 900px) 45vw, 100vw" })}</div>
-<div class="prose"><h2>${esc(d.about.h2)}</h2>${paras(d.about.paragraphs)}
-<p><a class="text-link" href="/about/#team">Meet Ingrid, Marcus and Priya ${icon("arrow", "icon icon-sm")}</a></p></div>
+<div class="split-media split-portrait">${photo("ingridReading", { sizes: "(min-width: 900px) 34vw, 100vw" })}</div>
+<div class="prose"><p class="eyebrow">About Ingrid Halvorsen, EA</p><h2>${esc(d.about.h2)}</h2>${paras(d.about.paragraphs.slice(0, 1))}
+<p><a class="btn btn-ghost" href="/about/">About Ingrid ${icon("arrow")}</a></p></div>
 </div></section>
 
 <section class="section services-tabs tint" id="services" aria-labelledby="svc-h"><div class="wrap">
-<div class="section-head"><h2 id="svc-h">${esc(d.services.h2)}</h2><p>${inline(d.services.intro)}</p></div>
-<div class="tabs" data-tabs>
-<div class="tab-list" role="tablist" aria-label="Services">
-${svcTabs.map(({ s, i }) => `<button role="tab" id="tab-${s.slug}" aria-controls="panel-${s.slug}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}">${s.name}</button>`).join("")}
-</div>
-${svcTabs.map(({ s, it, i }) => `<div class="tab-panel" role="tabpanel" id="panel-${s.slug}" aria-labelledby="tab-${s.slug}">
-<div class="panel-copy"><h3>${s.name}</h3><p>${inline(it.summary)}</p>
-<a class="btn btn-primary" href="/${s.slug}/">${s.name} details ${icon("arrow")}</a></div>
-<ul class="ticks">${it.bullets.map((b) => `<li>${icon("check")}<span>${inline(b)}</span></li>`).join("")}</ul>
-</div>`).join("")}
-</div></div></section>
+${head("Our services", d.services.h2, d.services.intro, "svc-h")}
+${servicesTabs(d.services.items.map((it) => ({ service: it.service, text: it.summary, bullets: it.bullets })))}
+</div></section>
 
 <section class="section"><div class="wrap">
-<div class="section-head"><h2>${esc(d.whoWeServe.h2)}</h2><p>${inline(d.whoWeServe.intro)}</p></div>
+${head("Industries", d.whoWeServe.h2, d.whoWeServe.intro)}
 ${industryCards(d.whoWeServe.items)}
 </div></section>
 
 <section class="section why why-green"><div class="wrap split split-top">
-<div class="why-head"><h2>${esc(d.why.h2)}</h2>${photo("advising", { sizes: "(min-width: 900px) 35vw, 100vw", cls: "why-photo" })}</div>
-<ul class="why-list">${d.why.items.map((it) => `<li><h3>${hd(it.title)}</h3><p>${inline(it.text)}</p></li>`).join("")}</ul>
+<div class="why-head"><p class="eyebrow">Why choose us</p><h2>${esc(d.why.h2)}</h2>${photo("advising", { sizes: "(min-width: 900px) 35vw, 100vw", cls: "why-photo" })}</div>
+<div><ul class="why-list swipe">${d.why.items.map((it) => `<li><h3>${hd(it.title)}</h3><p>${inline(it.text)}</p></li>`).join("")}</ul>${swipeHint}</div>
 </div></section>
 
 <section class="section"><div class="wrap">
-<div class="section-head"><h2>${esc(d.process.h2)}</h2></div>
+${head("How it works", d.process.h2)}
 <ol class="trail">${d.process.steps.map((st) => `<li><h3>${hd(st.title)}</h3><p>${inline(st.text)}</p></li>`).join("")}</ol>
 </div></section>
 
 <section class="section testimonials tint"><div class="wrap">
-<div class="section-head"><h2>${esc(d.testimonialsH2)}</h2></div>
-<div class="quote-row">${tests.map((t) => quoteBlock(t)).join("")}</div>
+${head("Client reviews", d.testimonialsH2)}
+<div class="quote-row swipe">${tests.map((t) => quoteBlock(t)).join("")}</div>${swipeHint}
 <p class="center"><a class="text-link" href="${SITE.reviewUrl}" rel="noopener">Read our Google reviews ${icon("arrow", "icon icon-sm")}</a></p>
 </div></section>
 
 ${faqBlock(d.faq)}
 
 <section class="section areas tint-sand"><div class="wrap split">
-<div class="prose"><h2>${esc(d.areas.h2)}</h2><p>${inline(d.areas.intro)}</p>
+<div class="prose"><p class="eyebrow">Service areas</p><h2>${esc(d.areas.h2)}</h2><p>${inline(d.areas.intro)}</p>
 ${townLinks(CITIES.map((c) => c.slug))}
 <p><a class="text-link" href="/service-areas/">All service areas ${icon("arrow", "icon icon-sm")}</a></p></div>
 ${serviceMap({})}
@@ -464,40 +484,40 @@ ${ctaBand(d.cta)}`;
 function renderService(slug) {
   const d = readJSON(`services/${slug}.json`);
   const s = serviceBySlug[slug];
-  const photoKey = { bookkeeping: "desk", "tax-preparation": "office", payroll: "team2", "irs-tax-resolution": "ingridReading" }[slug];
+  const photoKey = SERVICE_PHOTO[slug];
   const crumbs = [{ name: "Home", href: "/" }, { name: s.name }];
   const body = `
 <section class="hero hero-page"><div class="wrap hero-grid">
-<div class="hero-copy"><h1>${esc(d.h1)}</h1><p class="lead">${inline(d.heroLead)}</p>${ctaButtons()}</div>
+<div class="hero-copy"><h1>${esc(d.h1)}</h1><p class="lead">${inline(firstSentences(d.heroLead, 2))}</p>${ctaButtons()}</div>
 <figure class="hero-media">${photo(photoKey, { eager: true, sizes: "(min-width: 900px) 40vw, 100vw" })}</figure>
 </div>${RIDGE}</section>
 ${credentialsBar(slug)}
 <section class="section"><div class="wrap">
-<div class="section-head"><h2>${esc(d.includes.h2)}</h2><p>${inline(d.includes.intro)}</p></div>
-<ul class="include-cards">${d.includes.items.map((it) => `<li>${icon("check", "icon include-icon")}<h3>${hd(it.title)}</h3><p>${inline(firstSentence(it.text))}</p></li>`).join("")}</ul>
+${head("What is included", d.includes.h2)}
+<ul class="include-cards swipe">${d.includes.items.map((it) => `<li>${icon("check", "icon include-icon")}<h3>${hd(it.title)}</h3><p>${inline(firstSentence(it.text))}</p></li>`).join("")}</ul>${swipeHint}
 </div></section>
 <section class="section tint"><div class="wrap">
-<div class="section-head"><h2>${esc(d.whoNeeds.h2)}</h2></div>
+${head("Who we work with", d.whoNeeds.h2)}
 ${industryCards(d.whoNeeds.items, { short: true })}
 <div class="signs-row"><h2>${esc(d.signs.h2)}</h2><ul class="ticks">${d.signs.items.map((x) => `<li>${icon("check")}<span>${inline(x)}</span></li>`).join("")}</ul></div>
 </div></section>
 <section class="section"><div class="wrap split">
 <div class="split-media split-portrait">${photo("ingridReading", { sizes: "(min-width: 900px) 34vw, 100vw" })}</div>
-<div class="prose"><h2>${esc(d.expert.h2)}</h2>${paras(d.expert.paragraphs.slice(0, 1))}
-<p><a class="text-link" href="/about/#team">Meet Ingrid, Marcus and Priya ${icon("arrow", "icon icon-sm")}</a></p></div>
+<div class="prose"><p class="eyebrow">Your Enrolled Agent</p><h2>${esc(d.expert.h2)}</h2>${paras(d.expert.paragraphs.slice(0, 1))}
+<p><a class="btn btn-ghost" href="/about/">About Ingrid ${icon("arrow")}</a></p></div>
 </div></section>
 <section class="section tint-sand"><div class="wrap">
-<div class="section-head"><h2>${esc(d.howWeStart.h2)}</h2></div>
+${head("How it works", d.howWeStart.h2)}
 <ol class="trail">${d.howWeStart.steps.map((st) => `<li><h3>${hd(st.title)}</h3><p>${inline(st.text)}</p></li>`).join("")}</ol>
 </div></section>
 ${faqBlock(d.faq)}
 <section class="section tint"><div class="wrap">
-<div class="section-head"><h2>${esc(d.otherServices.h2)}</h2></div>
-<ul class="other-services">${d.otherServices.items.map((it) => `<li><a href="/${it.service}/"><h3>${serviceBySlug[it.service].name}</h3><p>${inline(plain(it.text))}</p><span class="text-link">${icon("arrow", "icon icon-sm")}</span></a></li>`).join("")}</ul>
+${head("Related services", d.otherServices.h2)}
+<ul class="other-services">${d.otherServices.items.map((it) => `<li><a href="/${it.service}/"><h3>${serviceBySlug[it.service].name}</h3><p>${inline(plain(firstSentence(it.text)))}</p><span class="text-link">${icon("arrow", "icon icon-sm")}</span></a></li>`).join("")}</ul>
 </div></section>
-<section class="section"><div class="wrap split">
-<div class="prose"><h2>${esc(d.areas.h2)}</h2><p>${inline(d.areas.intro)}</p>${townLinks(d.areas.cities)}</div>
-${serviceMap({})}
+<section class="section"><div class="wrap">
+${head("Service areas", d.areas.h2, d.areas.intro)}
+${townLinks(d.areas.cities)}
 </div></section>
 ${ctaBand(d.cta)}`;
   add(`/${slug}/`, layout({
@@ -519,29 +539,29 @@ function renderCity(slug) {
 ${ctaButtons()}</div>
 <figure class="hero-portrait">${photo("ingrid", { eager: true, sizes: "(min-width: 900px) 34vw, 90vw", alt: `Ingrid Halvorsen, EA, who works with ${c.name} clients` })}<figcaption><strong>Ingrid Halvorsen, EA</strong><span>Owner</span></figcaption></figure>
 </div>${RIDGE}</section>
+<section class="stat-bar" aria-label="At a glance"><div class="wrap stat-inner">
+${HOME.stats.map((st) => `<div><strong>${esc(st.value)}</strong><span>${esc(st.label)}</span></div>`).join("")}
+</div></section>
 <section class="section team-strip"><div class="wrap">
-<div class="team-strip-head"><div><h2>${esc(d.people.h2)}</h2><p>${inline(d.people.paragraphs[0])}</p></div>
+<div class="team-strip-head"><div><p class="eyebrow">Your team</p><h2>Meet the team serving ${esc(c.name)}</h2><p>${inline(firstSentences(d.people.paragraphs[0], 2))}</p></div>
 ${tests.map((t) => quoteBlock(t, "quote-side")).join("")}</div>
 <ul class="team-mini">${TEAM.map((m) => `<li>${photo(m.photo, { sizes: "(min-width: 900px) 22vw, 45vw", alt: m.name })}<p><strong>${esc(m.name)}</strong><span>${esc(m.role)}</span></p></li>`).join("")}</ul>
 </div></section>
-<section class="section tint"><div class="wrap">
-<div class="section-head"><h2>${esc(d.services.h2)}</h2><p>${inline(d.services.intro)}</p></div>
-<ul class="city-services">${d.services.items.map((it) => {
-    const s = serviceBySlug[it.service];
-    return `<li><h3><a href="/${s.slug}/">${s.name}</a></h3><p>${inline(it.text)}</p></li>`;
-  }).join("")}</ul>
+<section class="section services-tabs tint"><div class="wrap">
+${head("Our services", d.services.h2, d.services.intro)}
+${servicesTabs(d.services.items.map((it) => ({ service: it.service, text: firstSentences(it.text, 2) })))}
 </div></section>
 <section class="section"><div class="wrap split">
-<div class="prose"><h2>${esc(d.local.h2)}</h2>${paras(d.local.paragraphs)}</div>
+<div class="prose"><p class="eyebrow">Serving ${esc(c.name)}</p><h2>${esc(d.local.h2)}</h2>${paras(d.local.paragraphs.slice(0, 1))}</div>
 ${serviceMap({ highlight: slug, linkAll: true, title: `Map showing ${c.name} and the Halvorsen office in Fort Collins` })}
 </div></section>
 <section class="section tint-sand"><div class="wrap">
-<div class="section-head"><h2>${esc(d.industries.h2)}</h2></div>
-${industryCards(d.industries.items)}
+${head("Who we work with", `Who we help in ${c.name}`)}
+${industryCards(d.industries.items, { short: true })}
 </div></section>
 ${faqBlock(d.faq)}
-<section class="section tint-sand"><div class="wrap">
-<div class="section-head"><h2>${esc(d.nearby.h2)}</h2><p>${inline(d.nearby.intro)}</p></div>
+<section class="section"><div class="wrap">
+${head("Nearby towns", "Nearby towns we serve", d.nearby.intro)}
 ${townLinks(d.nearby.cities)}
 </div></section>
 ${ctaBand(d.cta)}`;
